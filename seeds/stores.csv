@@ -1,0 +1,21 @@
+store_id,store_name,store_type,city,country,opened_date,is_active
+STORE001,Ford Group Store,flagship,New Rodneyport,CA,2016-10-06,True
+STORE002,"Baker, Sullivan and Carter Store",online,East Jennifershire,CA,2016-07-27,True
+STORE003,"Mcdaniel, Ortega and Compton Store",pop-up,Lake Kelliemouth,CA,2015-12-24,True
+STORE004,Mcdaniel-Bowman Store,online,North Justinshire,US,2013-09-02,True
+STORE005,"Good, Cole and Mcknight Store",online,North Christina,AU,2017-07-12,True
+STORE006,"Gonzales, Smith and Green Store",online,West Jesse,AU,2012-05-17,True
+STORE007,"Newton, Ramirez and Hartman Store",flagship,Lake Dwayneland,UK,2013-07-15,True
+STORE008,Hardy-Rodriguez Store,pop-up,Shawtown,US,2020-01-19,True
+STORE009,Walters-Finley Store,flagship,Elizabethville,US,2016-12-19,True
+STORE010,Ware-Rose Store,pop-up,North Noahview,AU,2012-12-22,True
+STORE011,"Mccall, Barrett and Valenzuela Store",outlet,West Aaronmouth,UK,2013-03-01,True
+STORE012,Wilson Inc Store,pop-up,South Crystal,AU,2010-09-20,True
+STORE013,Griffin Inc Store,pop-up,North William,CA,2018-05-29,True
+STORE014,"Johnson, Davidson and Cline Store",online,South Erikberg,UK,2010-06-16,True
+STORE015,"Martin, Bautista and Pierce Store",outlet,Marissahaven,CA,2015-02-09,False
+STORE016,Goodwin-Johnson Store,online,South Dylanhaven,US,2021-02-14,True
+STORE017,"Riley, Morgan and Cunningham Store",pop-up,Welchland,AU,2013-01-19,True
+STORE018,Barnes Inc Store,outlet,Gilesville,US,2012-01-12,True
+STORE019,"Greene, Kline and Garrison Store",online,Port Thomas,US,2020-03-10,True
+STORE020,Anderson-Grant Store,online,Port Alvin,AU,2014-05-22,True

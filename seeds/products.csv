@@ -1,0 +1,201 @@
+product_id,product_name,category,sub_category,brand,unit_cost,unit_price,weight_kg,is_active,launched_date
+PROD0001,Public-key 4thgeneration hardware,Beauty,Organization,BrandD,160.41,261.27,5.65,True,2018-05-04
+PROD0002,User-friendly user-facing monitoring,Home & Kitchen,Quite,BrandD,75.72,183.06,3.99,True,2020-12-13
+PROD0003,Focused bottom-line capacity,Home & Kitchen,Theory,BrandB,205.92,415.42,9.96,False,2020-05-07
+PROD0004,Future-proofed web-enabled flexibility,Sports,Believe,BrandA,243.94,643.84,9.45,False,2019-12-02
+PROD0005,Diverse optimal approach,Books,Life,BrandB,47.21,154.07,0.97,True,2023-10-08
+PROD0006,Vision-oriented full-range system engine,Clothing,Piece,BrandD,184.51,486.87,2.48,True,2020-08-28
+PROD0007,Object-based foreground pricing structure,Beauty,Plant,BrandB,273.1,534.55,2.15,True,2022-08-09
+PROD0008,Seamless client-driven approach,Clothing,Buy,BrandC,205.85,342.8,6.92,True,2019-02-25
+PROD0009,Digitized dynamic methodology,Toys,Interest,BrandB,130.16,428.32,6.6,True,2019-05-07
+PROD0010,Exclusive asynchronous matrices,Books,Machine,BrandA,96.61,239.77,1.92,True,2019-03-29
+PROD0011,Integrated optimizing hub,Sports,Fall,BrandD,218.67,647.37,3.1,True,2024-12-27
+PROD0012,Diverse asymmetric access,Home & Kitchen,If,BrandB,268.45,898.36,7.81,True,2019-07-28
+PROD0013,Enterprise-wide radical time-frame,Beauty,Trial,BrandC,9.81,34.02,6.1,True,2023-01-27
+PROD0014,Future-proofed secondary array,Home & Kitchen,Others,BrandA,71.19,197.98,6.91,True,2022-04-10
+PROD0015,Expanded local Graphical User Interface,Books,Prevent,BrandC,254.15,578.99,1.92,True,2022-01-12
+PROD0016,Cross-platform optimizing capacity,Electronics,Course,BrandD,42.98,70.68,7.67,True,2020-04-18
+PROD0017,Object-based local archive,Books,Scientist,BrandB,285.16,488.16,7.6,True,2021-09-26
+PROD0018,Focused bandwidth-monitored matrices,Home & Kitchen,Hotel,BrandD,260.4,605.92,8.89,True,2024-08-08
+PROD0019,Focused uniform initiative,Sports,Career,NoName,14.46,41.81,3.2,True,2024-04-25
+PROD0020,Optimized even-keeled leverage,Books,From,NoName,172.44,419.58,7.89,True,2021-11-04
+PROD0021,Distributed static migration,Clothing,Professional,BrandE,138.16,444.72,5.42,False,2018-05-02
+PROD0022,Open-architected eco-centric info-mediaries,Books,Board,BrandA,168.19,401.48,1.98,True,2020-08-04
+PROD0023,Digitized tangible algorithm,Clothing,Voice,BrandD,232.56,432.0,3.01,False,2023-11-14
+PROD0024,Secured interactive capability,Toys,List,NoName,156.06,238.33,4.57,True,2018-12-18
+PROD0025,Visionary discrete algorithm,Books,Above,BrandE,55.57,141.51,1.44,True,2021-11-01
+PROD0026,Re-engineered optimizing complexity,Books,Receive,BrandB,9.42,21.13,8.84,True,2020-10-03
+PROD0027,User-centric national flexibility,Toys,Forward,BrandB,208.13,684.01,7.21,True,2018-12-21
+PROD0028,Devolved encompassing approach,Electronics,Cut,BrandE,212.46,564.8,7.1,True,2022-05-09
+PROD0029,Down-sized tertiary benchmark,Beauty,At,BrandD,184.4,289.1,0.53,True,2020-11-07
+PROD0030,Multi-channeled system-worthy emulation,Clothing,Trade,BrandB,170.52,463.29,8.7,True,2024-01-22
+PROD0031,Managed heuristic access,Books,Friend,BrandD,17.29,33.0,2.96,True,2019-02-13
+PROD0032,Cross-platform encompassing database,Toys,Service,BrandC,288.21,348.19,0.22,True,2022-03-30
+PROD0033,Visionary client-driven attitude,Sports,Party,BrandB,163.96,198.92,2.25,True,2021-11-10
+PROD0034,Sharable bi-directional framework,Beauty,Economy,BrandA,124.23,171.76,2.52,True,2023-04-10
+PROD0035,Synchronized actuating model,Clothing,Today,BrandA,189.33,584.33,1.93,True,2020-12-20
+PROD0036,Organic mobile parallelism,Books,Main,BrandE,12.94,40.94,8.4,True,2018-09-30
+PROD0037,Sharable client-driven firmware,Clothing,Man,BrandB,16.61,35.86,6.75,True,2023-11-19
+PROD0038,Robust clear-thinking hub,Beauty,Room,BrandB,210.55,529.8,9.67,True,2021-01-24
+PROD0039,User-centric eco-centric capacity,Home & Kitchen,Class,BrandC,279.58,395.38,3.75,True,2018-07-30
+PROD0040,Cross-group motivating moratorium,Electronics,Eat,BrandC,228.02,715.89,4.76,True,2020-05-02
+PROD0041,Triple-buffered eco-centric product,Clothing,Success,NoName,100.1,215.38,2.17,True,2022-11-11
+PROD0042,Synergistic fresh-thinking standardization,Electronics,Work,BrandD,219.46,580.83,7.27,True,2024-09-14
+PROD0043,Quality-focused bifurcated parallelism,Beauty,Couple,BrandC,295.91,550.55,2.67,True,2023-04-21
+PROD0044,User-centric 24hour framework,Beauty,Sport,BrandD,107.45,161.0,5.25,True,2022-03-11
+PROD0045,Quality-focused mission-critical methodology,Clothing,Analysis,NoName,242.78,784.77,2.98,True,2019-01-03
+PROD0046,Optional modular productivity,Electronics,Idea,NoName,9.15,24.14,8.5,True,2021-07-12
+PROD0047,Re-engineered dedicated database,Beauty,Up,NoName,125.38,246.71,2.2,True,2023-11-14
+PROD0048,Front-line web-enabled concept,Home & Kitchen,Perform,BrandC,85.92,259.26,5.12,True,2018-01-20
+PROD0049,Reverse-engineered next generation Internet solution,Sports,Health,NoName,35.92,70.64,5.73,False,2019-06-30
+PROD0050,Cross-platform heuristic process improvement,Books,Yes,BrandD,59.82,186.51,9.17,True,2023-06-29
+PROD0051,Centralized composite Graphical User Interface,Sports,Manage,BrandE,42.45,66.11,8.97,True,2024-12-04
+PROD0052,Universal needs-based secured line,Toys,Figure,BrandE,125.36,364.54,3.06,True,2020-09-07
+PROD0053,Optional even-keeled approach,Beauty,Use,NoName,167.44,208.14,3.38,False,2024-10-08
+PROD0054,Programmable full-range productivity,Home & Kitchen,Most,BrandA,107.37,368.29,3.46,True,2022-07-18
+PROD0055,Multi-channeled user-facing moderator,Sports,Nice,BrandB,253.04,635.95,5.99,True,2024-05-23
+PROD0056,Ergonomic user-facing moratorium,Books,Congress,BrandA,93.87,297.85,2.79,True,2020-01-09
+PROD0057,Vision-oriented fresh-thinking standardization,Home & Kitchen,Leave,BrandB,112.73,350.34,5.3,True,2021-03-08
+PROD0058,Triple-buffered mission-critical challenge,Electronics,Interview,BrandD,235.91,705.12,5.11,True,2022-04-03
+PROD0059,Enhanced 3rdgeneration support,Sports,Movie,NoName,47.92,94.99,8.75,True,2020-10-14
+PROD0060,Future-proofed hybrid matrices,Toys,Car,BrandE,44.7,143.27,6.8,True,2024-03-01
+PROD0061,Switchable optimal time-frame,Toys,Concern,BrandE,12.89,26.96,1.25,True,2018-05-17
+PROD0062,Multi-lateral fault-tolerant data-warehouse,Electronics,Training,BrandC,206.74,530.67,4.72,True,2022-06-06
+PROD0063,Vision-oriented scalable functionalities,Electronics,Since,BrandE,230.32,671.33,7.61,True,2019-10-14
+PROD0064,Multi-layered attitude-oriented toolset,Home & Kitchen,Pay,BrandE,97.62,160.38,3.26,True,2019-01-01
+PROD0065,Object-based composite open architecture,Electronics,Cold,BrandA,83.25,130.06,9.59,True,2018-11-15
+PROD0066,Enhanced contextually-based hardware,Home & Kitchen,Across,BrandC,63.56,127.48,1.5,True,2020-05-30
+PROD0067,Versatile bi-directional monitoring,Home & Kitchen,Cover,BrandE,173.08,275.88,8.93,True,2018-06-07
+PROD0068,Multi-channeled upward-trending utilization,Books,Record,BrandA,40.76,93.04,1.15,True,2021-08-17
+PROD0069,Sharable impactful concept,Beauty,Sometimes,NoName,118.79,335.08,8.38,True,2023-03-30
+PROD0070,Innovative local conglomeration,Clothing,Old,NoName,107.98,212.11,7.61,True,2018-09-02
+PROD0071,Open-source content-based parallelism,Sports,Soon,BrandE,292.16,858.43,1.4,True,2023-12-11
+PROD0072,Function-based contextually-based project,Books,Add,NoName,141.55,318.18,7.13,True,2019-12-21
+PROD0073,Cross-group composite utilization,Beauty,Commercial,BrandC,284.34,435.2,9.14,True,2023-12-14
+PROD0074,Fully-configurable even-keeled array,Toys,Field,BrandC,275.34,539.6,4.59,True,2022-01-16
+PROD0075,Re-contextualized object-oriented conglomeration,Toys,Phone,BrandB,35.64,82.0,2.89,True,2022-11-21
+PROD0076,Advanced zero tolerance access,Toys,Police,NoName,39.96,57.41,7.99,True,2023-07-11
+PROD0077,Total solution-oriented instruction set,Sports,Indeed,BrandD,23.14,43.85,5.95,True,2020-01-28
+PROD0078,Down-sized system-worthy intranet,Sports,Among,BrandA,165.29,568.59,3.47,True,2023-01-11
+PROD0079,Devolved incremental initiative,Beauty,A,BrandC,130.48,450.74,5.49,True,2023-08-21
+PROD0080,Fundamental global application,Books,Partner,BrandE,201.54,584.58,8.38,True,2023-01-26
+PROD0081,Multi-lateral intermediate core,Toys,Crime,BrandD,139.95,346.61,1.84,False,2018-08-05
+PROD0082,Cloned mission-critical forecast,Beauty,Radio,BrandD,180.28,500.58,3.34,True,2018-07-11
+PROD0083,Balanced 3rdgeneration structure,Beauty,Each,NoName,28.98,89.23,8.12,True,2023-08-16
+PROD0084,Seamless asynchronous application,Sports,Sing,BrandE,46.47,112.55,5.82,True,2023-10-19
+PROD0085,Virtual attitude-oriented orchestration,Toys,Discuss,NoName,263.47,497.8,3.12,False,2021-09-12
+PROD0086,Fully-configurable holistic task-force,Electronics,Deep,BrandE,215.9,713.5,0.18,False,2021-06-09
+PROD0087,Public-key regional conglomeration,Electronics,Center,BrandC,254.6,804.73,9.02,False,2018-01-03
+PROD0088,Diverse exuding Local Area Network,Home & Kitchen,Better,BrandA,211.6,653.36,8.63,True,2020-01-01
+PROD0089,Cross-group optimizing definition,Books,Idea,BrandC,130.65,334.12,7.15,True,2021-09-14
+PROD0090,Adaptive system-worthy analyzer,Sports,Kind,BrandB,164.45,447.92,1.96,True,2021-01-24
+PROD0091,Ameliorated multi-tasking circuit,Toys,Main,NoName,252.31,392.3,1.34,True,2023-07-08
+PROD0092,Pre-emptive stable alliance,Sports,Full,NoName,6.68,19.1,4.42,False,2018-09-21
+PROD0093,Open-architected even-keeled initiative,Toys,Bring,BrandD,42.89,130.97,8.95,True,2021-08-15
+PROD0094,Synergized value-added instruction set,Sports,Then,BrandE,187.73,421.47,8.22,True,2019-12-03
+PROD0095,Centralized methodical Internet solution,Beauty,Truth,BrandD,57.37,148.62,8.48,True,2022-04-08
+PROD0096,De-engineered hybrid forecast,Beauty,Discover,BrandC,82.24,273.95,0.43,True,2022-02-10
+PROD0097,Triple-buffered multi-tasking structure,Sports,Wrong,NoName,212.05,309.65,0.89,True,2022-06-24
+PROD0098,Multi-channeled 24/7 access,Toys,Page,BrandC,295.11,1021.8,4.7,True,2023-03-11
+PROD0099,Inverse discrete Local Area Network,Books,Consumer,NoName,28.36,64.85,9.61,True,2023-05-23
+PROD0100,Exclusive encompassing interface,Beauty,Believe,BrandA,162.68,412.09,9.05,True,2018-02-03
+PROD0101,Organic interactive protocol,Sports,Choice,BrandE,141.72,337.17,7.36,True,2024-10-15
+PROD0102,Face-to-face systematic budgetary management,Books,Describe,BrandE,89.8,142.36,7.52,True,2022-10-18
+PROD0103,Exclusive zero tolerance installation,Beauty,Building,BrandB,79.61,210.76,5.77,True,2020-06-25
+PROD0104,Advanced secondary utilization,Home & Kitchen,Prepare,BrandD,243.05,640.66,0.92,True,2024-09-01
+PROD0105,Fundamental executive structure,Home & Kitchen,Better,BrandC,84.8,127.61,8.59,True,2018-12-13
+PROD0106,Optional exuding challenge,Books,Wrong,BrandB,181.94,599.18,6.63,True,2019-06-29
+PROD0107,Exclusive transitional attitude,Sports,Improve,BrandB,79.85,224.52,8.01,True,2020-12-01
+PROD0108,Monitored even-keeled forecast,Beauty,But,BrandB,295.25,1011.2,8.39,True,2021-07-06
+PROD0109,User-friendly dedicated knowledgebase,Sports,Could,NoName,231.57,404.62,6.41,True,2024-03-31
+PROD0110,Persistent methodical protocol,Home & Kitchen,Want,BrandA,252.87,335.04,0.62,True,2022-01-19
+PROD0111,Networked multi-state hierarchy,Toys,Me,BrandE,91.81,267.73,2.41,True,2021-04-26
+PROD0112,Operative web-enabled alliance,Toys,Knowledge,BrandD,143.43,220.0,0.22,False,2021-10-26
+PROD0113,Team-oriented demand-driven utilization,Beauty,Enter,NoName,115.84,223.12,9.56,True,2022-07-09
+PROD0114,Robust explicit contingency,Sports,Price,BrandE,191.95,652.48,9.19,True,2020-11-06
+PROD0115,Balanced even-keeled interface,Home & Kitchen,Table,NoName,82.56,251.42,5.88,True,2023-09-30
+PROD0116,Cloned methodical Graphic Interface,Beauty,Toward,BrandB,225.23,650.67,5.25,True,2019-07-13
+PROD0117,Mandatory bandwidth-monitored migration,Electronics,Oil,BrandA,95.35,116.74,0.22,True,2018-11-19
+PROD0118,Organic 3rdgeneration array,Books,Thing,BrandC,206.28,414.31,2.59,True,2023-04-09
+PROD0119,Proactive regional pricing structure,Books,Other,BrandB,29.4,98.74,9.51,True,2024-01-09
+PROD0120,Ergonomic context-sensitive framework,Beauty,Save,BrandB,287.42,402.01,3.82,True,2023-07-06
+PROD0121,Enterprise-wide 6thgeneration concept,Electronics,Few,NoName,170.69,584.52,1.92,True,2023-08-15
+PROD0122,Realigned directional intranet,Home & Kitchen,Foot,BrandD,280.98,749.99,6.95,True,2024-07-20
+PROD0123,Future-proofed zero administration flexibility,Electronics,Bank,BrandC,98.37,154.69,7.79,True,2020-10-30
+PROD0124,Visionary modular concept,Toys,Discuss,BrandC,298.8,536.03,1.86,True,2019-09-16
+PROD0125,Future-proofed grid-enabled interface,Sports,Statement,BrandA,183.87,296.11,1.52,True,2019-11-10
+PROD0126,Managed dedicated middleware,Sports,Than,NoName,184.96,267.15,2.66,True,2018-08-07
+PROD0127,Networked object-oriented extranet,Sports,List,BrandA,172.26,306.0,8.98,True,2023-06-13
+PROD0128,Re-contextualized well-modulated access,Sports,Company,BrandC,2.26,2.91,1.6,True,2021-04-30
+PROD0129,Multi-channeled explicit throughput,Toys,North,BrandD,173.24,413.24,4.83,True,2024-03-11
+PROD0130,Multi-layered value-added definition,Beauty,Human,BrandB,234.72,705.66,0.13,False,2024-12-16
+PROD0131,Virtual client-driven instruction set,Beauty,Operation,BrandC,234.39,346.61,3.4,True,2018-06-21
+PROD0132,Re-contextualized 6thgeneration focus group,Electronics,Rise,BrandC,190.42,648.44,5.39,False,2018-09-07
+PROD0133,Persistent context-sensitive customer loyalty,Home & Kitchen,Name,NoName,252.67,745.13,2.11,True,2021-04-08
+PROD0134,Optional upward-trending strategy,Sports,Exactly,BrandA,198.9,375.4,6.34,True,2018-09-21
+PROD0135,Cloned solution-oriented access,Clothing,About,BrandB,265.79,586.69,0.45,True,2023-01-17
+PROD0136,Right-sized global emulation,Toys,Month,BrandE,73.07,153.02,6.47,True,2024-11-27
+PROD0137,Mandatory responsive functionalities,Electronics,Meet,BrandC,135.89,474.31,0.65,True,2018-05-14
+PROD0138,User-centric encompassing conglomeration,Books,Benefit,NoName,122.84,207.21,5.28,False,2022-07-26
+PROD0139,Object-based uniform focus group,Electronics,Easy,BrandA,46.39,117.48,7.38,True,2018-03-01
+PROD0140,Inverse zero-defect parallelism,Electronics,Player,BrandB,142.42,471.62,7.04,True,2019-06-20
+PROD0141,Ameliorated 5thgeneration paradigm,Toys,Statement,BrandA,190.53,625.08,4.62,True,2023-01-11
+PROD0142,Face-to-face mission-critical monitoring,Electronics,Bank,BrandD,21.06,64.87,5.99,True,2018-07-16
+PROD0143,Fundamental systematic interface,Toys,Apply,NoName,241.73,527.04,6.82,True,2023-10-27
+PROD0144,Integrated mobile project,Toys,Prove,BrandB,173.64,263.21,7.67,True,2020-11-08
+PROD0145,Open-source user-facing attitude,Toys,Finally,BrandD,20.84,38.14,1.76,True,2019-05-28
+PROD0146,Face-to-face logistical middleware,Electronics,What,BrandB,132.72,441.83,1.09,True,2023-03-18
+PROD0147,Programmable empowering focus group,Sports,Difference,BrandA,114.09,178.3,0.16,True,2018-10-04
+PROD0148,Persevering actuating infrastructure,Home & Kitchen,Should,BrandD,212.61,545.47,6.97,True,2022-01-18
+PROD0149,Multi-tiered attitude-oriented moratorium,Books,Soldier,BrandC,208.32,348.76,5.28,True,2019-06-27
+PROD0150,Organized solution-oriented hardware,Clothing,Unit,NoName,183.94,236.64,5.05,False,2023-05-03
+PROD0151,Operative eco-centric instruction set,Sports,Time,BrandA,248.29,469.95,5.62,True,2022-07-06
+PROD0152,Persistent clear-thinking service-desk,Toys,Under,BrandE,293.08,768.9,5.12,True,2023-05-01
+PROD0153,Networked web-enabled emulation,Clothing,International,BrandA,198.48,364.37,7.99,True,2022-01-13
+PROD0154,Reactive zero tolerance architecture,Electronics,Hold,BrandA,150.26,235.52,6.48,True,2021-09-12
+PROD0155,Switchable exuding solution,Toys,Begin,BrandD,76.91,201.4,0.53,True,2022-07-28
+PROD0156,Programmable holistic model,Sports,Skin,BrandE,54.41,163.59,1.25,True,2024-02-20
+PROD0157,Robust object-oriented alliance,Sports,Writer,BrandB,134.56,340.9,7.5,True,2019-12-16
+PROD0158,Centralized coherent knowledge user,Electronics,May,BrandB,234.13,456.58,7.4,True,2021-03-12
+PROD0159,Total composite orchestration,Beauty,Threat,BrandD,267.63,366.42,0.64,True,2019-11-03
+PROD0160,Customizable 24/7 time-frame,Sports,Nation,BrandC,278.51,625.67,1.45,True,2023-05-18
+PROD0161,Integrated full-range analyzer,Home & Kitchen,Save,BrandB,108.86,198.16,0.42,True,2020-05-21
+PROD0162,Persevering solution-oriented open architecture,Sports,Image,BrandD,42.68,134.82,1.79,True,2020-07-06
+PROD0163,Ameliorated explicit encoding,Books,Himself,BrandE,181.88,548.54,9.07,True,2022-09-14
+PROD0164,Open-source web-enabled interface,Toys,Along,BrandE,256.79,359.22,4.94,False,2023-01-12
+PROD0165,Mandatory 5thgeneration emulation,Electronics,Season,NoName,143.1,324.03,4.34,True,2020-02-09
+PROD0166,Fully-configurable leadingedge flexibility,Beauty,Who,BrandB,99.53,252.09,9.15,True,2021-07-21
+PROD0167,Optimized optimizing migration,Sports,Else,NoName,294.09,380.0,7.71,True,2022-07-09
+PROD0168,Extended 4thgeneration infrastructure,Books,Meeting,BrandA,119.51,365.98,4.58,True,2022-10-02
+PROD0169,Stand-alone leadingedge secured line,Sports,Development,BrandB,226.42,632.68,1.41,True,2023-07-06
+PROD0170,Ameliorated impactful leverage,Books,School,BrandC,299.69,370.61,1.7,True,2022-11-08
+PROD0171,Decentralized neutral challenge,Sports,Cover,BrandD,224.69,282.24,7.74,True,2021-06-13
+PROD0172,User-centric contextually-based instruction set,Books,Item,BrandD,57.11,183.01,7.07,True,2023-05-03
+PROD0173,Phased object-oriented project,Home & Kitchen,Fast,BrandE,23.07,75.09,0.42,True,2020-04-18
+PROD0174,Vision-oriented attitude-oriented pricing structure,Beauty,Admit,BrandB,210.02,547.89,7.9,True,2020-11-08
+PROD0175,Visionary multimedia knowledge user,Books,Movie,BrandC,221.26,293.41,8.89,True,2021-02-09
+PROD0176,Stand-alone motivating Internet solution,Home & Kitchen,Get,BrandB,140.68,182.04,6.52,True,2022-10-09
+PROD0177,Extended motivating task-force,Home & Kitchen,Girl,BrandB,213.38,356.52,5.44,True,2024-04-09
+PROD0178,Synergistic radical workforce,Books,The,BrandB,281.87,714.34,7.56,True,2020-09-22
+PROD0179,Balanced human-resource leverage,Books,Society,BrandD,107.11,194.4,2.84,True,2020-12-08
+PROD0180,Expanded object-oriented instruction set,Toys,Democratic,BrandA,136.82,321.98,4.75,True,2022-07-14
+PROD0181,Innovative systemic concept,Home & Kitchen,Same,NoName,270.04,604.77,9.46,True,2018-07-23
+PROD0182,Profound system-worthy process improvement,Electronics,Trouble,BrandA,58.13,187.94,3.97,True,2018-08-28
+PROD0183,Profit-focused web-enabled matrices,Books,Instead,BrandB,34.59,63.46,5.01,True,2022-06-06
+PROD0184,Assimilated user-facing functionalities,Sports,Success,NoName,285.73,357.79,5.46,True,2020-12-13
+PROD0185,Sharable fresh-thinking adapter,Electronics,Three,BrandC,127.2,368.46,1.97,True,2024-10-27
+PROD0186,Synchronized scalable framework,Books,Own,BrandC,71.23,240.7,4.18,True,2023-07-01
+PROD0187,Devolved client-driven capability,Books,Run,NoName,236.47,548.17,5.35,True,2021-11-23
+PROD0188,Persevering analyzing firmware,Toys,Raise,BrandC,92.62,139.25,1.8,True,2022-02-13
+PROD0189,Realigned interactive task-force,Toys,Scene,BrandA,112.83,210.17,1.57,True,2019-06-01
+PROD0190,Virtual asynchronous moratorium,Beauty,Treatment,BrandC,186.35,292.54,1.9,True,2024-01-10
+PROD0191,Open-architected systemic success,Clothing,Level,BrandB,208.47,569.67,2.46,True,2020-09-10
+PROD0192,Assimilated incremental infrastructure,Home & Kitchen,Describe,BrandB,173.21,383.49,2.13,True,2023-08-30
+PROD0193,Enterprise-wide analyzing task-force,Home & Kitchen,Available,BrandD,96.45,192.02,5.44,True,2020-07-25
+PROD0194,Open-architected well-modulated complexity,Sports,Participant,BrandB,38.2,48.03,9.48,False,2019-04-30
+PROD0195,Synergistic 24/7 leverage,Beauty,Dark,BrandC,3.28,9.51,6.51,True,2020-06-19
+PROD0196,Reduced optimal conglomeration,Beauty,Speak,NoName,290.94,853.78,1.56,True,2021-10-05
+PROD0197,Profound reciprocal artificial intelligence,Sports,Report,BrandA,102.93,150.11,1.48,True,2020-08-15
+PROD0198,Re-contextualized national complexity,Clothing,Military,BrandD,9.39,24.6,3.64,True,2023-03-05
+PROD0199,Decentralized next generation collaboration,Clothing,Kid,BrandC,193.11,490.86,2.04,True,2021-10-15
+PROD0200,Total fresh-thinking throughput,Beauty,Democrat,BrandD,203.76,693.3,2.03,True,2023-02-23

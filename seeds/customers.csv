@@ -1,0 +1,1001 @@
+customer_id,first_name,last_name,email,phone,city,country,acquisition_channel,customer_segment,registration_date,date_of_birth
+CUST00001,James,Santos,jesseguzman@example.net,+1-210-343-3218x1960,Robinsonshire,UK,paid_search,returning,2024-09-20 07:33:32,1970-02-14
+CUST00002,Lindsay,Blair,howardmaurice@example.com,3268542351,South Christianport,US,referral,at_risk,2022-06-09 05:17:49,1999-05-04
+CUST00003,Jeremy,Roberts,barbara10@example.net,,Port Jesseville,NG,referral,new,2022-02-19 08:56:39,1975-07-11
+CUST00004,Angela,Cohen,onelson@example.net,452.955.3419x283,East Lydiamouth,NG,email,returning,2024-05-21 20:43:57,1976-08-22
+CUST00005,Brenda,Hurst,julieryan@example.net,639-453-7672,Coxberg,US,paid_search,at_risk,2023-11-29 19:43:37,1982-05-20
+CUST00006,Nicole,Potter,tasha01@example.net,801-922-6916,Danielchester,ZA,social,new,2023-06-13 13:27:31,1963-10-05
+CUST00007,Carol,Burns,kathryn88@example.org,5484281489,West Natashaport,CA,referral,loyal,2022-05-25 01:48:56,1968-01-26
+CUST00008,Sarah,Campos,allison96@example.org,991.417.1822,Lake Larry,AU,organic,churned,2022-03-09 11:56:59,2008-02-15
+CUST00009,Carlos,Johnson,jonescrystal@example.org,+1-557-587-1331x5098,Chadbury,ZA,social,churned,2023-04-01 10:28:42,1970-02-20
+CUST00010,Emily,Joyce,ujenkins@example.org,838.729.9737x6311,North Richardmouth,UK,social,new,2022-10-26 17:02:17,1997-10-23
+CUST00011,Corey,Pearson,nancyjones@example.net,633-938-7262,North Sarabury,AU,direct,loyal,2022-12-28 15:04:23,1964-03-11
+CUST00012,Jill,Brown,kennethnovak@example.net,973.460.2606x4746,Brianshire,CA,direct,new,2022-09-10 16:11:03,1980-08-25
+CUST00013,Leslie,Green,ksandoval@example.net,220.381.2191x36193,Johnfurt,UK,paid_search,at_risk,2024-08-04 06:02:59,1962-04-25
+CUST00014,Eric,Bass,nicole35@example.com,+1-647-451-0799x1183,Cherylhaven,KE,referral,returning,2023-08-13 11:07:27,1955-10-17
+CUST00015,Melissa,Wagner,jenniferharris@example.net,+1-641-624-1182,Rebeccaton,US,paid_search,new,2024-11-29 12:16:09,1960-04-08
+CUST00016,Russell,Williams,davenportbrandi@example.org,(340)405-2427x86801,Rachelton,NG,direct,loyal,2023-05-06 00:56:31,2003-01-09
+CUST00017,Kimberly,Jenkins,vjohnson@example.com,431.458.6923,West Erik,KE,email,returning,2022-11-27 07:17:31,1992-07-19
+CUST00018,William,Frazier,rasmussenjoshua@example.net,(707)633-7543x3036,Sheilaville,NG,social,churned,2023-02-16 11:26:54,2001-11-11
+CUST00019,April,Drake,jonathanfletcher@example.org,329-840-1965x569,West Ryan,UK,paid_search,churned,2023-10-28 13:10:14,2005-09-02
+CUST00020,Martha,Torres,christinaturner@example.net,895-814-8465x64823,South Kristi,US,paid_search,returning,2024-02-06 15:36:14,1987-07-14
+CUST00021,John,Alvarez,lindsayhernandez@example.org,577-673-8721x48951,South Robertshire,AU,referral,at_risk,2024-11-23 02:10:42,1965-09-07
+CUST00022,Laurie,Contreras,samanthamartinez@example.org,001-967-263-2016x328,Stephaniemouth,US,direct,new,2024-04-01 22:48:45,1987-11-07
+CUST00023,Joseph,Flores,sjones@example.org,001-586-687-2774x3487,East Edwardfurt,ZA,direct,loyal,2024-11-25 00:00:16,1992-02-28
+CUST00024,Karen,Castaneda,wwoods@example.com,001-831-266-5876x036,Medinaside,US,direct,loyal,2022-06-23 06:57:59,1997-10-09
+CUST00025,Anthony,Long,ncalhoun@example.net,873.446.7065,North Dawnberg,US,direct,loyal,2024-02-17 15:12:10,2001-04-28
+CUST00026,Andrew,Ryan,fking@example.com,(804)665-3755,Jeffreyland,CA,paid_search,churned,2024-09-19 13:45:49,1996-10-13
+CUST00027,Tamara,Higgins,katie29@example.net,+1-500-933-0923x2719,West Daniel,AU,organic,new,2024-04-03 21:01:04,1956-09-27
+CUST00028,Deborah,Smith,estanley@example.net,296-763-1931x4919,Shortville,CA,paid_search,new,2023-07-18 20:54:13,1978-05-10
+CUST00029,John,Marshall,mariahmiller@example.com,(672)762-8498x776,Rogersfort,US,direct,at_risk,2023-01-10 04:20:37,2000-06-24
+CUST00030,Katherine,Vaughn,allenrichard@example.net,(273)554-5494,Westtown,UK,paid_search,at_risk,2022-04-18 12:25:46,1960-04-23
+CUST00031,John,Martinez,michael74@example.com,763.849.5788,West David,NG,email,returning,2024-05-04 02:09:49,1983-10-12
+CUST00032,Brandon,Brown,alexis82@example.com,001-723-437-4989x41343,Heidiberg,KE,social,at_risk,2024-04-17 18:24:55,1989-03-09
+CUST00033,Glenda,Hernandez,kvasquez@example.net,001-371-309-4777x52047,Christopherbury,NG,email,new,2024-11-09 10:18:17,1961-08-28
+CUST00034,Eric,Thompson,colleenbaker@example.org,001-269-399-3867x74964,East Aaronmouth,NG,referral,returning,2023-01-21 02:35:28,1991-12-01
+CUST00035,Brian,Sparks,rebekahserrano@example.org,340.534.4713x4936,Scottmouth,KE,organic,returning,2024-07-03 02:38:15,1991-11-18
+CUST00036,Brenda,Smith,perezemily@example.net,001-664-288-7719x065,Barbaraburgh,US,referral,returning,2022-04-15 16:51:58,1980-04-25
+CUST00037,Sierra,Cervantes,robert74@example.net,+1-374-429-6717x5655,South Christopherview,UK,direct,churned,2023-03-09 14:23:05,1972-07-06
+CUST00038,Todd,Johnson,andrea47@example.net,001-268-508-7603x85977,Lake Eric,ZA,email,returning,2024-06-14 02:43:38,1984-07-28
+CUST00039,Stephen,Thomas,edavenport@example.org,+1-661-631-7127,New William,AU,email,at_risk,2022-05-27 12:43:14,2001-12-25
+CUST00040,Andrea,Daniels,wryan@example.com,946-458-4044,Cantuborough,US,organic,at_risk,2022-03-26 03:38:53,2007-05-12
+CUST00041,Tammy,Rivera,ihanna@example.net,896.436.0576,Port Meganville,UK,paid_search,churned,2023-06-12 02:07:04,1983-04-03
+CUST00042,Christina,Young,courtney78@example.org,702.862.1745x961,Wendyland,AU,paid_search,new,2023-11-28 21:31:31,1978-05-19
+CUST00043,Ashlee,Sparks,ryan38@example.com,617-724-0050,East Christian,US,organic,churned,2023-11-20 09:06:41,2001-07-14
+CUST00044,Kevin,Hayden,alexandermichael@example.net,+1-637-492-3747x407,Stephenport,ZA,paid_search,returning,2022-01-23 22:12:45,1965-12-08
+CUST00045,Catherine,Gomez,swall@example.org,(271)236-9594x4064,New John,AU,organic,returning,2023-09-24 08:12:51,1995-06-05
+CUST00046,Benjamin,Kramer,courtneyberger@example.net,,New Michaelberg,ZA,email,loyal,2023-08-12 17:08:31,1960-02-26
+CUST00047,Karen,Perez,linda71@example.org,956-623-2858x8424,Coffeyside,ZA,referral,at_risk,2023-10-20 02:51:43,1974-10-07
+CUST00048,Madison,Blankenship,rose31@example.net,(904)281-7549x6513,Debraville,US,referral,churned,2022-08-29 11:14:38,1962-10-14
+CUST00049,Nicole,Pena,umatthews@example.org,9477113826,Gilbertview,NG,email,churned,2022-04-05 16:39:46,1957-02-10
+CUST00050,Elizabeth,May,rushmadison@example.org,(637)573-5158x506,North Kristinbury,US,paid_search,new,2024-04-05 01:49:03,2007-10-15
+CUST00051,John,Thompson,michele22@example.net,001-431-283-9335,East Alexisbury,AU,organic,churned,2024-07-13 08:31:00,1986-08-03
+CUST00052,Jeffrey,Gilbert,william17@example.net,9249026811,Stephentown,US,email,churned,2023-01-18 11:34:24,1958-08-08
+CUST00053,Shawn,Jacobs,hvang@example.com,666.717.7115x9212,Port Jacquelineside,UK,direct,loyal,2024-05-28 01:11:13,1993-08-01
+CUST00054,Stephanie,Mcdaniel,qedwards@example.com,367.736.5766,Jonesland,KE,social,at_risk,2023-01-06 18:51:26,1960-04-26
+CUST00055,Caroline,Bell,morgan60@example.com,352-880-9885,East Diane,US,email,churned,2023-05-07 03:56:24,1967-04-07
+CUST00056,Sandra,Bell,whitejacqueline@example.com,258-651-4936,Port Douglas,UK,referral,loyal,2024-05-24 13:55:27,1990-03-21
+CUST00057,Christopher,Williams,larry59@example.net,720-418-3667,Port Christine,UK,social,loyal,2022-07-25 18:20:19,1991-02-06
+CUST00058,Elizabeth,Williams,erika97@example.net,876-379-7643x815,Joyceton,CA,referral,churned,2022-09-03 01:13:41,1955-10-14
+CUST00059,Andrew,Morse,sandersjudy@example.com,532-744-5107x6226,Barbarashire,KE,organic,returning,2022-01-13 03:39:59,1976-10-24
+CUST00060,Randy,Collins,hchapman@example.org,+1-364-516-0529x7516,Jeffreyburgh,NG,paid_search,loyal,2023-02-15 20:00:15,1959-06-05
+CUST00061,Steven,Elliott,thompsonkendra@example.com,+1-418-483-5523x1243,Maldonadoshire,UK,direct,loyal,2023-03-14 16:38:06,1989-06-16
+CUST00062,Marie,Jones,steven00@example.com,+1-755-327-1774x490,New Brookefurt,ZA,organic,new,2024-02-25 03:00:55,1979-11-26
+CUST00063,Christopher,Lucas,vgarcia@example.net,+1-407-293-5978,East Jasminemouth,US,social,returning,2024-09-12 07:50:17,1983-02-26
+CUST00064,Tamara,Morrison,umitchell@example.net,+1-725-354-6659x051,West Christopher,AU,referral,at_risk,2024-09-16 17:18:29,1990-07-20
+CUST00065,Jeanne,Miller,kyle62@example.net,,Schneidermouth,KE,paid_search,churned,2024-05-21 08:07:25,1998-06-24
+CUST00066,William,Fernandez,chrisrichard@example.org,+1-581-468-5054x23573,Lake Matthewberg,UK,email,returning,2022-02-25 23:13:34,1987-01-13
+CUST00067,John,Sheppard,karen73@example.net,(522)992-7065,Mckeeborough,ZA,organic,loyal,2022-03-06 23:29:34,1974-11-16
+CUST00068,Sarah,Dawson,brett75@example.net,001-577-446-8862,West Christopherburgh,CA,referral,at_risk,2022-11-23 08:13:15,1969-11-01
+CUST00069,Debra,Moody,jeffrey51@example.net,826.313.7506x06853,North Justin,UK,paid_search,returning,2024-08-22 03:56:17,1999-05-11
+CUST00070,Adam,Miller,katherineharrison@example.net,,Jasonberg,CA,email,returning,2023-10-03 11:26:59,1984-06-19
+CUST00071,Allen,Robertson,copelandvincent@example.net,001-998-361-4341x0369,Lake Douglas,AU,organic,at_risk,2023-02-19 11:14:16,1978-02-16
+CUST00072,Jon,Smith,ywilliams@example.com,+1-253-896-2185x188,West Johnville,CA,social,returning,2022-12-12 12:55:48,1996-04-08
+CUST00073,Lisa,Thompson,dennis58@example.com,,Pollardfort,CA,social,new,2022-12-13 07:11:32,1988-11-10
+CUST00074,Jon,Mullins,ihays@example.com,(717)604-3030,West Michael,KE,referral,loyal,2023-03-10 14:32:02,1996-10-06
+CUST00075,Wanda,White,acostachristian@example.net,+1-754-615-6676x5277,Manuelland,UK,referral,loyal,2022-02-12 21:01:21,1972-10-04
+CUST00076,Laurie,Shelton,lambertrichard@example.net,647-296-2757x0596,East Melindamouth,KE,social,at_risk,2022-03-01 10:19:54,1957-03-22
+CUST00077,Alyssa,Sanders,scott19@example.org,935-756-9092,Johnville,NG,paid_search,loyal,2024-07-30 17:06:14,1956-10-01
+CUST00078,Yolanda,Gonzalez,Heather,(578)668-1447,Port Charles,ZA,referral,returning,2022-03-10 22:50:59,1964-07-12
+CUST00079,Kristy,Johnson,gallowaylaura@example.org,001-771-555-1884x422,Tannerside,CA,referral,loyal,2023-07-20 19:09:38,1962-04-04
+CUST00080,Zachary,Anderson,dawn77@example.net,314-467-8669,Port Tammy,CA,referral,loyal,2024-10-27 12:52:39,1978-04-23
+CUST00081,Joshua,Weber,kingcynthia@example.net,7186242253,New Danielleshire,CA,referral,returning,2024-11-01 23:34:10,2005-04-14
+CUST00082,Anthony,Small,katiebutler@example.net,(229)695-9001,Dawnport,KE,direct,returning,2022-10-26 00:19:01,1980-12-22
+CUST00083,Kathleen,Robertson,jessica56@example.org,+1-464-771-0276x77359,West Johnville,ZA,organic,loyal,2024-08-14 04:03:33,1969-07-21
+CUST00084,Steven,Koch,james27@example.net,421.704.6963,Johnsonfurt,NG,direct,loyal,2023-03-22 16:55:07,1982-03-02
+CUST00085,Jessica,Gallagher,booneryan@example.com,939.650.0479,Brandonton,NG,email,returning,2023-12-24 08:00:58,1985-08-09
+CUST00086,Angela,Diaz,theresalong@example.com,658.341.6878,East Carrie,KE,referral,loyal,2024-10-20 11:44:10,1976-08-26
+CUST00087,Matthew,Clayton,francisco94@example.net,4007257872,Ericksonport,KE,social,returning,2022-05-26 01:43:37,1980-07-19
+CUST00088,Alexandria,Griffith,jennifersilva@example.org,9556169409,Hernandezbury,AU,referral,new,2022-11-06 08:06:07,1957-01-19
+CUST00089,Timothy,Bennett,aprilhoffman@example.net,001-913-207-5626x368,South Rhonda,UK,direct,at_risk,2023-12-09 11:08:43,1973-07-10
+CUST00090,David,Rhodes,timothy84@example.com,(549)973-3484x344,Huangfurt,KE,organic,new,2024-02-07 23:43:00,1998-10-02
+CUST00091,Brent,Stein,gilbertbrenda@example.org,001-624-404-1574x73384,Lake Jesse,KE,referral,at_risk,2023-10-23 10:35:56,1960-09-08
+CUST00092,Robin,Thompson,amandasharp@example.org,271-320-8267x73454,North Wendy,US,email,returning,2022-03-20 00:16:37,1976-06-02
+CUST00093,Mark,Simon,znelson@example.org,924.400.4991x5478,Jennifertown,NG,social,at_risk,2023-12-23 19:09:19,1994-06-03
+CUST00094,Joe,Molina,shari04@example.com,493-929-6685x1612,Kevinshire,AU,referral,at_risk,2024-08-09 17:20:02,1955-12-26
+CUST00095,Julie,Obrien,susanmendoza@example.com,+1-753-501-7426x8414,Milesfort,CA,paid_search,loyal,2022-09-05 05:50:12,1995-07-09
+CUST00096,Erin,Love,markmeyer@example.org,+1-533-491-8785x19108,Davishaven,AU,organic,loyal,2024-03-20 19:27:56,1978-12-28
+CUST00097,Jeffery,Jones,fosterlisa@example.net,9726867908,Cooperland,NG,organic,returning,2022-12-31 06:33:15,1984-01-23
+CUST00098,Christopher,Brandt,ykane@example.com,7178046226,Lake Michelle,KE,paid_search,new,2022-08-23 07:22:28,1961-08-31
+CUST00099,Jacob,Golden,johnreed@example.com,+1-868-823-0047,North Lisachester,AU,organic,returning,2023-10-07 11:23:46,1987-12-21
+CUST00100,Karen,Parsons,moralesjimmy@example.org,2335119079,New Victoria,KE,organic,churned,2023-10-15 16:05:08,1967-10-16
+CUST00101,Brandon,Cooper,conniesimmons@example.com,001-695-299-5342x8364,Floydmouth,CA,email,at_risk,2023-08-14 21:37:57,1992-04-13
+CUST00102,Deborah,Nielsen,paulscott@example.com,(824)862-8733x42708,Christopherborough,NG,paid_search,at_risk,2024-04-16 02:19:01,1958-02-09
+CUST00103,Robin,Dominguez,suzannewilson@example.com,(299)501-3983x7354,South Rose,AU,social,at_risk,2022-12-07 20:37:53,1984-08-21
+CUST00104,Joyce,Smith,lawrence09@example.org,001-746-578-5445x87717,Phillipsborough,NG,referral,new,2022-09-14 09:18:48,1972-11-10
+CUST00105,Susan,Warren,sabrinaweaver@example.net,(493)978-5477x7252,Port Elizabethtown,US,direct,at_risk,2023-09-05 02:08:23,1977-03-27
+CUST00106,Alyssa,Hill,patelrobert@example.org,+1-931-220-3875x0997,Andrechester,CA,email,loyal,2022-07-30 19:14:36,1998-02-08
+CUST00107,Stephen,Sanchez,laura15@example.com,(611)782-3398,West Gabriella,AU,social,at_risk,2022-11-25 19:16:02,2000-04-25
+CUST00108,Jason,Parrish,jacobsonsamantha@example.org,+1-801-766-6870x0217,Nelsonland,KE,referral,new,2023-01-27 21:21:51,1991-08-27
+CUST00109,Peggy,Rivera,ashleyatkinson@example.net,689-402-5039x261,Port Vanessa,KE,organic,new,2023-06-28 15:28:02,1993-10-05
+CUST00110,Ryan,Frazier,jperez@example.com,650.916.3159x99650,Millerport,UK,paid_search,returning,2023-01-20 03:23:23,1997-09-04
+CUST00111,David,Lopez,rward@example.org,001-211-642-6265x511,Hawkinshaven,UK,email,loyal,2024-01-06 15:38:09,1977-01-02
+CUST00112,Rachel,Stein,fhughes@example.net,2156819956,New Adriana,KE,direct,new,2023-07-28 01:24:32,1991-09-14
+CUST00113,Michael,Raymond,yevans@example.org,(824)644-7212,Wheelerborough,US,social,churned,2022-09-12 09:37:54,1979-08-24
+CUST00114,James,Edwards,kevinmorrison@example.net,(740)865-9657,Novakport,KE,paid_search,new,2024-11-18 05:20:13,1994-04-30
+CUST00115,Lauren,Guerra,nhahn@example.com,+1-479-235-6465x1939,Port Melaniechester,US,direct,loyal,2024-07-08 19:00:29,1991-01-18
+CUST00116,Jacqueline,Burnett,ystephens@example.com,(943)842-6617,North Kaylastad,NG,organic,loyal,2024-11-28 23:01:33,1964-03-12
+CUST00117,Michael,Johnson,peter98@example.org,+1-509-965-6101x438,West Robertland,NG,direct,loyal,2024-04-07 14:10:56,1961-07-12
+CUST00118,Andrew,Cooper,evanslisa@example.org,001-925-745-7387x5717,Lake Laurenbury,US,email,loyal,2022-01-20 15:42:22,1982-09-23
+CUST00119,Shannon,Jordan,njohnson@example.org,+1-425-886-7362,Lake Jasonview,UK,email,returning,2024-09-14 08:19:48,1995-04-03
+CUST00120,Candice,Carr,orose@example.com,391-682-5537,West Michaelmouth,ZA,referral,at_risk,2024-03-21 12:07:42,1988-02-06
+CUST00121,Cynthia,Steele,baileyhenderson@example.com,+1-849-891-2513x41252,New Garrett,CA,social,returning,2023-12-24 03:45:01,1970-09-08
+CUST00122,Jennifer,Wallace,fortiz@example.com,(557)890-5072,North Ariana,ZA,email,churned,2022-05-15 15:01:37,1997-07-24
+CUST00123,Amber,Sherman,adamsamy@example.com,940.343.8427,Paynechester,AU,social,returning,2024-08-06 02:48:54,1960-10-21
+CUST00124,Linda,Hudson,christinaglover@example.org,+1-734-807-4517x1339,Candiceburgh,CA,social,churned,2024-01-28 09:10:44,1972-07-13
+CUST00125,Philip,Thomas,jenniferpoole@example.net,001-444-594-8126x042,Courtneyfurt,NG,paid_search,new,2024-12-25 06:01:29,1979-05-03
+CUST00126,Troy,Morris,brobinson@example.org,+1-716-384-5775x9017,Matthewshire,ZA,paid_search,at_risk,2023-01-10 22:24:20,1962-04-20
+CUST00127,Michael,Miller,erik41@example.net,550.401.7012x7706,North Randy,US,organic,loyal,2024-09-30 09:00:19,1971-07-28
+CUST00128,Heather,Woods,dominguezlisa@example.com,001-936-211-0371x293,South Christopher,KE,referral,loyal,2022-12-11 05:42:45,1998-02-04
+CUST00129,Kaitlin,Gillespie,nbell@example.net,255-442-6221,Heathland,KE,referral,loyal,2024-01-06 04:25:47,2002-11-25
+CUST00130,Justin,Pugh,angelagreene@example.net,(619)365-6523,Port Melanieport,CA,paid_search,new,2023-07-01 12:26:49,1966-04-08
+CUST00131,Robert,Payne,sarah26@example.net,+1-383-264-0376x137,Port Thomas,ZA,direct,returning,2022-10-27 04:03:46,2007-09-17
+CUST00132,Danielle,Medina,zhenderson@example.org,809-610-4300,West Christopher,KE,referral,churned,2022-10-25 13:09:54,1959-07-26
+CUST00133,Cheryl,Brown,christopherhamilton@example.com,528.256.9146,North Alexander,UK,social,returning,2024-07-16 01:58:17,1962-08-26
+CUST00134,Joseph,Brown,wiseanthony@example.com,4276588425,South Spencerstad,NG,paid_search,loyal,2023-07-15 14:37:17,1958-04-26
+CUST00135,Samantha,White,sanchezthomas@example.com,001-225-224-1913,New Lindachester,KE,paid_search,at_risk,2022-03-12 16:56:53,1967-04-12
+CUST00136,Casey,Marshall,lindajarvis@example.com,265.441.9518,Kiaraport,AU,email,at_risk,2022-06-09 08:44:40,1972-09-22
+CUST00137,Rachel,Hodges,brittany73@example.net,+1-570-953-4949,East Adam,ZA,email,new,2023-06-14 06:26:16,1977-02-09
+CUST00138,Jennifer,Davis,dvasquez@example.org,585.505.0641,Port April,KE,direct,new,2022-04-12 12:10:47,1992-07-10
+CUST00139,Jaclyn,Moss,kellyrosales@example.com,(871)491-8261x990,Shawnbury,CA,organic,returning,2022-08-24 16:47:34,1959-05-03
+CUST00140,Shannon,Ford,herreratami@example.org,729.812.1277,North Ericport,NG,referral,returning,2022-07-04 00:11:39,1999-03-07
+CUST00141,Angela,Pierce,anthonysullivan@example.com,001-690-635-2135x680,South Curtisberg,CA,referral,at_risk,2024-03-22 18:54:58,1961-10-25
+CUST00142,Scott,Anderson,osbornjames@example.net,6323365199,Davidmouth,KE,organic,returning,2023-04-20 09:24:02,1958-01-23
+CUST00143,Christine,Sanchez,joshua20@example.net,001-566-470-6625,Victorside,UK,paid_search,returning,2024-08-29 16:53:26,1980-10-07
+CUST00144,Michael,Stephens,Kimberly,246-826-3838,Coopershire,AU,direct,churned,2024-05-07 11:45:45,1982-01-02
+CUST00145,Lisa,Stark,wrightjohn@example.net,(542)405-9304x0785,Port Wendybury,KE,social,at_risk,2023-12-31 23:36:25,1985-11-21
+CUST00146,Benjamin,Brown,lweaver@example.com,(452)523-9559x0599,North Alisha,ZA,direct,churned,2022-04-21 13:46:25,1955-06-01
+CUST00147,Matthew,Morris,janet69@example.org,+1-732-352-5002x921,Lake Stacy,US,referral,returning,2024-10-24 02:41:25,1997-05-07
+CUST00148,Antonio,Guzman,xrosales@example.net,452.289.5392x6442,Lake Ariana,UK,organic,new,2024-10-03 01:34:21,2005-01-09
+CUST00149,Kristin,Le,jason15@example.com,(951)235-5215,South Samuelchester,ZA,referral,loyal,2022-09-15 18:02:59,2006-09-28
+CUST00150,George,Bennett,jose11@example.com,(676)258-6179x32710,New Shellyland,KE,email,loyal,2023-11-14 04:49:38,1973-04-16
+CUST00151,Brandon,Armstrong,donna43@example.org,+1-570-862-9620x153,Hernandezstad,NG,organic,at_risk,2024-02-17 10:57:18,1955-07-31
+CUST00152,Thomas,Jacobson,tanthony@example.com,649-373-1032,Christopherside,UK,direct,churned,2023-05-16 17:01:10,1975-12-02
+CUST00153,Robert,Avila,millermaurice@example.net,(265)427-0477x434,New Bruce,KE,social,churned,2024-07-01 01:31:45,1975-11-23
+CUST00154,Lindsey,Martinez,kthompson@example.org,468.379.3741x60898,Millerchester,NG,direct,at_risk,2022-03-04 11:56:43,1966-01-29
+CUST00155,Ashley,Aguilar,jrodriguez@example.org,+1-929-245-1168x6854,North Annaville,KE,email,new,2023-03-09 02:25:43,1997-01-09
+CUST00156,Heather,Williams,richard99@example.net,+1-256-446-7997,Hannahton,KE,organic,returning,2024-01-01 03:15:27,1994-11-26
+CUST00157,Scott,Mcintyre,jessica91@example.org,950-754-4471x324,Figueroahaven,KE,email,churned,2023-05-28 07:58:18,2001-05-04
+CUST00158,John,Bryant,nancygonzalez@example.org,2824148628,Janetview,CA,organic,at_risk,2022-02-27 00:10:05,1974-11-25
+CUST00159,Patricia,Curry,Frank,786.710.3579x727,West Anthonyton,ZA,referral,at_risk,2024-03-10 09:32:19,1964-01-05
+CUST00160,Jeffrey,Franklin,deborahburke@example.org,001-233-933-4680,Jenniferview,NG,email,at_risk,2023-10-04 22:59:10,1977-11-03
+CUST00161,Vanessa,Davidson,gabrielle71@example.com,(757)643-7489x6910,Joseport,CA,email,at_risk,2022-03-22 04:13:35,1965-05-12
+CUST00162,Richard,Flores,racheltrujillo@example.net,,Lake Anthony,ZA,paid_search,returning,2022-07-08 15:05:33,1981-09-27
+CUST00163,Kelly,Ruiz,marywalter@example.org,746-666-0993x5387,Jessicaside,US,paid_search,new,2023-04-28 17:36:17,1995-10-25
+CUST00164,Michelle,Silva,steven17@example.org,(751)635-3465,South Pamelahaven,UK,email,loyal,2023-12-18 20:01:27,1961-09-23
+CUST00165,Lawrence,Brown,freemancrystal@example.org,+1-768-446-0223x56972,Hillburgh,AU,email,returning,2024-03-01 12:07:25,1985-12-03
+CUST00166,Stephanie,Mcclain,johnsonjames@example.com,(971)829-6666,North Erica,NG,referral,returning,2023-12-11 14:14:02,1988-08-05
+CUST00167,Stephen,Meyer,colonkenneth@example.com,635.442.1689,Ryanberg,AU,social,churned,2022-04-19 10:42:30,1973-07-17
+CUST00168,Jonathan,Nichols,jennifer06@example.net,453.326.0332x3098,New Virginiaville,CA,referral,churned,2023-02-20 00:55:07,1990-01-07
+CUST00169,Robert,Garcia,heathermccoy@example.com,9014676184,Cindyberg,NG,email,loyal,2024-10-22 04:22:28,1977-07-30
+CUST00170,Benjamin,Crawford,michaelortiz@example.org,589-614-1173,Lake Sarah,AU,social,returning,2023-06-01 10:15:35,1972-11-25
+CUST00171,Steven,Garcia,dawn74@example.com,3013197218,Port Benjamin,ZA,email,new,2024-12-19 12:37:34,1970-10-12
+CUST00172,Joseph,Cruz,ian66@example.com,+1-356-711-0022x55794,Marshburgh,ZA,email,at_risk,2023-05-10 06:28:23,1961-05-15
+CUST00173,Scott,Brown,timothyfreeman@example.com,001-702-216-9797x296,Alexanderhaven,UK,email,new,2024-10-28 00:06:46,1996-01-22
+CUST00174,Patricia,Salazar,elizabeth62@example.net,001-593-958-8916,Lake Sarahhaven,ZA,organic,at_risk,2022-07-16 02:48:07,2000-05-14
+CUST00175,Christopher,Jimenez,stevenslaurie@example.com,821.575.3540x8386,Davidfort,KE,paid_search,at_risk,2022-06-04 21:31:17,1994-11-17
+CUST00176,Lisa,Richard,xclements@example.org,6165608801,Annfort,ZA,social,loyal,2024-10-14 04:01:01,1993-05-12
+CUST00177,Jennifer,Rodriguez,travisunderwood@example.net,(371)213-0554x885,East David,ZA,social,churned,2024-08-26 04:47:40,2000-07-18
+CUST00178,Brandon,Mcconnell,tamarasmith@example.net,973.951.6091,Glassburgh,ZA,email,churned,2023-08-14 07:46:37,1992-01-17
+CUST00179,Linda,Taylor,raymond54@example.com,(821)569-9586,Meganside,KE,social,returning,2022-02-25 18:24:55,2000-12-30
+CUST00180,Jennifer,Craig,anna99@example.net,001-783-333-9452x288,Nataliechester,KE,direct,new,2022-05-21 09:35:08,1998-03-21
+CUST00181,Miranda,Stevenson,howardshaun@example.net,610.562.0034x24420,Lake Deborah,US,organic,loyal,2023-11-21 05:32:07,1975-12-28
+CUST00182,Shane,Lucero,kimberlybrandt@example.com,540.766.6580x04397,East Sydneyhaven,UK,paid_search,churned,2022-03-29 04:16:35,1961-09-14
+CUST00183,Eric,Morris,jmckinney@example.org,2647842294,Port Sarahport,UK,paid_search,new,2023-10-03 02:24:09,1981-05-18
+CUST00184,Michael,Ware,zdaniels@example.org,001-385-415-8328,Markport,UK,email,churned,2024-08-04 19:30:02,1966-12-15
+CUST00185,Angel,Black,cruzamber@example.com,001-798-878-0157x39930,Williehaven,AU,social,new,2022-08-11 07:48:55,1978-12-29
+CUST00186,Roger,Garcia,ellenayala@example.net,2433581128,Lucasland,UK,organic,at_risk,2023-12-24 17:53:54,1994-12-19
+CUST00187,Crystal,Hamilton,rhondarussell@example.com,(607)350-1102,South Emilyside,AU,direct,loyal,2023-06-21 19:37:12,1955-09-10
+CUST00188,Thomas,Ferguson,qfoster@example.org,001-691-990-1581x4491,Lake Peter,AU,email,new,2023-12-11 16:04:24,1997-08-24
+CUST00189,Stacey,Torres,armstrongphillip@example.net,+1-342-245-0882,Jasonhaven,CA,direct,loyal,2023-01-04 11:40:10,1962-12-05
+CUST00190,Jessica,Freeman,emily41@example.org,(939)343-1290,Michaelbury,CA,organic,churned,2022-02-04 01:58:02,1960-09-05
+CUST00191,Kristen,Joseph,ujackson@example.org,+1-713-757-7594x929,Hillstad,NG,direct,at_risk,2024-12-01 08:27:29,1962-07-01
+CUST00192,Jessica,Mcclain,josemercado@example.org,001-657-477-5478x1291,Port Bonniefurt,ZA,social,returning,2023-03-21 14:05:28,1996-02-23
+CUST00193,Randy,Shaw,dennis88@example.org,808.548.8725,Port Tamara,ZA,direct,returning,2024-09-15 22:50:05,2007-06-02
+CUST00194,Jamie,Velez,bakerjim@example.net,+1-928-527-2299x27503,Paulmouth,US,social,at_risk,2024-09-02 22:47:13,2002-02-06
+CUST00195,Zachary,Bennett,pdiaz@example.org,4518844989,New Richard,US,social,loyal,2022-02-21 19:55:11,1998-09-10
+CUST00196,Lisa,Guerrero,jacobcox@example.net,(677)590-8272x318,Shepherdville,NG,social,churned,2023-10-08 11:04:41,1980-11-24
+CUST00197,Zachary,Sullivan,brianscott@example.org,473.292.6030x2992,Lake Jessicaport,CA,email,loyal,2024-02-19 12:15:52,2005-08-01
+CUST00198,Brittany,Hall,gary57@example.net,479.477.2369,Andersontown,US,paid_search,returning,2023-06-11 04:13:11,1966-02-07
+CUST00199,Ryan,Fisher,princekimberly@example.net,962.491.2799x08811,Lake Alyssabury,ZA,referral,loyal,2024-11-16 15:10:33,2005-02-11
+CUST00200,Becky,Wilson,adammanning@example.org,865.699.1624x7314,South Diamondmouth,NG,organic,at_risk,2022-05-21 06:44:06,1977-01-17
+CUST00201,Kristen,Olson,afischer@example.net,726-694-4869,Angiefort,NG,email,loyal,2023-07-27 13:52:09,1968-10-29
+CUST00202,Madeline,Ruiz,paulfields@example.org,795-262-1372x1386,Davisview,NG,referral,loyal,2022-06-18 07:26:07,1967-02-18
+CUST00203,Sarah,Holmes,mgonzales@example.net,290-466-9849,North Kristen,ZA,email,loyal,2024-08-05 17:30:46,1982-06-09
+CUST00204,Jillian,Jones,hwillis@example.org,001-739-820-5302x146,New Justinside,US,social,at_risk,2024-10-05 13:24:03,2003-11-16
+CUST00205,Leah,Frye,gordonmatthew@example.org,(854)339-3769x042,Heatherfurt,UK,email,at_risk,2022-06-30 09:17:07,1985-03-24
+CUST00206,Justin,Ross,zachary04@example.org,001-735-877-9071x41633,Charlesburgh,NG,email,churned,2023-07-31 08:18:42,1980-08-20
+CUST00207,David,Miller,marykelly@example.org,(539)542-3733x343,Austinside,ZA,email,churned,2022-08-29 01:01:52,2006-02-25
+CUST00208,Wayne,Long,imendoza@example.org,459.257.9472x8463,South Tiffany,KE,social,returning,2023-09-26 23:39:46,1992-05-21
+CUST00209,Michael,Jimenez,josephmullen@example.com,450.603.6915x594,South Jaclyn,CA,organic,loyal,2023-11-20 18:31:10,1975-02-10
+CUST00210,Linda,Thompson,laurenrodgers@example.com,(847)529-2931x4386,Taylorhaven,US,email,loyal,2024-04-25 19:09:30,1983-09-06
+CUST00211,Sarah,Scott,jordan58@example.net,374-948-9061x20347,South Davidborough,ZA,email,new,2022-10-22 20:34:33,1985-12-14
+CUST00212,Crystal,Duncan,daniellemcfarland@example.com,+1-982-445-5877x1694,North Fernandobury,US,organic,loyal,2024-10-26 13:48:34,1971-12-29
+CUST00213,Jackie,Miller,jessicastanley@example.net,+1-444-296-4759x8762,South Dakota,UK,organic,churned,2023-01-14 08:54:23,1958-10-04
+CUST00214,David,Roberson,joanramos@example.org,680.506.8114x9216,North Elizabethmouth,UK,social,returning,2022-11-18 19:23:11,2001-03-08
+CUST00215,Amy,Taylor,iproctor@example.com,,New Carla,UK,paid_search,churned,2024-07-14 19:48:21,1988-10-28
+CUST00216,Lisa,Charles,eric00@example.net,+1-796-888-4578x3174,Justinside,ZA,organic,returning,2023-01-25 09:03:56,1955-10-27
+CUST00217,Maria,Walker,frankmclaughlin@example.com,874.806.4930x8536,South Colleenhaven,NG,social,new,2022-01-24 02:01:59,1995-11-25
+CUST00218,Andrew,Williams,jackie73@example.com,+1-944-984-6312x241,East Teresaport,AU,referral,new,2022-09-28 16:22:09,1969-08-24
+CUST00219,Christopher,Christensen,cterry@example.com,001-970-731-2073x564,North Joseph,NG,referral,new,2022-04-09 17:36:55,1976-03-05
+CUST00220,Jill,Davis,joanjohnson@example.com,+1-872-934-6013,South Paul,US,direct,churned,2023-12-04 03:59:00,2006-04-29
+CUST00221,Randy,Sanchez,alexis49@example.org,520-888-1474x35031,New Kristenfort,US,email,at_risk,2023-04-14 13:35:37,1991-11-12
+CUST00222,Tony,Stewart,deanna81@example.org,(251)232-7195,Lindamouth,AU,organic,new,2023-10-25 04:37:56,1994-03-28
+CUST00223,Jessica,Hill,ashleystephens@example.com,6659240778,North Amanda,CA,referral,churned,2023-05-16 09:11:56,1979-03-13
+CUST00224,James,Vega,barrettamber@example.com,585-770-8620x959,New Justin,NG,referral,loyal,2024-05-01 20:12:34,1977-02-05
+CUST00225,Jonathan,Diaz,sfox@example.net,211-881-0220x31731,North Sarahborough,ZA,direct,new,2023-12-06 19:44:12,1990-02-18
+CUST00226,Susan,Davis,davenportchristian@example.org,670-258-6509,New Paul,KE,paid_search,at_risk,2024-10-14 01:28:05,1965-08-12
+CUST00227,Sarah,Orr,diane89@example.com,+1-439-828-8619x57612,Meganchester,ZA,email,at_risk,2023-12-03 11:11:14,1995-11-18
+CUST00228,Adam,Joyce,caitlin82@example.com,(259)239-8368x45776,Port Leslie,CA,direct,loyal,2023-10-09 05:13:05,1996-04-08
+CUST00229,Jonathan,Evans,michael93@example.org,001-448-488-9921x075,Carrollborough,AU,organic,new,2023-08-05 10:57:12,1994-04-18
+CUST00230,Molly,Perez,nichole66@example.org,001-257-727-9194x0961,Lake Kimberlyfurt,KE,social,returning,2022-05-13 14:36:50,1958-03-31
+CUST00231,David,Miller,zroberts@example.org,305.589.2583x20679,New Raymondland,NG,social,new,2024-05-14 07:00:16,1976-07-02
+CUST00232,Daniel,Gutierrez,kimberly59@example.org,(522)378-3769x38983,Michaelmouth,ZA,email,new,2023-10-01 04:03:21,1973-08-21
+CUST00233,Sara,Melton,rodriguezbrian@example.net,+1-704-425-9792x7033,Alexanderville,NG,referral,returning,2023-03-23 19:36:05,1971-07-20
+CUST00234,Bradley,Jackson,qaguilar@example.net,405.238.3388x4879,Jamesview,US,social,churned,2022-08-29 08:45:32,1958-03-11
+CUST00235,Jacob,Mason,idelacruz@example.org,+1-301-764-5104x6368,Castrotown,UK,email,churned,2023-07-25 23:40:09,1957-06-26
+CUST00236,Stacy,Perez,bzamora@example.net,245.676.2055x54384,Pennyberg,US,referral,loyal,2024-08-23 19:32:36,1960-01-12
+CUST00237,Michelle,Parker,biancasutton@example.org,(489)536-3926x4957,South Wendy,CA,social,loyal,2022-02-14 23:27:10,2007-02-05
+CUST00238,Susan,Turner,cannonnicole@example.com,(792)451-8812,Edwinborough,KE,email,new,2022-01-10 11:38:25,1961-01-13
+CUST00239,Dennis,Mathis,howardhailey@example.com,(509)594-9993,Josephstad,US,direct,churned,2022-08-09 09:28:13,1965-02-16
+CUST00240,Michelle,Burns,thompsonstephanie@example.com,(577)522-3306x0463,Michellebury,UK,social,loyal,2022-12-01 04:44:06,1978-01-15
+CUST00241,Randall,Moss,richjohn@example.net,001-909-965-6999x88081,Blackton,US,organic,returning,2023-05-19 21:52:14,1965-06-10
+CUST00242,Sharon,Horton,sharpdaniel@example.net,964.947.2649x082,South Robert,US,social,at_risk,2022-09-02 12:39:58,1979-04-11
+CUST00243,Alexandria,Cruz,mccarthycynthia@example.org,(379)337-1452,South Andrea,AU,social,returning,2024-10-25 06:51:47,1957-09-14
+CUST00244,Rachel,Horne,lroberts@example.org,(659)622-2206,New Kathytown,CA,direct,churned,2024-03-06 21:39:17,1979-09-08
+CUST00245,Jack,Brown,christine83@example.org,280.597.3397x7671,Benjaminton,UK,email,churned,2024-01-26 22:59:02,1990-09-24
+CUST00246,Robert,Thompson,mark10@example.org,,Cherylshire,UK,paid_search,loyal,2022-03-27 02:25:10,1997-02-08
+CUST00247,Megan,Brown,Katherine,(879)350-1455,Taylorview,KE,email,returning,2023-03-26 15:22:16,1972-10-29
+CUST00248,April,Welch,sara99@example.com,(783)639-0198x17946,Mortonbury,NG,referral,loyal,2022-07-20 16:23:31,1992-12-07
+CUST00249,James,Campbell,michael30@example.net,801.207.1396,West Kevinside,AU,organic,at_risk,2022-04-22 23:10:09,1972-07-18
+CUST00250,Debbie,Olson,sandra77@example.org,5157569902,Mcclainside,NG,email,at_risk,2022-05-01 22:55:42,2002-11-12
+CUST00251,Matthew,Brooks,montesjuan@example.org,760.784.9588x039,New Catherine,CA,paid_search,churned,2023-03-26 17:54:33,1965-04-23
+CUST00252,Neil,Johnson,javier42@example.org,745-904-6173,North Scott,US,email,new,2023-12-16 17:39:20,1956-09-12
+CUST00253,Adam,Randolph,hhughes@example.org,582.235.7845x2182,West Steventon,US,email,loyal,2023-01-13 23:29:44,1960-11-03
+CUST00254,Anita,Garcia,ericwilson@example.net,001-340-694-3533x44857,Andreaview,US,referral,new,2023-06-12 09:58:21,1962-11-18
+CUST00255,Patrick,Miller,dberger@example.org,001-449-232-1495x870,Whiteshire,CA,social,returning,2024-04-04 06:22:53,1988-09-27
+CUST00256,Katie,Ruiz,bryantgabrielle@example.net,001-379-954-5381x792,East Michelle,UK,referral,returning,2023-01-03 00:44:28,1988-01-29
+CUST00257,David,Garcia,justinbailey@example.net,(962)955-7701x715,West Angelaland,KE,email,at_risk,2024-10-15 07:08:50,1997-05-18
+CUST00258,Brittany,Mueller,njones@example.net,+1-476-996-3938,Bradleymouth,NG,direct,churned,2024-05-25 17:34:55,1984-03-28
+CUST00259,Carmen,Jennings,zthompson@example.org,721.397.1997,Murphyton,UK,email,new,2023-05-18 02:04:35,1960-03-05
+CUST00260,Laura,Frazier,erinstewart@example.net,(990)522-7846,Robbinsstad,CA,referral,new,2023-12-30 10:38:42,2007-11-13
+CUST00261,Ryan,Lawrence,daniel40@example.org,001-209-286-2405,Jenniferfurt,AU,organic,new,2023-07-01 17:21:25,1975-08-08
+CUST00262,Charles,Smith,whitney22@example.org,+1-832-472-3865,Barrettberg,ZA,organic,churned,2023-07-27 19:32:02,1959-11-12
+CUST00263,Melanie,Young,rogersmith@example.com,+1-767-596-9278x6876,Robertside,NG,direct,new,2024-07-11 20:54:03,1985-12-04
+CUST00264,Christopher,Kennedy,hblack@example.net,4096751971,Lake Cynthiashire,UK,social,churned,2023-11-30 15:17:15,1971-12-10
+CUST00265,Austin,Livingston,susan44@example.org,7588077879,Jessicashire,AU,organic,loyal,2024-01-09 20:44:07,1969-03-07
+CUST00266,Alexis,Rodriguez,david44@example.com,+1-379-629-0490x4712,New Joanne,UK,direct,at_risk,2022-05-12 00:01:04,1990-04-25
+CUST00267,Scott,Walsh,ptownsend@example.net,(424)937-2805x129,New Jessica,CA,social,loyal,2023-11-14 14:49:54,1973-09-01
+CUST00268,Sara,Cole,dustin60@example.com,+1-841-902-7674x7836,Suzanneton,NG,organic,loyal,2023-08-25 19:56:10,1960-07-15
+CUST00269,Jessica,Chapman,vmejia@example.org,+1-656-894-5441,New Matthew,AU,social,loyal,2022-04-13 09:22:19,1991-12-19
+CUST00270,Austin,Harvey,jeffrey44@example.org,(358)900-1061,New Dianeborough,UK,social,new,2024-10-16 22:28:59,2005-10-03
+CUST00271,Heather,Contreras,rlivingston@example.com,+1-911-319-2692x1244,Jonathanland,CA,direct,at_risk,2024-06-24 06:06:13,1970-01-28
+CUST00272,Daniel,Fernandez,chelseywhite@example.com,3669504427,Robinsonville,CA,referral,at_risk,2022-07-20 07:39:58,2003-10-01
+CUST00273,Rebecca,Andrews,sadams@example.com,001-241-201-1947x072,Mendozafurt,KE,direct,churned,2024-09-26 15:10:03,2000-02-11
+CUST00274,Kathleen,Roberts,amanda51@example.com,001-218-330-6719x85546,East Angela,CA,organic,loyal,2022-05-26 04:10:44,2006-08-29
+CUST00275,Kyle,Ferguson,ibrown@example.net,+1-534-961-5717x32030,Levytown,ZA,email,returning,2023-04-25 19:21:42,1957-05-05
+CUST00276,Andrew,Meadows,johnsondonald@example.net,4505613878,East Jacquelineberg,CA,organic,churned,2022-12-18 22:08:12,1956-02-21
+CUST00277,Erika,Nguyen,ronaldcain@example.net,+1-504-317-9291x1179,West Mary,US,direct,loyal,2024-04-18 12:06:44,1997-05-31
+CUST00278,Cheyenne,Strickland,andersonkylie@example.net,001-909-525-1142x62582,South Christophertown,UK,paid_search,churned,2024-08-18 01:52:59,1964-11-20
+CUST00279,Caitlyn,Love,sharonbishop@example.org,994-867-2324,Lake Margaretport,CA,direct,returning,2022-09-15 03:44:50,1973-10-25
+CUST00280,Gina,Schmitt,joshualee@example.org,5839318195,Jimenezburgh,ZA,email,returning,2023-11-22 00:55:41,1990-11-24
+CUST00281,Eric,Johnson,yangsara@example.org,9052436459,North Pattymouth,ZA,email,returning,2024-04-09 13:22:43,1986-10-17
+CUST00282,Javier,Lynch,bbrown@example.org,363-953-1531x36363,South Nathaniel,AU,email,loyal,2023-07-26 10:06:17,1979-08-22
+CUST00283,Kathleen,Robinson,yorkstephen@example.org,654.435.2090,Cassandraburgh,UK,paid_search,churned,2023-08-17 05:14:10,1986-01-07
+CUST00284,John,Hamilton,blairjill@example.org,+1-931-668-7397,New Sophia,AU,social,churned,2022-08-03 23:52:16,2003-10-23
+CUST00285,Karen,Steele,chavezjohn@example.net,8609078068,Dodsonberg,US,social,new,2022-06-09 08:49:20,1974-05-17
+CUST00286,Jackson,Savage,tingram@example.com,210.974.2799,Padillatown,UK,email,new,2022-09-07 00:52:37,2000-12-24
+CUST00287,Michael,Williams,jill08@example.net,565-380-4649,Diazton,US,email,new,2022-12-11 22:10:36,1974-10-03
+CUST00288,Michael,Adams,karenhodges@example.com,(381)983-2538,Ramirezland,US,social,returning,2023-09-08 20:52:30,1975-02-20
+CUST00289,Keith,Frye,zmiller@example.org,378.581.7884x795,East Joshuaberg,KE,direct,loyal,2022-02-13 18:54:28,1981-09-07
+CUST00290,Mary,Stone,carterbryan@example.org,880.946.8275,Robertmouth,ZA,email,returning,2022-08-15 21:06:46,1990-02-18
+CUST00291,Kayla,Williams,Tara,979-788-7749x24243,Justinburgh,US,organic,loyal,2023-12-30 17:41:35,1988-03-02
+CUST00292,Anna,Johnson,scottwood@example.org,(284)722-2231,Tiffanyberg,KE,referral,churned,2022-12-02 00:11:29,1975-02-22
+CUST00293,Mark,Thornton,adamrodgers@example.net,+1-928-741-0672,Kempshire,CA,organic,new,2023-10-20 12:04:52,1990-09-22
+CUST00294,Michael,Nguyen,owilliamson@example.com,001-675-217-0281,New Alicia,AU,organic,new,2023-01-06 09:40:08,1996-10-14
+CUST00295,Paul,Smith,bhernandez@example.com,001-243-701-8718x63759,Michaelmouth,NG,referral,returning,2024-02-16 10:59:02,2001-09-19
+CUST00296,Kevin,Mcneil,Douglas,437-367-4266,Carlshire,CA,paid_search,churned,2022-08-12 00:55:57,1995-06-15
+CUST00297,Bobby,Mckenzie,marisaroberts@example.com,406-546-2879,Troymouth,NG,social,new,2023-10-10 02:45:56,1967-04-12
+CUST00298,Carol,Cox,wilsonjoshua@example.org,9245471462,Cunninghamview,NG,referral,new,2024-03-28 04:55:03,1988-08-30
+CUST00299,Rhonda,Kelly,brianward@example.net,415.789.0429x0257,Kellyland,AU,social,loyal,2023-08-30 13:10:12,1982-08-12
+CUST00300,Robert,Mccall,taylorjuan@example.com,001-721-492-8554x45189,North Jeffery,UK,direct,new,2022-01-26 05:33:15,1982-01-21
+CUST00301,Hannah,Taylor,sandramendoza@example.com,389.388.8167,Prestonhaven,US,social,churned,2024-06-22 22:55:41,1995-11-07
+CUST00302,Brad,Rodriguez,smithtodd@example.com,824-301-3223x42321,South Davidview,ZA,direct,at_risk,2023-06-10 21:57:23,1957-09-02
+CUST00303,William,Jones,ethan89@example.org,601-719-3932x5012,New Jayborough,UK,organic,at_risk,2024-12-16 05:59:25,2006-06-27
+CUST00304,Roger,Palmer,whitemichael@example.com,(480)913-8759,Rodriguezmouth,UK,organic,loyal,2022-02-27 10:51:20,1961-12-06
+CUST00305,Larry,Cherry,cruzstephen@example.net,782-975-4801,Perezchester,NG,email,loyal,2023-04-27 16:28:00,1970-10-12
+CUST00306,Sara,Levine,gneal@example.net,(431)875-2071x67811,West Theresamouth,CA,organic,loyal,2022-02-26 21:19:16,1965-12-28
+CUST00307,John,Crawford,dylan71@example.org,(813)967-4994x6579,North Cory,AU,direct,at_risk,2023-03-01 10:15:12,1958-03-07
+CUST00308,Ebony,Henry,msparks@example.com,370-326-9524,Amyside,KE,email,loyal,2023-08-24 15:09:42,1984-05-08
+CUST00309,Paul,Gallagher,tjordan@example.net,001-606-416-7567x70028,Kellerside,AU,organic,at_risk,2024-03-17 16:00:25,1985-09-15
+CUST00310,Michael,Harmon,garzadavid@example.com,782.280.6479x6954,Port Patriciamouth,CA,social,new,2024-07-24 21:05:12,1975-07-20
+CUST00311,Diane,Henderson,andrewnguyen@example.com,(355)765-0333x49114,Adamsfort,AU,referral,at_risk,2022-05-05 09:11:07,1986-07-17
+CUST00312,Melanie,Cobb,tara37@example.net,469-665-9171x35785,West Joseph,US,direct,loyal,2022-09-16 20:58:02,1971-02-19
+CUST00313,Denise,Turner,wsimmons@example.org,001-663-391-9195,Ryanside,ZA,organic,new,2024-08-13 03:19:28,1971-12-27
+CUST00314,Brian,Gonzalez,umichael@example.net,(964)698-7820x82973,Hernandezberg,ZA,direct,returning,2024-11-08 15:32:56,1994-12-10
+CUST00315,Steven,Castro,hernandezanthony@example.com,001-846-565-1364x42493,Hendersonton,ZA,email,new,2022-02-18 09:00:23,1966-01-31
+CUST00316,Emily,Blackwell,lesterrichard@example.com,720-644-8207x001,Hahnberg,CA,social,at_risk,2022-07-16 02:11:47,1967-11-21
+CUST00317,Julie,Walls,mark96@example.net,001-581-389-8471,East Daniel,AU,social,loyal,2024-05-31 04:24:47,1966-09-22
+CUST00318,Michael,Baldwin,sylviasuarez@example.org,876-949-0785x158,Andrewton,NG,social,at_risk,2023-11-21 15:15:22,1999-12-24
+CUST00319,Michele,Martin,christopher34@example.org,+1-803-648-6451x83760,Welchchester,US,organic,returning,2023-05-04 09:08:19,1997-03-19
+CUST00320,Darlene,Mccoy,shawn00@example.net,717-876-5612x481,North Richard,US,social,loyal,2024-02-15 05:42:26,1988-09-05
+CUST00321,Michael,Long,lauren31@example.com,691-412-3829x65772,Duffyshire,CA,direct,at_risk,2024-12-29 16:25:55,1967-04-11
+CUST00322,Susan,Jackson,jburke@example.org,2898317342,North Jenniferchester,AU,paid_search,at_risk,2022-11-07 23:11:22,1996-05-14
+CUST00323,Ricky,Thomas,jessica36@example.org,571.533.3447x626,Theresabury,CA,direct,loyal,2022-05-17 09:04:33,1988-02-12
+CUST00324,Jonathan,Davis,verickson@example.net,859.571.0725,North Marvinbury,CA,paid_search,returning,2022-04-11 21:06:15,1980-05-03
+CUST00325,Natalie,Anderson,jorgegordon@example.com,(499)200-4896x465,Jenniferchester,UK,paid_search,returning,2023-07-16 13:24:19,1962-11-23
+CUST00326,Monica,Davenport,edwardstiffany@example.com,,Saraport,CA,email,churned,2024-02-07 10:28:22,2003-03-25
+CUST00327,Jorge,Mccarthy,brianwhite@example.com,294-585-6257x287,Wilsonfort,CA,email,at_risk,2022-07-21 14:13:19,1957-07-16
+CUST00328,Whitney,Smith,anna93@example.net,(487)477-1215x134,South Samantha,NG,organic,returning,2024-03-27 15:21:16,1968-06-04
+CUST00329,Diane,Rivera,rgibson@example.net,315.904.1659x1520,Lake Cindymouth,KE,referral,loyal,2023-05-08 11:38:53,1972-08-07
+CUST00330,Christopher,Phelps,johnwise@example.com,001-892-630-4501x8961,South Kimberly,KE,referral,returning,2022-07-19 08:39:39,1970-06-25
+CUST00331,Rodney,Avila,kalvarez@example.net,001-921-947-6492x51583,Christinachester,US,organic,churned,2022-07-20 10:41:50,1988-10-21
+CUST00332,Kevin,Joyce,zkim@example.com,308-657-3278,Mckenziehaven,KE,paid_search,loyal,2022-08-26 16:49:48,1978-01-18
+CUST00333,Michael,Richards,kguerrero@example.com,001-808-310-8186,North Joymouth,CA,paid_search,churned,2024-03-17 01:54:42,1964-11-22
+CUST00334,Christian,Hendrix,tammy23@example.org,(960)616-4597,Monicaville,NG,organic,churned,2023-03-03 08:16:34,1978-05-15
+CUST00335,David,Smith,hannah64@example.org,9066102776,Port Allenborough,UK,paid_search,churned,2024-09-22 17:44:36,2000-11-27
+CUST00336,Rachel,Rodgers,hhenderson@example.org,972.436.8314,Maynardfort,US,organic,new,2024-07-29 01:12:49,1956-06-01
+CUST00337,Brittany,Carr,benjamin67@example.net,893.934.9605x016,Hallton,CA,direct,returning,2022-03-12 14:56:19,1983-05-19
+CUST00338,Jesse,Robinson,jessica75@example.com,(295)481-4671x79576,Sandramouth,AU,direct,churned,2024-06-07 18:49:15,1962-05-01
+CUST00339,Kevin,Clark,agarcia@example.com,566-457-2934x1722,North Michaelview,UK,direct,at_risk,2023-03-26 23:44:31,1974-04-21
+CUST00340,Kayla,Carrillo,tomchaney@example.com,(528)301-5619,Paulahaven,UK,email,at_risk,2023-04-08 01:08:18,1987-05-29
+CUST00341,Eric,Carter,crystalpitts@example.com,207-371-1991,Gillfort,UK,social,loyal,2024-01-23 06:11:26,1994-03-16
+CUST00342,Christopher,Watson,gpeterson@example.org,225-552-1376,Wardbury,CA,referral,churned,2023-06-21 12:20:51,1963-06-01
+CUST00343,Ryan,Long,morganrichard@example.org,001-286-332-6667x85072,Lake Sandraberg,CA,email,returning,2022-06-14 22:49:26,2003-03-19
+CUST00344,Paige,Weber,isabellagriffin@example.org,2846668455,Terryfurt,AU,referral,at_risk,2022-08-07 20:17:56,1996-06-22
+CUST00345,Brittany,Allen,andrewzamora@example.net,610-785-6288x4318,Jessicahaven,ZA,social,churned,2023-01-21 16:11:12,1961-03-26
+CUST00346,Vanessa,Cunningham,pmorgan@example.net,6542851017,West Kevin,NG,email,at_risk,2023-05-01 18:51:26,1990-09-22
+CUST00347,Christopher,Coleman,jenniferpoole@example.org,001-992-368-3158x935,South Jason,AU,referral,at_risk,2023-04-25 07:13:22,1959-07-08
+CUST00348,William,Rice,toddellis@example.net,+1-486-498-8649x76776,South Thomas,US,social,at_risk,2023-01-09 23:00:51,1994-12-11
+CUST00349,Kevin,Tucker,davidtorres@example.com,+1-651-296-1159,East Kristen,AU,social,churned,2024-07-17 05:06:51,1977-09-24
+CUST00350,Kathleen,Wagner,kimberly79@example.org,643-927-0185x1067,Gillmouth,CA,direct,loyal,2022-01-13 16:52:32,1963-04-11
+CUST00351,Kyle,Brewer,jasminearmstrong@example.net,001-651-399-6636x5807,East Stephanieside,NG,referral,returning,2023-09-19 10:24:05,1985-12-14
+CUST00352,Christopher,Ferguson,kristin39@example.com,4982378018,Richardton,NG,email,churned,2023-07-18 03:51:57,1981-06-05
+CUST00353,Douglas,Scott,pettyamber@example.com,6563260856,East Kristopherchester,NG,organic,returning,2023-03-11 12:44:33,1991-05-07
+CUST00354,Shelly,Lam,qorozco@example.com,7954200461,East Johnshire,CA,referral,loyal,2022-05-31 04:32:49,1967-11-30
+CUST00355,Kathryn,Pearson,angela91@example.org,586.214.0578x61706,West Ashley,NG,organic,new,2022-08-13 02:40:37,1979-01-06
+CUST00356,Sarah,Olson,denise20@example.org,+1-283-925-8238x6870,Maryfurt,AU,referral,at_risk,2022-03-02 10:49:04,2008-05-04
+CUST00357,Susan,Flores,natalie39@example.net,+1-339-484-0289x1416,Cynthiamouth,CA,referral,loyal,2022-08-20 08:54:37,1969-11-06
+CUST00358,Kristin,Banks,ifarmer@example.org,+1-455-837-9502x09700,New Anthonymouth,ZA,social,churned,2022-09-10 10:30:55,1991-01-04
+CUST00359,Michael,Davis,changerin@example.net,(269)556-2017x537,Lindseybury,AU,direct,churned,2023-06-07 12:54:40,1967-10-17
+CUST00360,Carrie,Thompson,donnaknight@example.net,950.447.9303x6149,Lake Calvin,CA,direct,new,2023-04-11 17:00:08,1969-02-20
+CUST00361,Melissa,Morris,pdavidson@example.org,001-938-243-0894,Hillhaven,KE,direct,new,2023-10-10 01:44:48,1980-02-09
+CUST00362,Jeremiah,Norris,beardlindsey@example.net,(580)730-4687x506,East Jamesmouth,ZA,referral,churned,2024-07-16 06:24:12,1971-11-07
+CUST00363,Christine,Duran,april31@example.net,+1-710-276-0954x3173,Rileyland,UK,referral,churned,2022-12-20 11:25:34,2007-01-11
+CUST00364,Melissa,Morales,byrdanita@example.com,8653120704,Halltown,US,referral,new,2023-08-14 14:31:23,1979-05-30
+CUST00365,Craig,Curtis,npope@example.net,,South Zacharyshire,UK,email,returning,2022-10-24 08:57:19,1965-07-31
+CUST00366,Jacob,Taylor,nolson@example.com,609-719-3928,North Davidshire,AU,direct,new,2023-09-30 11:58:43,1978-06-24
+CUST00367,Michele,Henderson,younglori@example.net,+1-254-498-2274x9545,East Danielle,KE,email,churned,2022-08-03 12:05:17,1966-01-17
+CUST00368,Nancy,Lozano,gmurphy@example.com,753-677-9599,Robinsontown,NG,social,churned,2023-08-09 09:02:45,1989-03-26
+CUST00369,Douglas,Alexander,jonesanthony@example.org,001-237-793-3756x362,Bradleytown,KE,direct,loyal,2023-07-05 08:46:34,1965-12-06
+CUST00370,Matthew,Clark,nicholascobb@example.org,323-242-5832x3024,Allenstad,CA,referral,loyal,2024-08-05 17:18:12,1990-05-29
+CUST00371,Kelly,Hernandez,hinesbrenda@example.net,896.511.2233x86559,North Crystal,ZA,social,returning,2022-12-16 07:39:02,1970-03-22
+CUST00372,Jennifer,Fox,victor72@example.com,(489)873-1791,Baldwinfort,CA,referral,loyal,2024-12-08 06:00:32,1980-06-27
+CUST00373,Selena,Brooks,ronald69@example.org,001-869-503-3373,East Karenport,AU,email,loyal,2023-03-24 01:33:56,1978-12-09
+CUST00374,Hayden,Hall,ystewart@example.org,(839)707-8956x776,West Rachelport,KE,organic,loyal,2022-08-16 13:01:32,2000-01-14
+CUST00375,Cassandra,Taylor,julie43@example.net,781.643.1115x08353,Alanport,UK,paid_search,churned,2023-11-19 04:58:36,1970-04-26
+CUST00376,Latoya,Edwards,dsharp@example.com,(966)590-7826x333,South Kayla,UK,organic,churned,2023-02-26 04:33:37,1992-05-15
+CUST00377,Jeremiah,Simmons,wcochran@example.com,677.280.5292,Farmerside,NG,paid_search,returning,2024-06-30 14:37:36,1971-04-05
+CUST00378,Jacob,Rodriguez,stacybrown@example.com,001-809-802-2599,Fowlerport,AU,organic,returning,2022-03-23 13:00:37,1960-04-27
+CUST00379,Shawn,Wood,jamie48@example.org,382-809-7023,East Markchester,UK,email,at_risk,2022-01-09 01:10:41,1976-02-09
+CUST00380,Erik,Andrews,qmeyers@example.com,528-667-1632,Brianahaven,CA,social,loyal,2024-01-12 16:34:15,1993-05-14
+CUST00381,Keith,Ibarra,vjohnston@example.org,943.902.7169x385,Reedport,KE,referral,returning,2024-09-30 08:49:11,1976-02-09
+CUST00382,Nicole,Medina,allenmonica@example.com,(363)829-6762,Lake Jessicaborough,US,paid_search,at_risk,2024-04-11 07:55:22,2003-07-18
+CUST00383,Steven,Cooper,jonesheather@example.net,(281)951-1856x72438,Foleyfurt,ZA,email,at_risk,2022-10-01 01:52:40,1957-05-19
+CUST00384,Craig,Phillips,mckenzie20@example.net,412-957-7711x837,Jacksontown,CA,organic,new,2022-10-17 10:12:03,1991-04-13
+CUST00385,Carly,Williams,cvaughn@example.org,(275)323-0837,Wangbury,CA,social,at_risk,2023-04-09 12:52:04,1975-03-27
+CUST00386,Jennifer,Williams,roblesmaria@example.org,331.506.0053,Port Markside,UK,referral,at_risk,2024-09-23 05:51:34,1988-08-06
+CUST00387,Cameron,Briggs,alexander37@example.org,+1-238-866-1331x552,Bradleyborough,UK,direct,at_risk,2023-02-28 20:06:13,1977-03-02
+CUST00388,Rhonda,Cole,bjones@example.net,001-497-718-9241x95625,New Briana,KE,social,loyal,2024-10-04 01:49:45,2007-10-07
+CUST00389,Nicholas,May,nicholasphillips@example.org,309.214.3639,Lake Carly,NG,direct,at_risk,2024-06-01 00:25:05,2005-07-06
+CUST00390,Laurie,Horton,knoxelizabeth@example.org,001-552-545-0864x0355,New Monique,KE,organic,returning,2023-10-27 09:55:58,1983-01-07
+CUST00391,Joel,Miller,thompsonana@example.org,(570)417-1302,Collinsborough,US,social,at_risk,2022-08-07 10:23:26,1968-05-11
+CUST00392,Roberto,Lynch,raymond27@example.com,(993)344-9734,Wolffort,CA,social,churned,2023-01-01 20:52:07,1956-06-05
+CUST00393,Brooke,Hernandez,fsimmons@example.com,,West Oscar,KE,paid_search,new,2024-06-08 22:24:56,1971-08-03
+CUST00394,Tara,Brooks,asullivan@example.com,268-797-1527x3230,Parkershire,AU,direct,churned,2024-11-03 08:52:15,1959-02-26
+CUST00395,John,Woods,curtissara@example.net,9167923645,Crystaltown,KE,social,loyal,2024-12-28 22:30:26,1992-05-06
+CUST00396,Renee,Liu,fmccarthy@example.net,+1-324-897-2439x9201,Port Ronald,AU,paid_search,at_risk,2024-08-12 18:53:51,1992-01-18
+CUST00397,Kim,Butler,lisasmith@example.org,686.294.6119x52436,Penachester,AU,referral,returning,2024-07-29 23:35:05,1964-06-03
+CUST00398,Scott,Durham,lisalee@example.com,(522)237-2817x932,Port Danaland,ZA,organic,churned,2023-01-20 10:10:47,1970-11-30
+CUST00399,Nicholas,Meyer,davisalexa@example.org,(614)215-0937x7100,Sarahfort,NG,organic,new,2023-11-25 23:58:18,1995-07-01
+CUST00400,Jessica,Barron,smithmonica@example.com,+1-765-755-5356x690,North Carolyn,NG,paid_search,returning,2024-04-30 17:50:37,2001-06-09
+CUST00401,Ricardo,Salazar,erica39@example.com,735-279-7863x050,West Ronniefort,KE,paid_search,churned,2023-05-25 17:06:43,2007-09-07
+CUST00402,Peggy,Friedman,marisa87@example.org,001-916-349-3289x802,Batesbury,ZA,organic,at_risk,2024-01-30 08:49:39,1968-04-11
+CUST00403,Elizabeth,Livingston,qlynn@example.org,(511)660-2564,Davismouth,US,referral,at_risk,2022-07-24 23:14:29,2001-08-04
+CUST00404,Joy,Pineda,carterdaniel@example.com,001-591-656-6863,New Michaelmouth,AU,social,new,2024-11-11 02:35:53,2005-12-11
+CUST00405,Daniel,Smith,aprilguzman@example.org,001-704-709-8366,Stewartport,CA,direct,new,2022-12-05 11:56:58,1999-10-02
+CUST00406,Tina,Cook,ycarter@example.org,972.594.2095x4814,Port Jessica,US,email,new,2024-04-20 16:02:15,1998-05-01
+CUST00407,Justin,Horton,hmyers@example.net,001-902-776-4208x656,Lake Melissa,ZA,direct,at_risk,2023-03-22 23:31:02,1976-04-01
+CUST00408,James,Curtis,phyllis33@example.net,(959)904-7292,Jessicashire,ZA,email,at_risk,2023-08-05 16:54:53,1960-10-12
+CUST00409,Austin,Allen,brittney26@example.org,(266)320-1572,Turnerburgh,NG,paid_search,loyal,2022-05-05 15:56:11,1989-12-23
+CUST00410,Laura,White,vhill@example.org,(517)264-7501x1117,Cookechester,NG,paid_search,returning,2022-07-04 06:57:54,1971-03-12
+CUST00411,Priscilla,White,molinajared@example.net,(915)318-2606,North Angela,AU,direct,churned,2022-01-06 09:29:37,1997-10-22
+CUST00412,George,Rowland,huntermichael@example.net,202-393-2184,East Kevinhaven,UK,email,loyal,2023-10-21 20:38:20,2003-04-29
+CUST00413,Susan,Guzman,benjaminthomas@example.org,387-229-7585x9883,New Michael,KE,organic,new,2022-08-29 23:20:38,1962-03-10
+CUST00414,Heather,Lee,chadoconnor@example.net,+1-861-484-4626x714,Annehaven,US,paid_search,returning,2024-10-22 13:57:13,1987-06-11
+CUST00415,Dustin,Yates,danielle55@example.com,(825)366-0931x41818,Alejandrofurt,NG,direct,new,2022-04-15 12:47:12,2007-04-17
+CUST00416,George,Potts,andrea91@example.org,361.712.8497,Whiteside,UK,referral,returning,2023-01-16 04:21:01,1984-08-13
+CUST00417,Isaac,Andersen,erikabarnes@example.com,(279)724-0822x2694,Shawview,UK,direct,churned,2022-03-29 16:23:10,2005-11-13
+CUST00418,Erica,Randolph,angela70@example.com,234.314.6511x13129,South Tyler,ZA,social,returning,2023-05-11 09:35:29,1991-09-10
+CUST00419,Rebecca,Thompson,emilymacias@example.net,+1-281-960-9306x85389,Maryhaven,NG,paid_search,at_risk,2023-04-14 18:35:36,1974-02-07
+CUST00420,Joann,Carroll,timothy43@example.org,3676625153,West Sarah,NG,direct,returning,2023-04-12 19:29:15,2006-03-19
+CUST00421,Travis,Miller,richardsmith@example.com,207.797.0509x75451,South David,US,social,at_risk,2024-08-30 10:42:56,1981-03-18
+CUST00422,Evan,Gomez,mayodiana@example.com,(443)676-5456,Smithborough,UK,social,at_risk,2024-03-25 17:24:00,1961-03-30
+CUST00423,Warren,Mclean,markduran@example.com,902-966-5023x7416,Andersonville,ZA,paid_search,loyal,2022-10-13 15:30:18,1997-05-24
+CUST00424,Kathleen,Wright,froberts@example.org,(225)880-3056,Lake William,NG,email,at_risk,2022-08-13 05:49:23,1968-08-07
+CUST00425,Sarah,Simmons,richardhill@example.org,001-514-336-3718x92392,North Michelle,CA,paid_search,loyal,2024-05-15 17:09:22,1975-07-16
+CUST00426,Hunter,Smith,jennifer35@example.org,743.635.6708x60414,Jasonfort,CA,organic,churned,2024-10-01 14:56:30,1970-03-24
+CUST00427,Cassandra,Allen,judith59@example.net,+1-416-724-7554x110,Jasonfurt,NG,referral,new,2022-10-23 21:40:10,1960-01-01
+CUST00428,Jennifer,Williams,kevin73@example.net,329-310-9337,South Andrea,KE,direct,churned,2022-04-24 01:35:47,1968-10-05
+CUST00429,James,Olsen,brandon90@example.net,001-685-457-1617x68802,Cohenhaven,CA,social,new,2022-12-04 02:57:44,2006-11-15
+CUST00430,Alan,Mcfarland,moorejeffery@example.net,(578)468-6694,Gordonhaven,US,direct,at_risk,2022-11-26 00:45:57,1969-02-04
+CUST00431,Sara,Nelson,bowmansheri@example.com,544.681.2308,Lake Tinaborough,AU,paid_search,churned,2023-01-12 20:31:45,1983-09-18
+CUST00432,Jessica,Ramirez,tracie05@example.org,8596551842,Teresaside,NG,direct,loyal,2023-05-15 14:40:35,1990-03-21
+CUST00433,Miguel,Barrera,uhall@example.com,001-891-464-9837x35439,South Hunterburgh,AU,email,new,2023-04-25 02:48:58,1998-08-10
+CUST00434,Spencer,Brewer,chadjones@example.org,(439)872-4042,Garciahaven,UK,social,loyal,2023-12-31 07:52:17,1962-08-27
+CUST00435,Loretta,Farrell,rosariodaniel@example.net,001-409-216-6010x02314,East Donaldshire,KE,paid_search,new,2023-10-06 00:26:07,2002-09-04
+CUST00436,Olivia,Perry,garciakenneth@example.net,(345)272-3084,East Andrewchester,KE,email,loyal,2023-02-10 02:21:48,1975-10-21
+CUST00437,Paula,Munoz,wardsandy@example.org,(343)761-7213x145,South Alyssa,NG,paid_search,at_risk,2022-08-25 18:18:33,1987-02-27
+CUST00438,Daniel,Simmons,dylan77@example.org,+1-462-449-4514x75410,Duanemouth,CA,email,at_risk,2024-05-05 09:26:29,2008-02-07
+CUST00439,Amanda,Patel,patrickdunn@example.net,(765)457-6769,South Christopher,UK,paid_search,churned,2023-12-17 20:57:01,1993-04-09
+CUST00440,Douglas,Castaneda,melinda24@example.com,293.713.5030x58721,Sanchezbury,KE,organic,churned,2024-01-29 13:45:07,1958-05-04
+CUST00441,John,Smith,anthonydiaz@example.org,(312)960-6501,Hernandezburgh,ZA,direct,new,2022-02-22 13:02:27,1980-04-11
+CUST00442,Wesley,Smith,ibarraantonio@example.org,(384)476-5704,Fraziermouth,UK,organic,returning,2022-01-10 22:00:22,1984-09-30
+CUST00443,Theresa,Jacobs,robinsonisaiah@example.net,598-843-6241x862,Port Heatherfort,US,referral,churned,2022-01-15 04:49:06,1971-12-24
+CUST00444,Jason,Smith,julianweaver@example.org,+1-766-220-5634x1115,Jacobborough,NG,referral,at_risk,2024-01-21 15:09:23,1989-03-19
+CUST00445,Annette,Elliott,allenchristopher@example.net,,Williamsmouth,NG,social,new,2022-01-19 09:50:10,1960-04-26
+CUST00446,Brenda,Christian,andrewflynn@example.com,805-346-8356x5215,Evanmouth,ZA,paid_search,new,2024-02-20 03:58:14,1959-07-21
+CUST00447,Kim,Hughes,cindy60@example.net,+1-713-632-2889x8572,New Catherine,NG,referral,loyal,2022-05-30 14:50:31,2006-02-26
+CUST00448,Joshua,Cox,geoffrey42@example.org,001-371-902-4817,North Haroldmouth,CA,email,at_risk,2023-07-05 14:31:19,1969-01-18
+CUST00449,Christopher,Gutierrez,william95@example.com,447.921.9705x4669,Bakerton,CA,direct,new,2024-05-27 16:48:29,1988-04-09
+CUST00450,Taylor,Nichols,wcaldwell@example.com,+1-503-880-2146x2961,Rodriguezburgh,US,organic,at_risk,2024-10-12 13:02:02,1994-03-01
+CUST00451,Danielle,Flores,gardnerstacy@example.org,(663)965-1559x7371,New Kimton,KE,organic,returning,2023-08-13 03:59:15,2005-01-04
+CUST00452,Alicia,Caldwell,richard47@example.com,(467)330-3064x421,Jackton,ZA,social,churned,2022-05-09 10:45:43,1960-04-11
+CUST00453,Duane,Beck,christiancontreras@example.net,(854)223-5677x82659,Alexismouth,UK,paid_search,churned,2022-05-29 03:20:48,2004-11-14
+CUST00454,Carolyn,Robinson,xhorton@example.org,551.564.8072x7910,East Teresa,KE,social,churned,2024-01-09 15:56:08,1985-12-13
+CUST00455,Alexandra,Hubbard,ibell@example.com,9558044817,East Stephenstad,ZA,social,new,2024-05-25 09:10:13,1964-10-02
+CUST00456,Sara,Garcia,vgarcia@example.net,+1-328-266-4649x111,Gordonton,KE,email,new,2022-11-18 19:24:51,1990-10-08
+CUST00457,Joseph,Roberson,williamadams@example.net,(233)778-6137x15766,Nuneztown,ZA,email,churned,2023-04-10 21:51:04,2003-02-02
+CUST00458,Roy,Ayers,zpoole@example.net,(800)502-5895x52963,Maddenburgh,ZA,direct,new,2023-05-31 07:47:05,1976-09-28
+CUST00459,Kayla,Hernandez,davissamuel@example.net,782-563-1281x96482,New Patrickberg,US,email,returning,2024-02-17 22:54:38,2007-07-02
+CUST00460,Daniel,Ho,littlebeth@example.org,+1-352-433-4383x6404,North Donaldview,NG,email,loyal,2022-04-29 02:09:56,2002-10-17
+CUST00461,Grace,Brooks,echung@example.org,817-353-6170,Cynthiamouth,AU,email,returning,2022-02-16 00:31:28,1998-03-26
+CUST00462,James,Johnson,moorejudy@example.org,(740)929-9015,New Williamberg,UK,direct,churned,2023-07-07 17:36:10,1966-11-04
+CUST00463,Lisa,Graham,jean47@example.net,(513)305-2312x447,Nielsenview,CA,paid_search,new,2024-10-23 07:38:02,1964-07-18
+CUST00464,Michael,Hurst,lawsonruben@example.net,+1-646-719-9423x76769,South Garyton,ZA,direct,returning,2022-05-08 10:35:55,2006-02-27
+CUST00465,Dustin,Edwards,john35@example.com,896-449-8560x125,West Haleymouth,US,social,at_risk,2023-08-29 06:09:36,1966-09-16
+CUST00466,Robert,Avila,jennifer19@example.net,001-553-381-6493,Lisaborough,US,paid_search,at_risk,2023-07-14 02:41:48,1965-10-29
+CUST00467,Justin,Skinner,andrew90@example.com,570.246.1172x9596,Johnsonside,US,organic,new,2023-11-29 06:06:18,2004-01-14
+CUST00468,Troy,Williams,xmiller@example.com,7507171644,Heathermouth,ZA,social,at_risk,2023-07-04 18:52:51,1981-07-11
+CUST00469,Lisa,Medina,leerachel@example.com,+1-515-491-0300x2156,Lake Mirandaview,US,direct,churned,2022-01-20 04:05:29,2002-03-13
+CUST00470,Michelle,Mullins,brandywilson@example.com,6104414596,Walshville,AU,paid_search,returning,2023-01-13 02:05:49,1983-01-12
+CUST00471,Donna,Moss,gomezmary@example.org,697.674.5731,Lake Christian,US,paid_search,at_risk,2023-02-22 18:01:32,2006-11-19
+CUST00472,Eric,Wagner,kathleen47@example.net,7305376371,East Sabrina,US,social,loyal,2023-03-05 16:36:15,1975-10-25
+CUST00473,John,Shannon,vwalter@example.org,398.436.3146x249,West Anthony,NG,paid_search,at_risk,2023-01-19 01:32:38,1990-06-17
+CUST00474,Joseph,Davis,Brian,854.718.1563x268,Dennischester,AU,social,churned,2022-06-16 04:13:08,1965-08-28
+CUST00475,Darius,Jacobson,lucassusan@example.org,862.394.8978,Johnside,CA,email,churned,2023-08-14 03:19:26,1960-09-24
+CUST00476,Keith,Smith,michaelroberts@example.net,596.466.1347,New Rebecca,KE,paid_search,at_risk,2022-07-31 11:05:17,1988-05-08
+CUST00477,George,Wolf,thompsonjoseph@example.org,001-843-725-1225x7207,New Michaelfort,CA,social,at_risk,2023-05-04 01:36:06,1986-04-15
+CUST00478,Jessica,Fritz,linda57@example.com,337.310.0943x8822,Elizabethview,CA,email,loyal,2024-06-13 14:20:08,1974-09-08
+CUST00479,Michael,Johnson,qchase@example.org,2544589714,Howardland,NG,paid_search,churned,2022-06-26 22:02:44,1965-08-26
+CUST00480,Mary,Martinez,blakemeyer@example.com,(614)687-8245x5696,Knightstad,KE,paid_search,at_risk,2022-02-11 19:30:18,1970-08-31
+CUST00481,Alexis,Williams,zroberts@example.com,4726728498,Margaretville,ZA,email,at_risk,2023-03-29 13:36:52,1958-03-13
+CUST00482,Samantha,Carter,wendygonzalez@example.net,306-650-0425x4882,South Sarahbury,KE,paid_search,at_risk,2022-08-05 04:58:25,1998-05-26
+CUST00483,Kevin,Evans,derek83@example.com,+1-466-561-4494x2965,Gardnerfurt,AU,referral,at_risk,2023-08-09 15:14:11,1996-11-05
+CUST00484,Christina,Turner,bernardrobert@example.org,(912)287-5857x56766,New William,KE,email,churned,2024-04-10 02:39:38,1962-02-14
+CUST00485,Daniel,Wheeler,brownmaria@example.net,+1-994-206-2607,Arianamouth,ZA,referral,churned,2022-02-27 02:42:16,2001-03-10
+CUST00486,Linda,Hanson,kevincollins@example.org,498-503-8287,North Carlos,UK,direct,loyal,2024-09-18 09:05:18,1963-06-28
+CUST00487,Toni,Wilkins,howekevin@example.com,981-833-1708,Lorrainemouth,KE,direct,at_risk,2022-09-16 09:32:54,2000-12-03
+CUST00488,Michael,Hill,keith19@example.com,+1-916-920-2232x883,Wolfeville,US,organic,loyal,2023-05-31 02:49:15,1979-12-20
+CUST00489,Albert,Moore,taylorsharp@example.com,(220)747-1960x94097,West Rachel,NG,direct,churned,2022-12-11 20:48:00,1983-03-17
+CUST00490,Alicia,Anderson,barbarapennington@example.net,812.925.9572x44617,Briannashire,ZA,direct,churned,2022-12-10 08:39:37,1973-10-29
+CUST00491,Katelyn,Fisher,yodergordon@example.com,+1-561-500-2311x775,North Cherylville,US,email,new,2024-12-08 13:22:06,1957-05-12
+CUST00492,Judy,Hamilton,travis43@example.org,001-517-559-0251x7629,North Brandi,US,direct,returning,2023-04-04 22:30:41,1988-09-21
+CUST00493,Michael,Yoder,ashleywells@example.com,+1-913-502-0569x81528,Port Carlos,UK,referral,at_risk,2023-06-26 02:38:00,1978-01-14
+CUST00494,Peter,Howard,loriroberts@example.com,(719)212-8411x7309,West Charles,KE,email,loyal,2023-06-26 01:34:34,1985-11-15
+CUST00495,Amy,Gross,james02@example.org,798.846.9081x97400,East Trevorshire,US,organic,loyal,2022-04-15 08:26:27,2003-04-23
+CUST00496,Ryan,Turner,crawfordjeffrey@example.com,001-205-316-9918x724,North Sarah,KE,paid_search,churned,2024-10-03 14:04:10,1956-10-10
+CUST00497,Darrell,Wilson,jmiles@example.org,889.460.8706,Michaelmouth,AU,email,returning,2022-09-29 00:05:16,1978-07-07
+CUST00498,Samuel,Campbell,lisajones@example.org,2332190368,Michaelbury,KE,email,at_risk,2023-09-22 05:15:46,2008-04-12
+CUST00499,Kevin,Richardson,priscilla37@example.net,(596)971-1148,Mistybury,AU,referral,at_risk,2022-02-15 08:22:00,1983-04-21
+CUST00500,Brian,Mccullough,luis88@example.org,,Ramirezborough,CA,direct,new,2023-08-28 00:50:55,2003-09-20
+CUST00501,Brian,Bond,joshua64@example.org,934.283.1520x37710,Simpsonfurt,UK,social,loyal,2024-06-15 21:05:24,1975-10-07
+CUST00502,Sandra,Solomon,kentkaren@example.com,2337626804,Port Anthony,ZA,email,churned,2022-11-03 03:27:41,1993-11-05
+CUST00503,Rebecca,Campbell,pmcdonald@example.org,+1-666-401-8648x769,Christopherbury,AU,referral,new,2024-09-19 19:41:42,1996-04-05
+CUST00504,Scott,Owens,melanie77@example.org,659-760-9454x4901,Timothyside,UK,direct,loyal,2023-06-25 11:34:14,1966-12-04
+CUST00505,Crystal,Thomas,jordan72@example.org,4916498517,East Dannyton,CA,organic,returning,2024-08-12 13:38:35,1965-02-22
+CUST00506,Chris,Harris,jonesscott@example.net,579.750.8304x40580,Mariachester,UK,referral,at_risk,2023-04-20 09:23:30,1959-03-01
+CUST00507,Anthony,Lynch,carteredward@example.net,(442)705-9556x57490,Williamhaven,AU,paid_search,at_risk,2023-10-12 17:05:02,1996-11-26
+CUST00508,Scott,Adams,lawsondonna@example.net,001-853-369-0261x139,Rhondamouth,UK,referral,returning,2024-09-14 05:13:06,1968-04-05
+CUST00509,Jerry,Carey,cjacobs@example.com,001-353-775-1376x51588,New John,ZA,email,churned,2024-01-31 15:10:40,2003-07-28
+CUST00510,Robert,Cannon,nancysmith@example.org,+1-992-594-4551x16682,Newtonberg,AU,paid_search,returning,2022-03-25 06:46:21,2001-06-17
+CUST00511,Christina,Mcknight,phyllis59@example.net,(602)312-8866x52683,North Joannestad,AU,email,at_risk,2023-08-20 10:28:34,2005-09-22
+CUST00512,Jennifer,Ramirez,lflores@example.net,(776)947-2298x12099,East Kennethmouth,UK,organic,churned,2023-10-08 15:49:32,1957-12-08
+CUST00513,Joshua,Gonzales,reedgabriel@example.com,689.786.4565x22036,West Sheila,US,social,returning,2022-02-17 22:34:13,1969-02-16
+CUST00514,James,Mcmahon,freemanlynn@example.com,+1-213-542-1388x209,Dennishaven,NG,direct,at_risk,2024-04-15 03:30:07,1962-01-24
+CUST00515,Matthew,Chavez,jessicamurphy@example.net,741.317.6741x241,Lake Haileyton,CA,referral,loyal,2024-05-03 23:16:39,1978-05-07
+CUST00516,Tyler,Anderson,lhernandez@example.net,001-585-638-0032x963,New Mercedesborough,KE,email,churned,2024-04-22 00:50:30,1955-07-19
+CUST00517,Nancy,Contreras,todd24@example.org,878-593-2064,Roblesfurt,ZA,direct,returning,2022-12-06 11:50:01,1987-01-24
+CUST00518,Donna,Bailey,dwilson@example.com,+1-774-513-1467,Bushfort,CA,social,new,2023-04-08 11:23:36,1999-11-27
+CUST00519,Raymond,Gaines,cmyers@example.com,696.730.4483x6085,Toddbury,ZA,paid_search,returning,2023-11-14 01:42:44,1973-05-22
+CUST00520,Andrew,Gray,cassidysmith@example.net,3477639283,Rhondaside,NG,direct,at_risk,2024-07-02 07:23:29,1958-09-28
+CUST00521,Angela,Wright,reneerivera@example.org,5836583286,North Meganhaven,ZA,paid_search,new,2022-09-15 20:14:35,1960-10-23
+CUST00522,Jennifer,Farmer,michelle11@example.net,(870)424-4033x0416,Smithside,NG,paid_search,loyal,2024-06-04 13:54:43,1987-06-09
+CUST00523,Barbara,Bennett,stephen14@example.net,(219)663-9456,Davischester,ZA,referral,new,2024-12-29 17:01:36,1985-02-10
+CUST00524,Thomas,Rodriguez,cwise@example.com,548.283.6076x5817,Martinland,US,social,returning,2022-07-30 15:07:14,1960-06-07
+CUST00525,Joy,Flowers,saundersjohnathan@example.com,(937)593-1269,West Hannahchester,KE,social,returning,2024-12-25 15:04:34,2001-07-25
+CUST00526,Katherine,Martin,ylyons@example.org,338-378-7535x778,East Jamesville,KE,social,at_risk,2024-11-16 11:51:05,1957-06-13
+CUST00527,Alexandra,Harris,anne22@example.com,(672)787-2866x04164,Aprilview,ZA,organic,at_risk,2023-08-06 19:26:17,1980-05-26
+CUST00528,Jacqueline,Gonzalez,ajones@example.com,452.428.7056,New Stephenville,CA,email,at_risk,2024-03-11 23:27:48,1958-08-13
+CUST00529,Amber,Hopkins,claudia64@example.net,892.615.8350x344,New Elijahborough,ZA,direct,new,2023-05-24 10:13:43,1970-03-21
+CUST00530,Christopher,Pratt,aaronhall@example.org,991-528-9659x994,East Fred,ZA,organic,churned,2023-12-14 04:13:37,2001-09-25
+CUST00531,Mary,Stewart,wmccarthy@example.com,810-828-7675x48138,New Meganburgh,UK,email,loyal,2023-09-10 19:55:20,2005-06-28
+CUST00532,Roger,Jensen,wtownsend@example.net,226-787-7418x652,South Neil,NG,paid_search,churned,2023-05-17 13:17:06,2004-11-02
+CUST00533,Joshua,Holland,ruth80@example.net,7373583094,Sandersview,ZA,organic,new,2024-01-24 22:42:30,1969-11-28
+CUST00534,Christopher,Flowers,anthony22@example.org,3902797727,North Scottton,US,organic,returning,2022-06-04 16:24:55,1972-01-13
+CUST00535,Bryan,Lee,qbutler@example.net,+1-743-290-5529,Lake Joseph,AU,paid_search,returning,2023-11-17 12:19:57,1964-07-11
+CUST00536,Christopher,Conrad,petersonashley@example.net,6497386204,North Samanthaburgh,CA,organic,loyal,2024-10-06 17:39:07,1994-01-17
+CUST00537,Brian,Mccarthy,mary32@example.com,(359)502-0357,West Donald,KE,paid_search,new,2023-01-24 23:11:20,1972-02-07
+CUST00538,Maria,Mcdaniel,beth58@example.com,334.932.4474,North Stephanie,ZA,paid_search,at_risk,2023-09-08 16:41:04,1986-05-25
+CUST00539,Sandra,Holmes,jonathanmcdonald@example.org,(689)336-5435,South Donald,UK,email,new,2024-10-15 06:15:38,1986-06-25
+CUST00540,Steven,Lopez,lopezmichael@example.org,(796)790-5150x267,South Lisamouth,AU,organic,new,2022-07-26 03:24:24,1986-11-03
+CUST00541,Richard,Johnson,fisherkim@example.net,001-266-573-4595x764,West Olivia,ZA,email,returning,2024-12-16 13:44:23,2006-07-15
+CUST00542,Christopher,Young,jamesjackson@example.com,939.222.5014x25762,South Christopher,KE,organic,new,2024-01-13 01:57:21,1968-05-07
+CUST00543,Ricardo,Murphy,hugheslucas@example.org,+1-985-507-2517x86376,Lorichester,AU,paid_search,returning,2023-05-02 18:35:23,1987-01-07
+CUST00544,Walter,Smith,Michael,+1-515-779-0392,Melendezbury,KE,paid_search,at_risk,2022-04-17 06:34:10,1962-09-12
+CUST00545,Susan,Fisher,larry70@example.com,803.446.1562,South Faith,UK,email,churned,2023-06-30 13:13:37,1999-08-05
+CUST00546,Roberto,Brown,qvaldez@example.com,915.216.0252x986,Greenville,US,paid_search,new,2024-12-02 13:02:31,1987-05-16
+CUST00547,Jonathan,Robertson,rogerssarah@example.net,385.475.8512x686,Grahammouth,AU,social,returning,2024-07-04 20:54:31,1970-04-23
+CUST00548,Robert,Griffin,danielsguy@example.com,777-650-9546,Cynthiaville,NG,referral,churned,2023-01-20 22:08:44,1974-04-24
+CUST00549,Hannah,Sanchez,worozco@example.com,4869321812,Williamsmouth,US,direct,loyal,2024-08-01 20:42:45,1975-02-19
+CUST00550,Julia,Miller,stephaniescott@example.net,(891)268-1546,Sanfordborough,KE,email,loyal,2022-11-16 03:34:17,1985-08-20
+CUST00551,Joseph,Russell,rbrowning@example.com,698-283-0597x3642,Port Robertberg,UK,email,at_risk,2024-09-30 18:57:19,1969-12-10
+CUST00552,Matthew,Flores,amber78@example.org,995.813.3053x194,Hernandezfort,US,referral,new,2022-06-25 03:23:18,1966-07-17
+CUST00553,Tanner,Moore,kelly57@example.net,001-526-746-0917x851,New Michael,ZA,referral,at_risk,2023-07-15 22:43:00,1978-04-02
+CUST00554,Katie,Joyce,duncangregory@example.org,001-504-587-3682x69116,Piercestad,AU,organic,new,2023-07-22 15:33:50,1995-03-14
+CUST00555,Keith,Patel,lmoore@example.com,(994)655-1588x86367,Kathrynburgh,US,organic,at_risk,2024-07-01 10:29:54,1991-08-07
+CUST00556,Mark,Wright,greenejessica@example.org,569-466-6309,Cohenstad,ZA,email,at_risk,2024-02-26 23:48:44,1956-07-31
+CUST00557,Steven,Sanchez,calvin03@example.net,+1-768-483-2753x273,Fritzburgh,NG,referral,returning,2024-12-26 05:23:49,2006-12-09
+CUST00558,Kimberly,Holland,nicole81@example.net,319.852.3710x06876,South Timothyton,UK,paid_search,churned,2023-03-08 00:44:49,1970-11-27
+CUST00559,Laura,Clark,jdouglas@example.org,(405)768-7611x2491,West Dawnland,ZA,direct,new,2023-05-23 14:08:02,1979-09-01
+CUST00560,Anna,Reeves,aimeejohnson@example.com,001-273-445-4757x494,Shirleyburgh,ZA,paid_search,new,2023-04-27 19:57:24,1985-06-18
+CUST00561,William,Berg,breannagreen@example.net,577-642-2294x6430,Woodsburgh,AU,referral,churned,2023-01-15 18:51:57,2006-12-01
+CUST00562,Kyle,Walker,barnettcalvin@example.org,+1-929-885-8567x2872,Charlotteville,KE,paid_search,new,2022-03-27 11:36:56,1989-10-30
+CUST00563,Tara,Brown,angela88@example.org,(777)390-8335x061,East Jonathan,UK,email,loyal,2022-01-20 16:11:03,1994-07-27
+CUST00564,Kathleen,Woods,bruce33@example.net,001-333-472-0948x413,New Nicoleton,CA,paid_search,loyal,2024-03-23 11:03:11,1972-04-11
+CUST00565,Jennifer,Ramos,perkinsmichelle@example.org,+1-913-671-7173x1893,New Linda,KE,organic,new,2022-07-17 04:18:57,1987-12-11
+CUST00566,Erica,Gordon,michelle35@example.com,604.669.4725x878,Rodriguezburgh,US,social,churned,2023-06-05 10:06:58,1981-03-22
+CUST00567,Katie,Kennedy,jasonshaw@example.com,587-372-2164x17582,Saraborough,CA,organic,at_risk,2024-09-01 20:07:11,1985-08-23
+CUST00568,Sarah,Kennedy,rchan@example.org,(752)936-2292,Nathanport,ZA,organic,churned,2024-05-30 15:02:48,1973-01-24
+CUST00569,James,Bates,bwang@example.net,(757)446-9660x606,Kennethstad,NG,organic,new,2024-11-13 05:01:52,1956-08-19
+CUST00570,Stephanie,Arroyo,ldavid@example.com,(465)788-3398x74113,Wattsfort,AU,paid_search,returning,2022-01-20 02:07:57,1968-08-14
+CUST00571,Robert,Hernandez,nicolejones@example.net,+1-396-901-0548x574,New Kent,KE,direct,at_risk,2022-02-24 22:26:58,1965-12-23
+CUST00572,Jennifer,Edwards,kelseyjones@example.net,673-259-8488,Rebeccamouth,KE,social,loyal,2022-12-15 18:32:15,1994-12-26
+CUST00573,Randy,Tucker,taylordawn@example.com,625.673.7553,Port Allisonhaven,KE,organic,returning,2022-05-01 23:50:25,1975-03-05
+CUST00574,Amanda,Lindsey,cunninghamterri@example.org,001-760-385-8749,New Sandraborough,AU,organic,at_risk,2022-12-13 16:56:31,1995-03-26
+CUST00575,Jeffrey,Simmons,adam60@example.org,001-264-877-2512x95786,Melissashire,US,referral,at_risk,2023-03-15 13:09:46,1991-02-17
+CUST00576,Monica,Hebert,amberblevins@example.com,287-239-5923x23421,East Kevin,ZA,social,churned,2022-01-13 09:06:44,1977-11-12
+CUST00577,Kelli,Lawrence,mgonzales@example.org,833-250-2716x073,North Tanyahaven,AU,paid_search,churned,2023-01-12 20:11:12,2003-10-14
+CUST00578,Allen,James,hscott@example.com,001-381-723-1795x5633,Rossville,US,paid_search,churned,2023-01-16 18:59:32,1974-03-06
+CUST00579,Terry,Williams,andersoneric@example.net,516-443-1670x4502,Port Jodi,US,social,new,2023-06-23 03:36:41,1970-11-29
+CUST00580,Christy,Johnson,kevingarrett@example.com,+1-262-962-2822x512,West Anthonyfort,CA,organic,returning,2024-10-18 02:03:49,1957-03-11
+CUST00581,Daniel,Alvarez,phyllis16@example.org,(360)286-9822,Chaseside,US,paid_search,loyal,2024-04-03 00:54:56,1978-09-21
+CUST00582,Jeremiah,Miller,davidrobertson@example.org,+1-904-977-4258x591,Lake Richardville,ZA,referral,at_risk,2022-05-25 12:17:04,1968-08-13
+CUST00583,Julie,Marsh,bethmichael@example.org,824-757-9889x425,Port Jamesburgh,KE,organic,churned,2024-12-24 17:27:59,1956-02-20
+CUST00584,David,Ramirez,shawnbaker@example.com,+1-803-926-5097x7539,Matthewburgh,AU,organic,churned,2022-05-29 11:22:08,1968-11-28
+CUST00585,Jennifer,Martinez,hgreer@example.net,387.515.8415x6082,Kurtchester,UK,paid_search,loyal,2024-06-01 01:53:28,1984-09-14
+CUST00586,Lauren,Cox,annaschmidt@example.org,582-768-3230,Lake Stacey,AU,direct,loyal,2023-02-10 10:26:50,1983-07-08
+CUST00587,Taylor,Taylor,peter86@example.com,(221)829-3289x634,Aaronview,UK,paid_search,churned,2023-05-10 02:03:04,1992-12-02
+CUST00588,Chad,Richmond,pvargas@example.com,+1-443-899-1062x27236,Donaldfurt,AU,social,at_risk,2022-06-19 06:48:06,1961-12-03
+CUST00589,Amber,Bishop,donnaevans@example.org,001-392-937-2450x1848,North Nicole,UK,email,loyal,2022-07-07 13:23:30,1995-05-10
+CUST00590,Michelle,Allen,brightcarrie@example.net,001-554-306-4176x9274,Copelandchester,UK,direct,loyal,2023-12-21 18:48:47,1977-09-23
+CUST00591,Joseph,Osborn,bwalker@example.net,+1-914-544-8564x5101,Castroshire,ZA,social,returning,2024-12-30 17:17:57,1975-04-19
+CUST00592,Ashley,Mills,reedkristin@example.com,860.891.9191x13599,Lichester,AU,referral,new,2022-05-22 16:39:48,1990-11-03
+CUST00593,Joshua,Bowers,michael55@example.org,2399205146,Stephenview,UK,organic,at_risk,2024-11-17 23:13:34,1996-02-12
+CUST00594,Craig,Bowen,christina35@example.com,(338)785-6527,Edwardsfort,US,email,new,2023-12-04 11:16:53,1989-04-09
+CUST00595,Christine,Jones,katherine82@example.com,001-563-647-5575x22501,North Jenniferfurt,ZA,paid_search,returning,2022-08-06 03:51:44,2000-07-18
+CUST00596,Eric,Haney,scottwilliams@example.net,(358)756-2614,South Jeffreybury,KE,direct,new,2022-11-04 18:56:05,1968-05-19
+CUST00597,Robert,Abbott,khawkins@example.org,973.920.4309,Burtonfurt,US,organic,new,2024-06-23 14:36:17,1994-12-17
+CUST00598,Jeanette,Nichols,colinlowery@example.net,001-754-565-5358x512,Port Margaretbury,UK,organic,loyal,2022-11-04 04:40:00,1993-07-18
+CUST00599,Brian,Bailey,andrewwest@example.net,001-883-374-9079x779,North Evelyn,UK,referral,at_risk,2022-07-10 08:09:44,1958-11-05
+CUST00600,Douglas,Ryan,ashleyliu@example.com,001-649-740-9762x6374,Michelleton,AU,paid_search,loyal,2023-09-06 14:37:06,1993-02-13
+CUST00601,Martin,Davis,bankstroy@example.org,(491)419-1862x339,Berryfurt,AU,paid_search,new,2022-11-30 13:11:47,1998-01-15
+CUST00602,Cynthia,Morgan,wgonzalez@example.net,(472)652-1452x6471,New Jonathanton,CA,email,at_risk,2024-08-11 23:33:09,2007-06-05
+CUST00603,Michele,Sosa,marshashley@example.com,8516208005,Lake Christine,AU,paid_search,at_risk,2024-05-05 11:09:41,1965-01-05
+CUST00604,Pamela,Leon,cjohnson@example.net,451.429.5927,Port Sarahport,UK,direct,churned,2022-11-06 20:19:33,1961-02-02
+CUST00605,Michael,Allen,barnettcameron@example.org,+1-829-982-1739x29578,Lopezfurt,CA,email,churned,2022-01-31 08:07:49,1957-08-01
+CUST00606,Sheryl,Simmons,luke73@example.com,8795181589,Bennettfort,CA,email,loyal,2024-01-23 22:09:39,1956-08-22
+CUST00607,Kevin,Gay,morristimothy@example.com,,Kelliton,US,social,new,2022-10-07 08:01:18,1983-05-04
+CUST00608,Tamara,Williams,rasmussenpaul@example.com,2312499825,Rodgershaven,UK,paid_search,new,2024-01-03 17:40:06,2000-05-22
+CUST00609,Sandra,Smith,sharris@example.org,250.231.7235x13739,Lake Lisa,ZA,direct,new,2023-01-21 00:46:50,1999-06-10
+CUST00610,Kyle,Bentley,tbecker@example.net,(563)656-0229,Roberttown,AU,social,returning,2022-12-07 20:15:24,1977-06-03
+CUST00611,Amanda,Jackson,rachelfreeman@example.org,(364)337-4906x07231,Stephaniefurt,KE,direct,loyal,2022-10-01 13:29:51,1970-06-22
+CUST00612,Kathleen,Foster,justin94@example.org,,North Angela,NG,referral,returning,2024-07-07 23:02:54,1981-10-09
+CUST00613,Ryan,Wood,farmerlindsay@example.org,(880)477-1130,South Carla,ZA,email,churned,2024-05-24 18:13:15,1957-07-21
+CUST00614,Bryce,White,shernandez@example.net,233.850.9025x42573,West Diane,US,paid_search,churned,2023-04-26 02:20:01,1978-08-22
+CUST00615,Allison,Hawkins,pjones@example.net,,New Tamara,CA,referral,returning,2022-12-06 21:47:19,1958-05-20
+CUST00616,David,Walker,hartlisa@example.net,+1-216-888-0925x50213,New Amytown,ZA,social,new,2022-07-22 17:00:10,1989-10-08
+CUST00617,Drew,Walsh,xherrera@example.org,996.449.6737x9457,South Yvette,UK,organic,churned,2022-02-04 00:58:19,2002-02-14
+CUST00618,Jessica,Wallace,afisher@example.com,(706)542-0768x362,Fordmouth,KE,email,churned,2023-07-21 20:04:46,1972-08-28
+CUST00619,Amy,Chavez,jason27@example.org,(828)733-3393x9578,Williamsborough,UK,direct,at_risk,2022-06-06 22:45:08,1973-04-11
+CUST00620,Edward,Stewart,danielleandrews@example.org,(468)662-7036,Port Joanna,UK,direct,churned,2024-09-20 01:33:48,1995-10-19
+CUST00621,Mary,Cox,james23@example.com,359.798.0111x0005,Brandymouth,CA,paid_search,churned,2024-12-13 09:48:20,1980-07-23
+CUST00622,Melanie,Wright,rgraves@example.net,001-824-441-8222x618,Lake Soniamouth,CA,paid_search,returning,2022-09-30 09:34:57,1960-07-10
+CUST00623,Stacey,Knight,sethsmith@example.com,7269767209,Vanessastad,AU,referral,new,2022-01-03 19:01:50,1959-01-11
+CUST00624,Victoria,Diaz,lsmith@example.com,(394)762-1354,Jamesview,NG,paid_search,churned,2022-10-10 20:29:59,2007-06-06
+CUST00625,Stephen,Miller,nelsonwanda@example.net,8757203447,East Monicatown,KE,organic,returning,2022-06-11 17:30:38,1994-04-25
+CUST00626,Matthew,Hahn,linda66@example.net,8467376604,Andreafort,US,direct,loyal,2023-06-23 18:01:06,1970-04-22
+CUST00627,Linda,Gentry,gentrysamantha@example.org,,North Lisaville,KE,organic,loyal,2023-11-25 19:34:15,1968-04-03
+CUST00628,Crystal,Rivera,mooreconnie@example.com,(251)729-3110,New Davidberg,US,email,at_risk,2023-02-03 16:54:05,1965-12-14
+CUST00629,Jacob,Roberts,jeanettesimpson@example.net,001-512-911-0633x0165,South Jacksontown,AU,email,loyal,2023-10-14 21:48:22,1959-08-06
+CUST00630,Kenneth,Gutierrez,franciscoreid@example.net,442.789.3113,Jefferyview,ZA,referral,returning,2024-04-28 05:14:56,1999-01-28
+CUST00631,Christopher,Chapman,vsmith@example.net,001-838-304-4210x1750,Helenland,US,social,new,2022-09-10 16:16:27,1985-07-19
+CUST00632,Steven,Nolan,robert75@example.com,001-457-257-5747x5833,Hernandezfurt,CA,paid_search,at_risk,2023-05-11 02:37:39,1977-08-13
+CUST00633,Edward,Rogers,jaysmith@example.com,4254626506,South Philipport,US,social,churned,2022-09-07 22:57:15,1999-05-11
+CUST00634,Janice,Franklin,gomezdaniel@example.com,+1-443-937-9766,East April,AU,direct,returning,2024-08-11 06:20:00,1981-07-28
+CUST00635,Lindsay,Shields,alyssapeterson@example.com,867.304.2549,Annettefort,US,social,returning,2024-08-01 10:26:31,1958-09-22
+CUST00636,Teresa,Perez,tammyharrington@example.net,756.533.5357x485,Port Lori,KE,referral,loyal,2022-10-23 03:07:35,1981-04-10
+CUST00637,Jennifer,Cox,mprice@example.com,605.381.6295x1877,South Johntown,US,email,churned,2024-10-23 04:52:28,1972-09-20
+CUST00638,Justin,Gibbs,mossjames@example.net,+1-378-624-5759x833,Haynestown,CA,organic,at_risk,2024-05-03 20:54:29,1971-03-08
+CUST00639,Katherine,Rodriguez,mpeters@example.com,424.900.6157,Stephenborough,NG,email,returning,2022-05-17 03:01:19,1992-10-24
+CUST00640,Marcus,Smith,lmitchell@example.org,,Port Markfort,CA,organic,at_risk,2022-05-31 15:56:01,1974-12-05
+CUST00641,Edward,Mills,tylermcintosh@example.org,268-206-5625x90459,North Karen,AU,direct,loyal,2022-06-29 10:29:05,2006-11-30
+CUST00642,Jeremy,Brown,wmoore@example.com,316-551-7680x86628,North Dawnbury,CA,email,loyal,2022-05-22 13:49:44,1980-10-01
+CUST00643,Billy,Lawrence,travis68@example.org,8332228556,East Brandi,AU,social,returning,2022-10-17 20:18:58,1955-10-04
+CUST00644,Jonathan,Gonzalez,william23@example.net,001-619-658-2632x809,Philipport,KE,direct,new,2023-02-22 04:43:00,1979-04-26
+CUST00645,Pamela,Bridges,michael03@example.net,698.563.2106x133,New Andrew,AU,referral,returning,2022-05-14 03:24:00,1956-01-13
+CUST00646,Meredith,Wright,shoffman@example.net,(453)976-5769,North Melissaton,NG,email,churned,2024-05-09 23:46:30,2000-10-22
+CUST00647,Kaylee,Roach,ramirezdesiree@example.com,804-776-9210x533,Donaldmouth,UK,email,loyal,2024-12-03 07:44:56,2004-09-04
+CUST00648,Jessica,Hernandez,andrew97@example.org,910.672.0113,South Ericatown,US,referral,churned,2022-05-03 15:39:27,1957-05-07
+CUST00649,Bradley,Hart,hannahpatrick@example.net,(676)520-9014x47340,Hansenfort,NG,paid_search,new,2024-03-13 20:20:56,1997-05-09
+CUST00650,Betty,Watson,jill56@example.org,001-704-451-9577x825,Katrinaberg,UK,paid_search,returning,2023-11-29 13:24:53,1998-07-14
+CUST00651,Amber,Collier,william29@example.com,001-478-265-6194x25577,Port Lauren,AU,paid_search,returning,2022-03-08 07:04:22,1962-10-09
+CUST00652,Jenna,Rogers,sarah23@example.net,361.261.8808,West Jessicastad,ZA,organic,new,2024-07-13 08:59:04,1984-06-12
+CUST00653,John,Sullivan,ruthneal@example.com,(386)939-5613x7230,New Danielle,ZA,social,churned,2023-08-26 21:23:06,2005-10-24
+CUST00654,Dorothy,Smith,btapia@example.com,300.604.1321,Matthewstad,KE,referral,churned,2023-12-13 17:20:15,1966-06-05
+CUST00655,Stacy,Cohen,hendersonbrenda@example.com,(999)879-9070x75504,South Benjaminfort,UK,paid_search,churned,2024-03-22 18:31:25,1995-08-11
+CUST00656,Kyle,Waters,cassandraharrison@example.com,874-781-1317,Robinsonchester,US,organic,churned,2024-07-02 07:46:23,1960-05-30
+CUST00657,Kelly,Martin,wolfetravis@example.com,+1-229-608-7182x74968,Carolynchester,CA,email,loyal,2022-06-06 21:11:47,1961-03-11
+CUST00658,Jeremy,Wallace,ian59@example.com,(813)277-3062,North Frankberg,AU,organic,returning,2023-08-19 00:53:44,1994-08-14
+CUST00659,Carl,Miller,ramirezangela@example.com,+1-890-977-5608x581,Thomashaven,KE,direct,at_risk,2023-03-04 20:11:00,2004-02-07
+CUST00660,Jacob,Gutierrez,yjones@example.net,(710)621-9237,East Jamesport,KE,paid_search,new,2022-03-02 05:55:03,1962-06-09
+CUST00661,Laurie,Lopez,luissanchez@example.com,001-260-650-8018x498,Mendozaborough,US,social,loyal,2024-01-09 05:25:05,1960-08-17
+CUST00662,Maria,Russell,xfranco@example.org,(488)512-2821x7819,Williamsmouth,KE,direct,new,2023-04-29 01:01:48,1996-10-02
+CUST00663,Ryan,Johnson,carolroberts@example.org,8354679327,New Christopherberg,AU,social,loyal,2022-12-21 02:52:06,1996-05-05
+CUST00664,Brittany,Castro,ydixon@example.net,7546647548,South Matthew,AU,paid_search,at_risk,2023-10-10 10:24:48,1992-01-10
+CUST00665,Erica,Ramirez,teresa35@example.net,588-591-4444x98355,Santiagoborough,ZA,organic,churned,2024-01-23 13:59:24,1996-02-06
+CUST00666,Maria,White,danielle39@example.net,(443)358-8537,Brooksfurt,AU,paid_search,churned,2022-09-04 22:55:20,1981-01-18
+CUST00667,Dustin,Obrien,sarah78@example.com,,Davidfurt,ZA,paid_search,new,2024-06-02 09:38:24,1998-06-23
+CUST00668,Caitlin,Alvarez,jarviscourtney@example.com,(501)634-7789x4896,Edwardsberg,CA,direct,returning,2023-01-23 13:40:16,1964-12-23
+CUST00669,Jennifer,Mitchell,smithmatthew@example.net,(500)214-1884x216,East Jeffrey,AU,direct,new,2023-03-02 14:37:17,1987-05-17
+CUST00670,Lisa,Martinez,duncanchristina@example.com,001-248-453-2089x53263,Port Richard,NG,email,returning,2024-11-24 04:01:15,1968-03-16
+CUST00671,Jennifer,Ramos,jesseboone@example.com,+1-822-934-1034x699,Jeffersonfurt,UK,social,new,2024-01-08 05:42:36,1956-08-06
+CUST00672,Matthew,Smith,jamie76@example.net,,Masseyborough,ZA,referral,returning,2023-03-19 20:09:24,1975-02-23
+CUST00673,Glenda,Elliott,nicolasrich@example.org,001-519-662-6335x564,South Jennifertown,CA,direct,at_risk,2022-12-10 20:33:58,1975-12-28
+CUST00674,Jennifer,Blankenship,michael07@example.com,,South Jonathanbury,ZA,direct,new,2024-03-08 08:30:41,1969-08-22
+CUST00675,Christina,Tran,christophermoon@example.org,772-223-9898x306,Christianview,NG,organic,returning,2024-01-07 11:37:29,1979-05-24
+CUST00676,Andre,Ali,amy62@example.org,226-442-3642x8131,North Kendraview,KE,direct,loyal,2023-01-28 01:47:51,1998-09-11
+CUST00677,William,Smith,nguyengeorge@example.com,(481)578-5228,South Denniston,AU,social,returning,2023-10-21 08:39:45,1980-03-28
+CUST00678,Carlos,Bennett,fernandoobrien@example.org,(439)359-4737,West Stevenfort,NG,email,churned,2023-12-26 23:45:47,1991-04-16
+CUST00679,Pamela,Owens,upierce@example.com,,Kristinshire,ZA,social,churned,2022-06-08 22:28:18,1993-06-14
+CUST00680,Kevin,Johnson,munozrobert@example.com,001-764-686-2872x0319,Gonzaleztown,KE,organic,at_risk,2024-10-02 14:39:48,1966-10-21
+CUST00681,David,Moyer,nwatson@example.com,001-827-992-4632x03747,East Penny,CA,social,loyal,2022-04-10 04:01:04,2004-04-14
+CUST00682,Kyle,Hunter,vjones@example.org,950-257-6619x4588,North Dustinside,CA,paid_search,returning,2024-10-16 05:54:42,1969-09-01
+CUST00683,David,Gonzales,justin08@example.net,9837850765,Hamiltonhaven,ZA,referral,at_risk,2024-03-14 14:06:09,1957-04-17
+CUST00684,Alexander,Anderson,crobinson@example.com,001-889-681-2657x42231,Hudsonchester,US,direct,at_risk,2024-10-23 02:21:19,1997-10-01
+CUST00685,Rose,Martin,obuchanan@example.com,(268)694-3012,Wilsonmouth,AU,direct,new,2023-04-05 04:56:22,1998-05-26
+CUST00686,Mark,Hicks,lisahamilton@example.com,695-574-9885x58298,Kaufmanfurt,UK,social,returning,2024-06-24 16:41:56,1958-02-04
+CUST00687,Julia,Barnes,terrywilliam@example.com,001-944-412-8333,Kerrybury,KE,social,churned,2024-12-02 03:47:37,1963-12-27
+CUST00688,Brianna,Sullivan,tommycuevas@example.com,315.606.6626x7055,West John,NG,paid_search,loyal,2023-04-12 08:04:27,1998-01-07
+CUST00689,Antonio,Carter,victoriasmith@example.org,929-359-6111x10286,Erikastad,KE,referral,returning,2022-06-01 14:54:21,1990-09-06
+CUST00690,Daniel,Watkins,kristineprince@example.com,202-245-1091,Port Cheyenneberg,UK,social,returning,2024-11-21 21:30:49,1958-10-27
+CUST00691,Kelly,Thornton,ghoward@example.com,+1-442-981-7934x065,Butlerbury,CA,social,churned,2023-04-23 00:58:07,1997-06-23
+CUST00692,Gwendolyn,Riley,edwardjones@example.com,353-937-2201x0912,Grahamville,US,direct,churned,2023-04-02 19:01:13,2004-08-30
+CUST00693,Dominique,Sanders,flopez@example.com,+1-289-643-7052x63510,Shannonmouth,UK,referral,new,2024-06-20 11:38:26,1994-11-17
+CUST00694,Rebecca,Le,johnmunoz@example.com,001-465-292-0246x175,Johnsontown,US,paid_search,returning,2024-11-23 10:15:07,1988-11-06
+CUST00695,Sara,Gonzalez,lpreston@example.net,001-759-655-0178x332,South Tamarashire,AU,paid_search,loyal,2022-11-08 03:35:53,1984-05-17
+CUST00696,Jerry,Edwards,msloan@example.net,+1-970-845-0691,South Joseph,KE,paid_search,loyal,2022-10-08 04:11:15,2002-08-18
+CUST00697,Brandon,Jones,aallen@example.com,2395464083,Amandaside,UK,paid_search,churned,2024-09-12 15:50:10,2005-03-12
+CUST00698,Mark,Gardner,saraprice@example.net,6843907938,North Gina,US,paid_search,churned,2022-09-04 02:53:21,1959-08-08
+CUST00699,Heather,Fowler,connor44@example.net,+1-537-401-2424x4626,East Morgantown,AU,email,new,2023-11-05 17:56:00,2005-12-02
+CUST00700,Michael,Davis,rcontreras@example.org,942-317-5188,South Lindsay,US,social,churned,2022-02-28 14:30:06,1984-04-12
+CUST00701,Andrew,Sloan,John,,North Francismouth,KE,paid_search,returning,2022-10-24 01:12:53,1963-11-17
+CUST00702,Julie,Jones,christinewebb@example.net,001-583-475-0566x186,Port Diane,US,email,churned,2024-12-13 08:28:35,2003-10-06
+CUST00703,Michelle,Miller,deborah60@example.com,787.265.5300x7309,New Abigailville,US,social,loyal,2024-07-03 11:14:02,1986-10-20
+CUST00704,Heather,Cabrera,brownkevin@example.org,678.285.1905x3486,West Matthew,CA,email,returning,2023-12-10 06:09:53,1977-03-20
+CUST00705,Carrie,York,jack12@example.net,285-617-4460,Danielview,ZA,paid_search,returning,2023-06-17 10:00:22,1996-01-31
+CUST00706,Brandi,Miller,pamela29@example.org,,West Larryside,UK,paid_search,new,2023-09-19 15:31:50,1995-05-21
+CUST00707,Joyce,Taylor,vdavis@example.com,289-684-8416,New Adamfort,KE,direct,new,2024-07-05 01:20:32,1957-08-19
+CUST00708,Gary,Bernard,ruizjessica@example.org,(468)314-2983x152,South Adam,NG,referral,new,2023-08-06 20:11:15,1983-02-05
+CUST00709,Keith,Wright,richardgarza@example.net,693-778-3063x963,Lake Robertfort,KE,organic,new,2024-07-11 15:05:38,1955-06-16
+CUST00710,Julie,Simon,jenniferhall@example.org,369-534-2929,Andersonborough,US,referral,loyal,2024-12-07 11:44:04,1970-01-13
+CUST00711,Misty,Nguyen,dylanwong@example.org,590-931-0615,Grayhaven,KE,direct,new,2024-01-07 22:46:38,1991-06-09
+CUST00712,Kaitlin,Warren,hamiltoneric@example.org,232.636.5337x746,South Daniel,NG,social,churned,2023-04-13 18:26:06,1970-08-08
+CUST00713,Timothy,Kim,mary64@example.org,942-560-7819x7543,North Kimberly,US,referral,churned,2024-07-29 19:41:04,1989-07-29
+CUST00714,John,Campbell,brownsusan@example.org,(638)882-1458x4148,Port Susan,AU,paid_search,churned,2022-07-02 21:27:46,2004-09-28
+CUST00715,Kirk,Duran,glee@example.net,+1-798-227-8020x586,Heatherview,UK,social,at_risk,2022-11-07 07:11:48,1986-06-13
+CUST00716,Trevor,Jordan,thomas38@example.com,+1-269-799-5167x9335,Lake Charlesshire,UK,direct,at_risk,2023-04-04 19:29:27,2002-11-12
+CUST00717,Benjamin,Smith,joannrobinson@example.org,960.437.6811,Martinezview,US,organic,churned,2023-05-29 13:47:46,1989-06-17
+CUST00718,Laura,Clay,amber07@example.org,231.953.9114x983,North Williambury,ZA,referral,new,2024-11-05 06:56:43,2004-05-24
+CUST00719,Jessica,Gonzalez,lynnyoung@example.org,606-555-7820x190,East David,AU,social,loyal,2022-06-07 08:22:57,1979-10-21
+CUST00720,Gabrielle,Orozco,jacksonaustin@example.org,+1-973-892-0135x46212,North Kathyborough,ZA,organic,loyal,2023-12-23 05:30:52,1959-04-05
+CUST00721,Joshua,Green,yjackson@example.com,(516)932-4888x99572,Lake Lauren,KE,organic,new,2023-07-14 13:46:33,1999-09-01
+CUST00722,Steven,Davis,richardbennett@example.net,,Port Heatherton,KE,paid_search,loyal,2022-03-13 06:52:09,1967-07-22
+CUST00723,Amy,Jones,rebeccaromero@example.net,001-581-487-6920x828,West Alicialand,CA,direct,new,2023-07-10 09:35:15,1969-02-20
+CUST00724,Joan,Morris,ile@example.org,982-320-6732x31829,Lake Joshua,AU,email,at_risk,2023-08-02 20:21:38,2000-04-13
+CUST00725,Kristen,Ryan,timothytrujillo@example.com,3003000152,Briantown,AU,email,returning,2023-02-27 06:40:19,1993-07-01
+CUST00726,Edward,Holloway,xboyd@example.org,(956)618-4442x182,Walterton,ZA,paid_search,new,2022-06-25 15:03:14,1972-01-10
+CUST00727,Edward,Gray,wardzachary@example.net,708.767.0090x0436,East Robertview,NG,direct,at_risk,2023-10-09 06:38:14,1982-07-01
+CUST00728,Steve,Kelly,nguzman@example.net,550-554-2960x80706,Port Claudiahaven,NG,organic,returning,2022-10-09 13:53:00,1965-03-03
+CUST00729,Vernon,Galvan,suzanne28@example.com,204-601-6481,South Jennifer,AU,email,new,2024-01-21 10:30:53,1965-04-29
+CUST00730,David,Bowen,eric36@example.net,+1-616-843-2126x9428,Lewisport,KE,direct,churned,2022-04-09 09:20:20,2006-04-20
+CUST00731,Felicia,Carter,jenniferwood@example.net,417-806-4625x540,Lake Christopherfurt,KE,social,churned,2024-06-14 19:01:59,1971-09-09
+CUST00732,Marie,Brown,jessica27@example.net,448-698-8031x538,Benjaminton,AU,direct,returning,2024-03-23 14:41:59,2008-01-06
+CUST00733,Alicia,Griffith,davisjennifer@example.com,533-433-5384x9516,New Brandonborough,AU,paid_search,churned,2024-01-19 15:38:26,1968-02-27
+CUST00734,Kathleen,Crawford,hubersamantha@example.net,837-232-6530,Victoriaville,UK,referral,at_risk,2024-08-10 03:05:26,1979-11-07
+CUST00735,Dana,Jimenez,sancheznicholas@example.com,368.480.0230x09156,Mackenzieville,AU,social,returning,2024-02-10 06:03:57,2006-04-12
+CUST00736,Alyssa,Cooper,ryanjeremiah@example.com,(309)636-5952x01491,New Donaldchester,UK,referral,at_risk,2023-05-30 00:39:13,1965-09-12
+CUST00737,Meredith,Carter,scottbenjamin@example.net,001-823-399-8213x7455,Shepardton,AU,referral,at_risk,2023-09-19 11:15:21,1999-05-07
+CUST00738,Abigail,Harris,acevedonancy@example.org,+1-805-237-6660x8112,Sandersland,US,email,new,2022-05-17 17:37:05,1998-09-28
+CUST00739,Melanie,Coleman,ryanrodriguez@example.net,001-206-827-1531x23455,New Jason,NG,organic,new,2022-06-09 10:49:13,1983-03-06
+CUST00740,Patricia,Taylor,jroy@example.net,640-513-4808x735,East Jesusstad,NG,referral,returning,2024-07-27 14:19:50,1987-12-13
+CUST00741,Wanda,Braun,justin20@example.net,701-357-0908,South Katelyn,CA,organic,returning,2024-10-13 21:06:25,1992-10-21
+CUST00742,Mark,Garcia,beth93@example.org,+1-669-496-4899x718,Port Vincentport,NG,email,loyal,2023-12-07 23:29:46,1985-07-24
+CUST00743,Thomas,Sanders,bdean@example.net,823.212.3426,South Kathryntown,UK,organic,loyal,2023-12-04 23:37:58,1989-05-27
+CUST00744,Mary,Pollard,dianehoffman@example.org,(734)583-8935,West Susanville,CA,referral,churned,2023-07-06 16:32:26,2007-05-28
+CUST00745,Nicholas,Russell,clayton86@example.net,001-499-865-0826x958,Port Jayside,UK,email,returning,2023-08-04 19:38:34,1980-12-02
+CUST00746,Marissa,Martin,melissa40@example.org,(412)538-5951x43468,North Adam,UK,organic,at_risk,2023-09-28 16:28:58,2000-07-18
+CUST00747,Cheryl,Ramirez,doughertynicholas@example.org,(796)261-0168x31139,Crystalland,KE,social,new,2022-12-01 21:45:33,2000-11-04
+CUST00748,Juan,Martin,huangscott@example.net,607-662-8397x62053,Mcclurefurt,KE,referral,new,2023-10-06 20:34:28,1995-10-26
+CUST00749,Jose,Waller,sandersalexandria@example.net,(329)625-0817x76029,East Shawn,NG,paid_search,at_risk,2023-12-01 20:01:43,1960-02-08
+CUST00750,Erika,Miller,harriswendy@example.org,(355)923-5617,North Noah,AU,referral,at_risk,2022-01-07 17:43:06,1966-12-24
+CUST00751,Susan,Lin,kurt90@example.net,(938)352-7789x56133,Brandonfurt,KE,referral,returning,2024-02-29 16:01:26,1970-12-17
+CUST00752,Rebecca,Figueroa,gruiz@example.org,6163440373,Contrerasburgh,NG,social,churned,2022-07-19 10:25:11,2003-11-19
+CUST00753,Jessica,Henry,ijackson@example.com,502-617-9821,Hallchester,KE,paid_search,loyal,2023-08-21 13:15:45,2001-04-23
+CUST00754,Andrew,Floyd,ashleycole@example.net,283.718.2856,Powellville,AU,paid_search,returning,2023-09-11 01:40:06,1979-06-02
+CUST00755,Emily,Miller,henrysoto@example.com,001-406-373-6820x506,Sheltonstad,NG,social,churned,2023-10-04 04:15:59,1956-03-01
+CUST00756,Brittany,Barton,cfischer@example.net,787-814-6921x82192,Joeside,KE,paid_search,returning,2023-05-03 15:26:33,1970-09-07
+CUST00757,Meghan,Lynch,deborah49@example.com,+1-802-620-5093,Lake Christopherstad,CA,direct,returning,2022-11-22 18:39:21,1979-04-30
+CUST00758,Jacob,Peck,iwoods@example.net,+1-887-907-1523,Hillland,NG,direct,loyal,2024-10-06 20:58:37,2006-06-12
+CUST00759,Barbara,Snyder,maryanderson@example.net,877-998-7682,Port Dawnmouth,NG,referral,at_risk,2022-06-29 06:37:10,1991-07-03
+CUST00760,Emily,Jackson,gina90@example.org,8628350405,Port Julie,CA,email,new,2024-11-13 09:37:08,2000-07-24
+CUST00761,Jodi,Bradford,cynthiaanderson@example.net,642-486-7963x259,Greerbury,US,direct,new,2024-03-23 00:47:11,2001-04-17
+CUST00762,Paul,Schmitt,jennifer72@example.com,789.415.6241,South Sophia,CA,direct,loyal,2022-11-07 12:54:08,1967-02-15
+CUST00763,Stephanie,Herring,lynntracy@example.com,001-735-789-5138x186,Alexismouth,CA,paid_search,churned,2022-08-16 11:14:45,1995-06-13
+CUST00764,Brandi,Adams,gonzalezmarissa@example.com,001-944-430-3491x89117,North Maryborough,NG,direct,churned,2022-02-20 04:28:09,1976-04-15
+CUST00765,Jessica,Sampson,christine36@example.com,554-471-5531,East Laurenmouth,UK,referral,loyal,2022-12-15 10:47:07,2000-07-06
+CUST00766,Heather,Mills,hreyes@example.org,7094421410,New Jessicaberg,AU,email,loyal,2024-12-12 10:31:45,1995-07-17
+CUST00767,Robert,Sosa,savannahgrant@example.com,8454238885,Sparksmouth,UK,referral,at_risk,2024-05-07 16:41:49,1983-12-10
+CUST00768,Wayne,Torres,kristin94@example.org,842-727-5854x859,North Lisachester,KE,social,churned,2022-12-17 09:03:26,2007-08-10
+CUST00769,Lauren,Oneill,davidwiley@example.org,5203002453,East Adammouth,KE,paid_search,loyal,2024-04-29 03:17:21,1980-11-05
+CUST00770,Rodney,Nolan,smccarty@example.org,936.482.1444x88966,Ballport,UK,paid_search,churned,2023-11-29 05:01:59,1989-06-19
+CUST00771,Jillian,Lee,jasminemorton@example.org,(302)558-2543,East Jamesberg,NG,social,returning,2022-07-05 09:49:57,2001-12-13
+CUST00772,Amanda,Wang,jenniferford@example.org,+1-904-491-0601x8364,Stoneland,CA,email,returning,2022-09-07 23:51:44,1990-08-19
+CUST00773,Mark,Montgomery,nicholashuffman@example.org,(625)977-5458,Reyesside,US,direct,churned,2022-03-04 01:05:35,1968-02-27
+CUST00774,Jeff,Cunningham,jamescobb@example.net,360-982-7172,Port Sara,NG,social,new,2024-10-25 05:03:20,1972-08-24
+CUST00775,Douglas,Mosley,bowmanjoel@example.net,(829)799-3621,Denisebury,NG,organic,churned,2023-05-09 18:38:33,1997-03-20
+CUST00776,Sheri,Duncan,evanlong@example.org,+1-935-984-4617,Michelleshire,US,social,returning,2022-09-05 13:45:45,1998-05-08
+CUST00777,Taylor,Rose,riveraelizabeth@example.net,001-379-412-7997x02927,Higginsborough,CA,paid_search,churned,2022-11-28 10:24:23,1981-05-14
+CUST00778,Tracy,Cochran,warejoseph@example.net,529-488-3220x12560,Stonehaven,ZA,direct,new,2024-04-04 02:25:56,2001-02-24
+CUST00779,Christopher,Armstrong,tiffany36@example.net,553.258.5238x600,Danielland,KE,referral,churned,2022-06-28 05:08:39,1973-10-06
+CUST00780,Miranda,Dixon,turnertimothy@example.net,(739)210-2929,New Madelinetown,CA,email,new,2023-01-14 18:32:07,1985-12-08
+CUST00781,Susan,Ortiz,davidmcdaniel@example.net,313.597.1912x6022,North Darius,US,referral,loyal,2023-08-23 10:29:51,1996-04-06
+CUST00782,Julie,Lewis,mrandolph@example.net,+1-411-716-6122x01907,Ashleychester,US,social,returning,2024-03-09 22:49:53,1975-07-14
+CUST00783,Felicia,Garrett,davisandrew@example.net,680.427.4812,West Michelle,UK,referral,churned,2023-05-13 14:07:30,1985-12-06
+CUST00784,Kimberly,Perez,david97@example.org,222-594-6209x35561,Wilsonview,KE,paid_search,at_risk,2022-01-12 09:18:14,1965-06-27
+CUST00785,David,Mendez,veronicaconrad@example.com,(485)285-6423x041,Hallfort,KE,email,new,2022-06-11 10:40:20,1970-02-09
+CUST00786,Debra,Santana,davidheath@example.net,(299)807-1669,Luisburgh,CA,organic,new,2024-12-01 17:33:25,1999-04-02
+CUST00787,Calvin,Ramos,torozco@example.net,+1-903-740-3010x95679,Nathanchester,NG,organic,churned,2022-04-24 18:53:04,2000-02-01
+CUST00788,David,Clark,hammondlaura@example.net,347.212.4760,Spencerville,AU,direct,at_risk,2022-12-20 15:14:39,1979-03-12
+CUST00789,Terri,Bush,brittanyoneill@example.org,917-326-8080x815,Millerhaven,US,referral,new,2023-11-04 16:20:36,1957-08-17
+CUST00790,Jane,Johnson,james62@example.org,613.907.3510x458,Whiteside,KE,referral,new,2024-09-23 09:58:23,2000-12-05
+CUST00791,Sandra,Massey,zmoore@example.com,+1-557-566-9470x31805,Kimberg,NG,organic,loyal,2024-12-24 18:46:33,1959-07-25
+CUST00792,Courtney,Johnson,tcoleman@example.com,001-618-832-7000,Port Darrenmouth,ZA,email,at_risk,2024-12-01 11:24:35,1986-07-28
+CUST00793,Kristen,Williams,elizabethzimmerman@example.com,+1-271-740-0493x88194,Port Brittanyfort,UK,referral,returning,2023-09-06 18:53:23,2004-08-18
+CUST00794,Javier,Mitchell,godonnell@example.org,(698)373-1379x7166,South Timothyview,ZA,referral,loyal,2022-07-31 20:40:09,1968-07-14
+CUST00795,Frederick,Jordan,joneslynn@example.com,(356)923-8994,North Jason,ZA,direct,loyal,2024-09-11 22:56:09,1958-01-29
+CUST00796,Caitlin,Dyer,gabrielle99@example.net,382.511.6020x418,Lesterville,US,organic,new,2022-01-18 07:42:35,1959-10-21
+CUST00797,Alejandra,Mclaughlin,katherinehayes@example.com,608.489.4801x864,New Tonya,US,social,returning,2024-06-08 16:29:48,2006-12-03
+CUST00798,Omar,Miller,poolehector@example.org,(770)982-0048x067,Davisland,ZA,referral,returning,2023-06-19 03:43:07,2004-11-21
+CUST00799,Jonathan,Tyler,chapmanjerome@example.org,279.642.9688x27697,Rodriguezchester,CA,paid_search,new,2022-09-08 00:48:48,1957-09-17
+CUST00800,Elizabeth,Sanders,maxwellsteve@example.net,+1-832-774-8835,Daniellechester,US,referral,at_risk,2022-10-09 17:30:56,1992-08-02
+CUST00801,Curtis,Thomas,wallaceeric@example.com,696-468-3496x0478,Bethanybury,US,social,new,2024-09-28 11:12:28,1999-02-18
+CUST00802,Timothy,Ewing,qtaylor@example.com,(548)282-0893x48688,Guzmanland,CA,social,returning,2022-11-03 16:15:40,1977-11-24
+CUST00803,Patricia,Peterson,hallthomas@example.com,+1-511-841-3193x592,North Samantha,NG,organic,returning,2024-11-08 19:42:45,1972-05-27
+CUST00804,Anthony,Bradley,debra34@example.com,316.850.2544x72419,Brucefort,KE,social,churned,2023-05-09 15:55:06,1995-06-05
+CUST00805,Robert,Abbott,collinmiller@example.com,818.924.9898x0880,Port Jeremymouth,CA,email,returning,2022-08-25 17:41:45,1988-05-16
+CUST00806,Mark,Chapman,sbradley@example.org,(964)686-9893x9698,Lindaton,KE,direct,at_risk,2022-01-08 12:08:44,1961-03-29
+CUST00807,Marissa,Medina,hendersonjessica@example.org,+1-329-920-7536x051,Clarkmouth,KE,social,at_risk,2023-03-06 19:22:18,1968-07-20
+CUST00808,Lindsay,Evans,wheelerdenise@example.com,001-221-289-4559x067,Haroldport,AU,referral,new,2023-12-21 00:14:17,2004-03-02
+CUST00809,Matthew,Stafford,rodney57@example.com,(248)696-6760x5642,Pattonport,CA,paid_search,churned,2022-10-01 01:11:11,1996-01-31
+CUST00810,Kaylee,Rogers,ologan@example.org,638.890.6235,Brianfurt,US,direct,new,2022-11-02 03:30:47,1988-11-27
+CUST00811,Diane,Collins,epatterson@example.net,+1-695-430-0622x122,Port Leslie,ZA,referral,churned,2022-01-29 22:35:15,1958-12-12
+CUST00812,Alexis,Wells,smithrebecca@example.net,6118241158,Olsonfort,US,referral,loyal,2023-09-22 08:30:27,2007-12-09
+CUST00813,Melissa,Little,virginiaortiz@example.com,(631)929-9570,Jonesville,KE,paid_search,loyal,2024-04-24 06:00:17,2004-02-12
+CUST00814,Gary,Lucero,murraymichael@example.net,7388437536,West David,KE,social,returning,2023-09-02 17:23:56,1990-12-25
+CUST00815,Megan,Jones,jmorgan@example.org,001-738-654-5400x644,East Eric,CA,referral,new,2023-12-23 21:18:51,1993-03-01
+CUST00816,Amber,Cohen,mjackson@example.net,648.497.9177x633,South Michaeltown,NG,direct,returning,2024-10-26 10:26:41,1990-02-05
+CUST00817,Joseph,English,markgardner@example.org,2198630453,Melanieport,NG,referral,returning,2024-03-09 16:24:17,1956-01-02
+CUST00818,Ronald,Petersen,jonathan54@example.com,001-718-416-7784x816,Port Amanda,ZA,email,returning,2024-01-22 02:18:49,1974-07-18
+CUST00819,William,Scott,thomasstephen@example.net,779-593-7810,Larashire,KE,paid_search,churned,2022-04-08 15:38:02,1986-01-30
+CUST00820,Jon,Hall,hillshannon@example.org,001-488-929-0457,Port Jessicaside,US,organic,loyal,2023-07-16 04:25:37,1995-01-03
+CUST00821,Andrea,Johnson,theresagalloway@example.net,(542)342-3839x7283,New Jason,ZA,social,loyal,2022-06-10 08:30:26,1964-07-07
+CUST00822,Nicolas,Williams,holtpaul@example.com,209.283.2210x10232,New Maureenside,KE,email,loyal,2024-06-17 20:56:36,2004-02-12
+CUST00823,Kari,Hartman,debra19@example.net,+1-576-610-8143x56140,Robertside,NG,social,at_risk,2024-07-01 22:15:16,1989-05-19
+CUST00824,Adam,Roth,zconley@example.org,554.269.5100,Sherryshire,ZA,social,at_risk,2022-12-13 06:17:11,1975-06-23
+CUST00825,Deborah,Hendricks,Alexander,350-306-6664,Mikaylaland,UK,email,returning,2024-01-19 22:22:00,1992-09-11
+CUST00826,Kathleen,Jordan,millsalexis@example.net,640.978.5169,West Angela,UK,paid_search,returning,2022-12-24 06:40:38,1975-05-30
+CUST00827,Danielle,Harrington,rrice@example.net,001-899-396-2697x0838,West Anthonyshire,US,direct,returning,2022-09-02 10:42:26,1978-02-07
+CUST00828,Mariah,Lopez,shawn89@example.net,(471)897-6093x201,West Tiffanyside,AU,direct,at_risk,2023-10-07 01:55:06,2000-09-06
+CUST00829,Kristen,Davis,tracycruz@example.org,001-695-321-7558x51777,West Christopher,ZA,email,new,2024-01-15 03:12:12,1993-02-26
+CUST00830,Daniel,Spencer,jennifer54@example.org,(926)242-2297x5891,Nathanton,UK,paid_search,churned,2023-01-14 12:41:15,1972-04-13
+CUST00831,Jason,Taylor,robert07@example.org,001-882-509-2257x09001,Braunhaven,UK,social,returning,2022-03-02 21:08:28,1964-01-06
+CUST00832,Victoria,Jones,jennifer31@example.org,+1-495-440-0178,Adamland,NG,direct,new,2024-03-13 13:45:39,1958-07-02
+CUST00833,Julia,Perez,ronaldadkins@example.org,(380)711-9509x271,Brownshire,UK,email,churned,2024-10-24 23:38:38,1962-08-06
+CUST00834,Anna,Murphy,wileyaudrey@example.com,9076169500,Jeremyberg,ZA,email,churned,2024-01-03 07:34:02,1997-08-23
+CUST00835,Sara,Madden,chunglaura@example.net,376.898.9365x29447,Port Lance,UK,referral,churned,2022-08-10 16:41:38,1983-12-01
+CUST00836,Tara,Bowers,caseystafford@example.org,810.545.0258,Samuelhaven,AU,referral,churned,2023-02-15 22:02:47,1995-11-14
+CUST00837,Jeffery,Robbins,lwest@example.net,852.268.0648,Patriciaside,US,organic,returning,2022-04-17 22:38:57,1982-01-21
+CUST00838,Brendan,Ward,brian74@example.net,+1-242-753-6462,Michaelstad,AU,paid_search,churned,2024-03-23 00:05:28,2006-04-23
+CUST00839,Anthony,Branch,snyderholly@example.net,(739)320-9085,East Coryland,NG,organic,churned,2022-05-30 14:16:16,2008-03-17
+CUST00840,Leslie,Gillespie,sullivanchristine@example.org,486.419.0254x760,Hollyland,KE,paid_search,churned,2024-02-21 21:28:22,1991-07-23
+CUST00841,Christian,Rodriguez,smalone@example.org,2124275950,Port Jennifer,ZA,direct,at_risk,2024-04-17 18:02:19,1965-01-30
+CUST00842,Jeanette,Lawrence,stevenpierce@example.com,(994)579-5074x071,Dawnbury,KE,referral,at_risk,2024-03-21 23:13:10,1990-09-13
+CUST00843,Natalie,Patterson,ramirezdavid@example.org,500-364-9340,Calebside,ZA,email,loyal,2022-12-23 11:52:03,1971-04-10
+CUST00844,Rick,Tucker,wardchad@example.org,+1-713-459-9285x535,Lake Andrewshire,ZA,direct,churned,2024-07-04 01:18:15,1978-02-01
+CUST00845,James,Charles,heather23@example.net,+1-501-986-7740,Biancastad,ZA,paid_search,new,2022-06-01 19:09:01,2001-01-22
+CUST00846,Trevor,Galloway,cynthiapoole@example.org,2065776255,Jonathanfurt,CA,paid_search,new,2023-03-17 00:56:48,1965-02-10
+CUST00847,Alexis,Cobb,kylechase@example.org,478-542-9029,Lake Pattychester,US,email,returning,2022-01-12 01:13:55,1999-11-04
+CUST00848,Philip,Robinson,oliviawilson@example.com,5532088684,New Sara,US,paid_search,at_risk,2024-12-04 09:48:08,1970-04-21
+CUST00849,Robert,Brock,randallhall@example.org,+1-857-659-8875x92129,Port Alan,NG,email,churned,2024-10-09 04:30:41,1992-03-04
+CUST00850,Jeremiah,Walton,davismax@example.org,255.982.1477x092,East Jaimeburgh,AU,paid_search,at_risk,2023-07-23 00:11:59,1960-08-16
+CUST00851,Amanda,Cook,mejiawesley@example.org,+1-321-858-1897x059,Lake Briannamouth,CA,referral,churned,2024-05-07 15:57:51,1985-07-14
+CUST00852,Regina,Mendoza,jfranklin@example.net,572.316.8800x537,Port William,CA,direct,at_risk,2024-01-22 11:53:09,1972-12-16
+CUST00853,Johnathan,Ramirez,derekdougherty@example.org,601-482-2720x0283,Archerborough,KE,paid_search,at_risk,2022-08-03 11:34:02,1994-02-17
+CUST00854,Jeffery,Anderson,hilljennifer@example.org,001-281-516-5993x0202,Jimenezberg,NG,email,loyal,2024-12-22 08:13:12,1992-03-28
+CUST00855,Evelyn,Summers,mking@example.org,735-230-2816,Jenniferbury,US,paid_search,at_risk,2024-05-05 06:58:08,2004-12-05
+CUST00856,Rebecca,Davis,wbryant@example.com,,East Katrina,UK,email,churned,2024-09-14 19:11:55,1991-08-15
+CUST00857,Amber,Hill,bakermegan@example.net,+1-529-316-1746x9029,Myersberg,CA,organic,churned,2023-11-08 08:02:50,1985-06-16
+CUST00858,Patrick,Graves,wstevens@example.org,716.870.8056,North Ashley,AU,referral,churned,2022-02-28 15:37:15,1998-01-01
+CUST00859,Alan,Holland,jenniferbradley@example.com,(550)649-4440x766,Jacksonborough,ZA,paid_search,at_risk,2023-03-22 00:20:49,1962-03-29
+CUST00860,Christopher,Schmitt,paulhamilton@example.org,,Javierchester,ZA,referral,loyal,2023-11-13 22:03:51,1990-08-25
+CUST00861,Christopher,Burke,danielleramsey@example.net,001-358-854-2188x0879,Bakerborough,NG,direct,returning,2022-10-30 12:40:32,1985-01-16
+CUST00862,Lisa,Allen,joseharris@example.org,524.572.5058,Lake Maryhaven,UK,direct,new,2024-08-13 15:56:42,1981-11-07
+CUST00863,Jennifer,Bender,umatthews@example.com,7549576947,Staceystad,AU,social,at_risk,2022-09-02 13:57:58,2006-08-20
+CUST00864,Heidi,Smith,matthewwood@example.net,(459)374-6698x61634,Saraport,KE,direct,new,2023-09-22 20:18:27,1982-04-22
+CUST00865,John,Frank,rberg@example.org,526-292-5596x64721,West Hunterville,NG,referral,loyal,2022-05-21 01:37:36,2004-11-01
+CUST00866,Kayla,Perez,oknight@example.net,504-289-3326x1454,North Amandaville,NG,paid_search,at_risk,2023-06-24 18:48:36,1981-08-25
+CUST00867,Lauren,Green,jocelyn26@example.net,552.721.1587x18452,Williamsfort,AU,referral,new,2023-09-20 12:35:19,1965-08-29
+CUST00868,Jacob,Mcdonald,uross@example.com,(908)465-2377,West Rhondaton,US,referral,loyal,2024-05-17 19:15:45,2004-05-28
+CUST00869,Luis,Bates,jessicajones@example.org,+1-452-978-1055x8000,North Ronald,KE,email,at_risk,2024-04-15 14:29:30,1987-05-28
+CUST00870,Jenna,Holmes,gonzalezcindy@example.com,291.536.8172,Thompsontown,CA,email,at_risk,2024-05-24 20:26:50,1987-03-25
+CUST00871,Jeremy,Gilbert,garybowman@example.com,(597)535-2595,North Justin,CA,organic,at_risk,2024-06-30 14:28:41,2000-07-31
+CUST00872,Brandon,Lopez,solomonandrea@example.com,001-935-832-3661x850,Frenchville,KE,paid_search,loyal,2024-09-11 08:37:26,1995-11-24
+CUST00873,Erica,Chen,deanna83@example.net,(836)301-0712,Lake Christopher,US,direct,loyal,2023-10-03 16:21:16,2000-11-27
+CUST00874,Andre,Rodriguez,stephaniegillespie@example.net,+1-564-484-6735x74223,Jonberg,KE,social,new,2023-01-21 15:42:52,1973-09-21
+CUST00875,Timothy,Lindsey,marissareid@example.net,+1-292-822-5606x29535,Port Deborahside,CA,paid_search,churned,2024-05-11 11:10:42,1958-04-25
+CUST00876,Greg,Guerrero,beasleycharles@example.com,(774)413-0753x8418,Elizabethbury,UK,email,returning,2023-02-22 23:52:20,1985-08-21
+CUST00877,Joseph,Jones,richardsonronnie@example.net,001-375-461-5470x5549,Markview,UK,paid_search,returning,2022-12-31 20:15:59,1956-04-10
+CUST00878,Elizabeth,Jones,andrewjackson@example.org,+1-919-269-3957x87520,Davisland,ZA,organic,new,2023-01-23 21:19:13,1963-04-24
+CUST00879,Charles,Simmons,knightalexandra@example.org,939-836-9678,Hallburgh,NG,organic,churned,2022-05-02 22:13:43,1962-05-14
+CUST00880,Kayla,Murphy,james91@example.net,+1-560-575-9889x7865,North Stephanie,CA,email,churned,2022-03-07 15:41:00,1991-01-01
+CUST00881,Joseph,Campbell,hamptontom@example.com,001-352-731-2021,Marshport,NG,social,at_risk,2023-03-03 18:47:23,1980-10-25
+CUST00882,Nicole,Davis,ashley97@example.com,001-900-826-8764x486,South Pamela,NG,email,at_risk,2022-12-12 00:13:08,1977-12-28
+CUST00883,Annette,Jensen,benjaminstevenson@example.com,5459006355,Alexanderville,ZA,direct,returning,2024-04-20 01:17:25,2002-03-01
+CUST00884,Allison,Ford,whitemichael@example.org,001-752-996-3530,South Kevin,AU,social,new,2023-12-12 05:30:12,2007-09-19
+CUST00885,Jenna,Floyd,karen43@example.com,594-689-8959x65466,Cherylfurt,US,social,loyal,2022-01-19 08:40:50,1985-07-22
+CUST00886,Jeffrey,Watkins,andre82@example.org,+1-693-893-4497x439,Andersonfort,CA,paid_search,loyal,2024-08-09 22:01:23,1993-09-23
+CUST00887,Darius,Mendoza,sanderson@example.org,398.289.4132,South Markhaven,UK,email,at_risk,2024-01-03 05:01:43,1973-10-23
+CUST00888,Cheryl,Knight,patrick12@example.net,665-857-9220x3004,East Phyllisstad,CA,email,loyal,2022-11-24 01:13:11,1961-01-11
+CUST00889,Chelsea,Blackburn,farellano@example.net,001-913-275-6589x63595,Janiceside,NG,direct,returning,2023-12-02 04:23:41,1971-03-11
+CUST00890,Joyce,Johnson,jamesrussell@example.net,556-663-1138x850,East Kyle,NG,email,at_risk,2022-06-05 03:24:49,1970-11-23
+CUST00891,Patrick,Aguilar,jennifer29@example.com,263-210-4379x686,East Olivialand,UK,email,new,2022-11-01 13:45:59,1989-08-26
+CUST00892,Sheryl,Henderson,martinlisa@example.net,574.717.4304x3502,Howardmouth,ZA,direct,churned,2022-10-02 08:23:47,1994-01-22
+CUST00893,Jeffrey,King,jamessmith@example.org,001-823-332-8293x02025,Alexanderville,CA,social,churned,2024-04-09 12:18:49,1990-11-27
+CUST00894,Jessica,Hawkins,jason12@example.org,(475)607-6279x95530,Lisaburgh,UK,organic,returning,2024-06-01 02:24:19,1967-11-01
+CUST00895,Laura,Carter,krobbins@example.net,242.302.8471,Brianchester,AU,direct,loyal,2023-01-31 00:36:23,2003-12-11
+CUST00896,Amanda,Knapp,hughesdanielle@example.org,487-617-7546x199,Port Erica,ZA,social,loyal,2023-02-08 12:53:41,1988-09-17
+CUST00897,Ashley,Shepard,toddburton@example.com,681-422-5909x56684,North David,KE,referral,returning,2022-01-31 19:30:53,1959-12-07
+CUST00898,Kelly,Johnson,gibsonbrandon@example.com,8182780358,New Edward,UK,social,loyal,2024-06-15 02:40:00,1960-11-12
+CUST00899,Angela,White,pgoodman@example.org,+1-494-952-9517x122,West Mercedesberg,KE,email,new,2023-05-21 00:14:39,1963-01-11
+CUST00900,Mary,Porter,scott04@example.net,(626)654-9633x0833,Alexandermouth,UK,paid_search,loyal,2023-08-15 23:21:23,1956-06-24
+CUST00901,Rebecca,Sanders,ncrawford@example.net,(705)596-8519,East Stacey,ZA,organic,new,2023-10-18 06:27:30,1987-01-22
+CUST00902,Donald,Jacobs,blackwellmichael@example.org,263-842-7775x22592,Lake Miguelburgh,KE,social,loyal,2022-09-09 15:46:43,1963-05-18
+CUST00903,Debbie,Jackson,stevencortez@example.org,511-856-3029x5596,Elizabethburgh,AU,social,churned,2024-07-29 10:23:15,1957-08-23
+CUST00904,Janet,Moore,nelsonamanda@example.org,(515)249-8085x1331,East Melissaville,UK,organic,returning,2024-03-20 05:53:24,2005-09-19
+CUST00905,Dalton,Aguilar,tesparza@example.org,(815)848-1582,Joseside,KE,direct,new,2022-12-31 11:32:08,1958-06-24
+CUST00906,Sonya,Ross,kimberly66@example.com,542-700-6298x7787,Kimberlyville,US,email,churned,2022-11-24 02:40:27,1986-12-15
+CUST00907,Cheryl,Espinoza,jeffbarrett@example.org,,Stokesburgh,ZA,organic,new,2022-03-25 14:45:28,1959-05-11
+CUST00908,Michelle,Davis,jessica89@example.net,(504)310-4294,Hernandezchester,AU,social,returning,2023-02-12 16:55:46,1986-07-20
+CUST00909,Haley,Jackson,bhenderson@example.net,+1-294-598-1283x180,North Adamborough,UK,paid_search,churned,2023-01-20 07:36:38,1995-01-09
+CUST00910,Adam,Welch,james63@example.org,,Lisaview,ZA,social,at_risk,2022-09-23 00:43:36,1968-04-28
+CUST00911,Sarah,Hodge,dmartin@example.com,938.805.8269x29900,Port Angela,CA,referral,at_risk,2023-12-27 18:14:06,2002-07-11
+CUST00912,Aaron,Jones,wrightandrea@example.org,896.933.7618x51862,Lake William,UK,referral,churned,2022-07-29 21:26:55,1963-09-10
+CUST00913,Shelley,Smith,wnguyen@example.net,992.318.8352,Snyderville,NG,email,churned,2023-12-11 05:10:20,1989-11-11
+CUST00914,Michael,Watkins,murraywesley@example.org,(959)820-8814x31927,New Heather,CA,email,churned,2024-09-20 20:58:11,1973-12-04
+CUST00915,Brittany,Vance,shane49@example.net,320.426.6568x6295,West Mark,CA,email,loyal,2022-12-19 19:57:43,1987-04-21
+CUST00916,Wendy,Brown,Brittany,+1-860-874-2990x74729,Andrewsfurt,ZA,paid_search,loyal,2022-08-30 21:34:14,1981-01-20
+CUST00917,Charles,Hicks,Richard,+1-708-697-4748,Danielmouth,AU,email,loyal,2023-03-22 11:16:17,1968-03-26
+CUST00918,Danielle,Drake,leslie92@example.net,285.636.9881x649,West Tammieville,NG,paid_search,new,2022-01-15 04:29:16,1999-09-03
+CUST00919,Abigail,Carrillo,josephbass@example.com,2262270664,New Natalieshire,NG,email,at_risk,2024-05-01 14:49:55,1984-10-27
+CUST00920,Kristina,Herman,alexisschaefer@example.com,+1-705-874-8839x97418,North Jasonstad,AU,email,returning,2023-01-24 04:48:09,1993-07-20
+CUST00921,Kathleen,Sloan,ryan90@example.net,001-561-999-5305x64184,Lake Davidfort,NG,referral,loyal,2023-02-13 12:36:55,1963-12-19
+CUST00922,Stephanie,Hansen,longjoshua@example.com,+1-600-413-6510x3444,Cardenasstad,CA,email,returning,2023-03-19 05:31:20,1964-02-12
+CUST00923,Jack,Wyatt,lesliecoleman@example.org,8629215599,New Alanbury,KE,email,churned,2022-04-17 08:31:16,1966-10-18
+CUST00924,Amanda,Edwards,gnguyen@example.org,+1-747-504-7476x4845,Rivasberg,UK,social,new,2023-12-05 08:23:09,1970-08-13
+CUST00925,Tara,Simpson,sandrabowman@example.net,001-353-912-9003x6221,Bartonside,UK,organic,loyal,2022-08-25 08:32:14,1989-06-07
+CUST00926,Darrell,Shaw,jenniferedwards@example.com,001-439-758-5585x2294,Richardsonland,US,paid_search,new,2023-02-23 04:19:19,1979-02-26
+CUST00927,Brandon,Parker,rogersbrett@example.net,,West Shaneport,AU,social,at_risk,2022-08-23 01:53:43,1969-08-25
+CUST00928,Stephen,Green,kellykevin@example.net,353.952.4784,North Mathew,CA,organic,returning,2023-07-31 22:41:12,1981-04-05
+CUST00929,Tina,Simmons,margaretboyd@example.net,+1-303-531-8361,New Thomasside,NG,email,returning,2022-03-29 01:15:39,2002-07-13
+CUST00930,David,Holt,lesliebrown@example.org,+1-615-827-8730,Murphyborough,AU,organic,new,2022-10-26 13:26:52,2004-06-27
+CUST00931,Scott,Gray,vcrawford@example.com,001-637-680-1891x5673,New Lisa,UK,direct,new,2023-01-22 17:59:22,1986-08-03
+CUST00932,Chelsea,Andrews,vgreen@example.org,643-836-2999,Lake Benjaminton,NG,direct,returning,2022-11-06 09:57:50,1983-08-04
+CUST00933,Kelly,Roberts,fernandezrobert@example.net,+1-457-339-0835,Peterhaven,CA,paid_search,new,2024-01-05 12:12:50,1996-07-13
+CUST00934,Charles,Mcgee,kirbybrett@example.org,799-479-5728x5759,Simonland,KE,social,returning,2024-05-03 17:49:31,1998-11-03
+CUST00935,Ronald,Hodges,tylerlaura@example.org,688-739-7170x5984,New Wanda,UK,organic,returning,2023-07-14 21:40:46,2007-06-06
+CUST00936,Mary,Miller,lanechelsea@example.com,812-330-3885,Barbaratown,ZA,social,churned,2024-09-10 04:33:23,1994-06-27
+CUST00937,Courtney,Sandoval,jeffreymccormick@example.org,+1-892-817-7905x528,Port Jennifertown,US,referral,at_risk,2022-07-05 20:51:36,1996-02-16
+CUST00938,John,Simmons,dennis55@example.org,+1-453-926-0119x39103,Lake Amandaside,US,paid_search,returning,2024-12-05 09:39:21,1997-08-26
+CUST00939,Christian,Vaughn,itodd@example.com,910.545.0243x73615,Carrollborough,ZA,direct,new,2024-02-16 14:20:20,1974-02-06
+CUST00940,Tony,Lopez,phoover@example.net,+1-300-758-5615x473,Kristyville,NG,organic,returning,2022-04-03 20:34:42,1960-09-29
+CUST00941,Kenneth,Boyd,vortiz@example.org,436-890-2837x7270,Aguirreview,ZA,direct,loyal,2024-01-28 20:06:03,1959-01-07
+CUST00942,Jacob,Castro,hestertabitha@example.org,001-861-601-9753x584,East Tracyborough,AU,social,returning,2023-11-13 12:37:33,1955-10-26
+CUST00943,Jerry,Stewart,wwilson@example.net,(676)636-2814,North Barbara,AU,referral,loyal,2023-01-25 10:37:59,1985-11-10
+CUST00944,Daniel,Mann,uhubbard@example.com,4676649092,Amandamouth,UK,referral,loyal,2024-04-23 02:35:34,1962-07-29
+CUST00945,Rachel,Hunter,stacey98@example.net,217.543.0688x1164,New Terry,ZA,referral,churned,2023-05-18 19:41:51,1989-12-06
+CUST00946,James,Petersen,deandaniel@example.com,(583)233-6477x041,Costaburgh,CA,social,churned,2022-09-07 02:02:08,1984-04-05
+CUST00947,Carl,Brown,randerson@example.com,(725)942-0412x3190,Norrisview,NG,email,returning,2023-07-25 06:57:13,1960-08-30
+CUST00948,Karen,Stephens,blevinssandra@example.org,924.653.8109,Johnsonside,NG,paid_search,loyal,2022-01-30 01:55:36,1980-07-15
+CUST00949,Emily,Jackson,bakerpamela@example.net,001-464-696-3225x1742,North Amandaton,AU,paid_search,churned,2022-04-09 09:33:06,1957-04-04
+CUST00950,Anthony,Rogers,villaedward@example.org,968-461-6307x0286,South Patricia,NG,social,loyal,2024-11-27 08:26:37,1977-04-29
+CUST00951,Brian,Simpson,ualvarez@example.org,(219)753-6890,West Stephanie,NG,direct,new,2023-09-29 14:37:12,1985-03-22
+CUST00952,Ashley,Paul,claytonharris@example.com,9074397130,Wilkersonfurt,ZA,organic,returning,2022-03-10 00:08:04,1981-08-24
+CUST00953,Kirk,Russell,wellsadam@example.com,(310)445-4617,Port Jeremiah,NG,direct,at_risk,2022-06-16 07:18:21,1971-05-12
+CUST00954,Joseph,Harmon,karina20@example.net,(425)521-6025,Salinasfort,NG,social,new,2024-10-19 01:04:56,2002-03-12
+CUST00955,Stacy,Wilcox,jennifer02@example.com,(390)932-6551x3276,Breannastad,US,paid_search,at_risk,2023-07-24 02:40:04,1961-04-24
+CUST00956,Justin,Obrien,zfernandez@example.net,3214191589,Scottside,CA,referral,at_risk,2022-05-05 05:00:20,1978-01-22
+CUST00957,Tiffany,Rodriguez,jnicholson@example.org,262.537.6008x84474,South Kellyshire,NG,social,churned,2023-07-28 07:52:35,1962-04-20
+CUST00958,Eric,Walker,cnelson@example.net,(640)606-9836x92353,Floreschester,US,paid_search,churned,2022-03-05 03:39:33,1965-04-25
+CUST00959,Nicholas,Mcguire,brownandrew@example.net,001-502-512-3720x550,Chavezshire,AU,paid_search,returning,2022-05-31 20:52:05,1961-04-10
+CUST00960,Patrick,Mullins,johnsonstephanie@example.org,3088899114,Port Jimmy,UK,referral,churned,2024-03-28 09:51:37,1991-09-17
+CUST00961,Timothy,Scott,amy18@example.com,279.789.7906,North Brent,NG,social,at_risk,2023-10-07 23:12:13,2004-03-18
+CUST00962,Eileen,Peters,millschristopher@example.org,001-984-333-6113,Heathermouth,UK,paid_search,churned,2024-12-27 08:58:40,1981-12-11
+CUST00963,Catherine,Wright,griffinnicholas@example.net,001-894-820-3401x53534,Michellechester,NG,referral,at_risk,2023-09-16 19:08:11,1978-10-14
+CUST00964,Tammy,Hernandez,williamcarlson@example.com,001-401-408-2402x818,Taylorhaven,CA,social,at_risk,2023-07-02 07:35:36,1973-10-01
+CUST00965,Andre,Phillips,stephaniewalker@example.com,874-652-7353,New Cody,NG,paid_search,churned,2024-09-10 16:55:44,1996-04-10
+CUST00966,Danny,Johnson,mitchellmichelle@example.com,(785)718-1612,Guzmanbury,KE,social,loyal,2024-04-27 14:25:14,1958-04-25
+CUST00967,Ronald,Bell,ashleybranch@example.net,(460)501-2838x27101,North Diana,KE,organic,loyal,2023-12-04 18:49:26,1969-05-25
+CUST00968,Jeffrey,Briggs,alexander66@example.com,,Larryton,CA,organic,loyal,2024-07-14 11:38:53,2006-10-28
+CUST00969,Megan,Green,victor34@example.com,522-276-3460x1915,Angelachester,ZA,direct,loyal,2022-12-11 16:32:09,1959-10-13
+CUST00970,Joshua,Jones,sarah62@example.org,(882)825-1272x67086,Hensonchester,NG,paid_search,new,2024-05-10 02:03:30,2000-07-20
+CUST00971,Kevin,Cunningham,gutierrezsarah@example.net,784.294.7712x903,Teresaberg,CA,social,churned,2022-02-28 14:54:40,1967-11-07
+CUST00972,Jonathan,Floyd,cassandra52@example.com,734-804-6682x121,South Donnaview,US,referral,at_risk,2023-01-24 03:20:26,1997-11-01
+CUST00973,Erica,Mccormick,ohall@example.com,+1-511-219-7388x1827,Lake Calvin,KE,social,at_risk,2024-06-03 00:16:42,1982-10-09
+CUST00974,Larry,Douglas,whiteeugene@example.com,001-368-306-6405,Christopherburgh,KE,referral,new,2022-09-26 14:16:19,1968-06-23
+CUST00975,Paul,Archer,craigblair@example.net,5169049860,East Bryan,ZA,referral,at_risk,2024-07-13 15:49:39,1992-06-02
+CUST00976,Lisa,Allen,maysjason@example.com,397-689-9901,Adkinsshire,CA,social,at_risk,2022-05-02 21:50:57,1998-12-24
+CUST00977,Jamie,Kim,michelle01@example.org,001-686-901-6259x08419,West Alyssa,ZA,paid_search,churned,2023-10-10 01:03:17,1992-10-21
+CUST00978,Daniel,Johnson,espinozataylor@example.com,4729887807,Port Christinaberg,US,social,churned,2022-01-18 18:18:16,1962-04-04
+CUST00979,Anita,Rodriguez,mary07@example.com,599.964.7718,East Laurenside,CA,referral,returning,2022-03-05 23:23:08,1956-03-02
+CUST00980,Brenda,Clarke,francisholloway@example.com,001-585-857-8002x4432,Morrisonfurt,AU,email,churned,2022-08-26 23:36:58,1984-08-10
+CUST00981,Mary,Kline,christopherbrown@example.org,546.770.6751x691,South Charles,CA,email,returning,2024-06-12 15:03:19,1980-11-01
+CUST00982,Wesley,Robinson,beckyroberts@example.com,5333508424,West Robertachester,KE,organic,churned,2022-07-25 08:21:53,1987-03-20
+CUST00983,Kelly,Marquez,kathryn86@example.net,805-930-2151,East Elizabeth,AU,direct,returning,2023-09-13 02:55:49,2004-12-21
+CUST00984,Thomas,Arnold,hfoley@example.com,434-981-1050x14764,Julieville,AU,direct,churned,2022-07-29 12:20:47,1962-08-18
+CUST00985,Eugene,Navarro,eric09@example.com,001-717-775-1239x59781,East Kennethport,NG,paid_search,returning,2022-11-01 15:06:42,1978-06-10
+CUST00986,Patrick,Baker,serranosteven@example.com,001-954-567-7205x1710,Schmidtbury,KE,referral,new,2022-04-22 07:04:52,1980-11-17
+CUST00987,Fernando,Thompson,janice26@example.org,001-303-617-5438x0274,Kayleefurt,CA,paid_search,loyal,2022-06-24 19:25:03,1991-09-12
+CUST00988,Sonya,Heath,jvega@example.com,(227)928-8407x6642,West Jared,CA,paid_search,loyal,2023-06-20 04:49:10,1984-06-13
+CUST00989,Victoria,Garza,salinaszachary@example.net,(276)825-9238x6879,East Brian,NG,paid_search,at_risk,2024-08-15 06:23:01,1973-02-10
+CUST00990,Kimberly,Edwards,caitlyn76@example.com,(834)305-0892x739,Robertton,KE,social,returning,2022-03-11 17:09:22,1994-06-05
+CUST00991,Mary,Gibson,thomasdalton@example.net,697.475.5426x19038,East Brian,NG,paid_search,loyal,2022-05-14 07:23:39,1964-09-16
+CUST00992,Nicole,Watson,brianphillips@example.net,+1-327-811-1757x6917,Josephside,CA,email,at_risk,2022-01-22 08:00:51,1976-10-18
+CUST00993,Wanda,Riggs,anthonywhite@example.com,+1-530-452-1690,North Wendyview,UK,paid_search,churned,2022-02-05 08:06:40,1965-02-24
+CUST00994,Gina,Pugh,seanosborne@example.com,(347)810-6801x7703,Brandyborough,NG,direct,returning,2024-03-23 20:45:57,1965-03-03
+CUST00995,Susan,Johnson,ruthsmith@example.org,924.846.9317x294,Avilamouth,NG,direct,churned,2024-12-15 18:07:49,1969-03-01
+CUST00996,Henry,Callahan,whaynes@example.com,(559)498-5193,New David,UK,direct,churned,2022-03-09 13:07:36,1975-12-03
+CUST00997,Brianna,Baker,angelatorres@example.org,(404)996-0266x765,Andrewtown,US,organic,at_risk,2023-02-26 10:06:20,1982-03-07
+CUST00998,Susan,Richard,ortegasandra@example.net,+1-464-206-7560,East Jacobland,KE,social,new,2024-10-22 20:29:00,2003-04-19
+CUST00999,John,Jones,jamiesmith@example.org,001-743-590-4489x09322,Port Nicholas,AU,paid_search,at_risk,2022-01-30 15:17:29,1989-12-07
+CUST01000,Kelly,Sanchez,karisanchez@example.org,650-519-3545x03698,New Ronald,CA,email,churned,2024-02-29 23:45:27,1955-10-06
