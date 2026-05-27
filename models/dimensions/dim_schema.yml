@@ -1,0 +1,221 @@
+version: 2
+
+models:
+
+  - name: dim_customer
+    description: >
+      Customer dimension. One row per customer (current version).
+      Surrogate key generated via dbt_utils.generate_surrogate_key on customer_id.
+      SCD Type 2 stubs (valid_from, valid_to, is_current) are populated as static
+      defaults in this model — activate full history by promoting to dbt snapshots.
+    config:
+      tags: ["dimension", "customers"]
+    columns:
+      - name: customer_key
+        description: "Surrogate PK — MD5 hash of customer_id. Stable across source ID changes."
+        tests: [unique, not_null]
+      - name: customer_id
+        description: "Natural key from source system — format CUSTxxxxx."
+        tests: [unique, not_null]
+      - name: full_name
+        description: "Concatenated first_name || ' ' || last_name."
+        tests: [not_null]
+      - name: email
+        description: "Lowercased email — may include rows flagged by is_invalid_email."
+        tests: [not_null]
+      - name: is_invalid_email
+        description: "TRUE where email fails @ format check. Flag — do not filter out."
+        tests: [not_null]
+      - name: phone
+        description: "Optional phone — ~3% NULL."
+      - name: city
+        description: "City of customer registration."
+      - name: country
+        description: "Uppercased ISO country code."
+        tests: [not_null]
+      - name: acquisition_channel
+        description: "Channel that brought the customer — organic / paid_search / social / email / referral / direct."
+        tests: [not_null]
+      - name: customer_segment
+        description: "Lifecycle segment — new / returning / loyal / at_risk / churned."
+        tests: [not_null]
+      - name: registration_date
+        description: "Timestamp of account registration."
+        tests: [not_null]
+      - name: date_of_birth
+        description: "Customer date of birth."
+        tests: [not_null]
+      - name: age_at_registration
+        description: "Integer age (years) at time of registration — derived from dob and reg date."
+        tests: [not_null]
+      - name: valid_from
+        description: "SCD Type 2 — start date of this row's validity. Defaults to registration_date."
+        tests: [not_null]
+      - name: valid_to
+        description: "SCD Type 2 — end date. Defaults to 9999-12-31 for current rows."
+        tests: [not_null]
+      - name: is_current
+        description: "SCD Type 2 — TRUE for the current active version of the record."
+        tests: [not_null]
+
+  - name: dim_product
+    description: >
+      Product dimension. One row per product (current version).
+      Surrogate key generated via dbt_utils.generate_surrogate_key on product_id.
+      SCD Type 2 stubs ready for snapshot promotion.
+      gross_margin_pct is a derived measure stored here for convenience in BI tools.
+    config:
+      tags: ["dimension", "products"]
+    columns:
+      - name: product_key
+        description: "Surrogate PK — MD5 hash of product_id."
+        tests: [unique, not_null]
+      - name: product_id
+        description: "Natural key from source — format PRODxxxx."
+        tests: [unique, not_null]
+      - name: product_name
+        description: "Product display name from catalogue."
+        tests: [not_null]
+      - name: category
+        description: "Top-level product category — Electronics / Clothing / etc."
+        tests: [not_null]
+      - name: sub_category
+        description: "Second-level category within parent."
+      - name: brand
+        description: "Manufacturer or own-brand."
+        tests: [not_null]
+      - name: unit_cost
+        description: "Landed cost per unit — NUMERIC(10,2)."
+        tests: [not_null]
+      - name: unit_price
+        description: "Current selling price — NUMERIC(10,2)."
+        tests: [not_null]
+      - name: gross_margin_pct
+        description: "Derived: (unit_price - unit_cost) / unit_price × 100."
+        tests: [not_null]
+      - name: weight_kg
+        description: "Product weight — NUMERIC(6,2)."
+      - name: is_active
+        description: "FALSE for discontinued products — filter in mart models as needed."
+        tests: [not_null]
+      - name: launched_date
+        description: "Product catalogue launch date."
+        tests: [not_null]
+      - name: valid_from
+        description: "SCD Type 2 — start of validity. Defaults to launched_date."
+        tests: [not_null]
+      - name: valid_to
+        description: "SCD Type 2 — end date. Defaults to 9999-12-31 for current rows."
+        tests: [not_null]
+      - name: is_current
+        description: "SCD Type 2 — TRUE for the current active version."
+        tests: [not_null]
+
+  - name: dim_store
+    description: >
+      Store dimension. One row per store location.
+      SCD Type 1 — overwrites on attribute change, no history retained.
+      Surrogate key generated via dbt_utils.generate_surrogate_key on store_id.
+    config:
+      tags: ["dimension", "stores"]
+    columns:
+      - name: store_key
+        description: "Surrogate PK — MD5 hash of store_id."
+        tests: [unique, not_null]
+      - name: store_id
+        description: "Natural key from source — format STORExx."
+        tests: [unique, not_null]
+      - name: store_name
+        description: "Human-readable store label."
+        tests: [not_null]
+      - name: store_type
+        description: "Store format — flagship / outlet / pop-up / online."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [flagship, outlet, pop-up, online]
+      - name: city
+        description: "City of the store location."
+        tests: [not_null]
+      - name: country
+        description: "Uppercased ISO country code."
+        tests: [not_null]
+      - name: opened_date
+        description: "Date the store opened."
+        tests: [not_null]
+      - name: is_active
+        description: "FALSE for permanently closed stores."
+        tests: [not_null]
+
+  - name: dim_date
+    description: >
+      Calendar dimension. One row per day from 2022-01-01 through 2025-12-31.
+      Pre-generated using dbt_utils.date_spine macro.
+      Integer date_key (YYYYMMDD) enables fast range filters and natural sorting.
+      Extend is_holiday with a seed CSV of public holidays per country.
+    config:
+      tags: ["dimension", "date"]
+    columns:
+      - name: date_key
+        description: "Surrogate integer key — YYYYMMDD format. Fast filter and sort."
+        tests: [unique, not_null]
+      - name: full_date
+        description: "Calendar date — one row per day."
+        tests: [unique, not_null]
+      - name: year
+        description: "4-digit calendar year."
+        tests: [not_null]
+      - name: quarter
+        description: "Calendar quarter (1–4)."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4]
+      - name: month
+        description: "Month number (1–12)."
+        tests: [not_null]
+      - name: month_name
+        description: "Full month name — e.g. 'January'."
+        tests: [not_null]
+      - name: month_short
+        description: "3-letter month abbreviation — e.g. 'Jan'."
+        tests: [not_null]
+      - name: week_of_year
+        description: "ISO week number (1–53)."
+        tests: [not_null]
+      - name: day_of_week
+        description: "Day of week number — 0 = Sunday, 6 = Saturday."
+        tests: [not_null]
+      - name: day_name
+        description: "Full day name — e.g. 'Monday'."
+        tests: [not_null]
+      - name: day_short
+        description: "3-letter day abbreviation — e.g. 'Mon'."
+        tests: [not_null]
+      - name: is_weekend
+        description: "TRUE for Saturday (dow=6) and Sunday (dow=0)."
+        tests: [not_null]
+      - name: is_holiday
+        description: "Placeholder — FALSE by default. Extend with a holiday seed file."
+        tests: [not_null]
+
+  - name: dim_payment_method
+    description: >
+      Payment method dimension. One row per distinct payment method in the payments data.
+      Low-cardinality static dimension — rebuilt in full on every dbt run.
+      payment_category groups methods into broader buckets for BI filtering.
+    config:
+      tags: ["dimension", "payments"]
+    columns:
+      - name: payment_method_key
+        description: "Surrogate PK — MD5 hash of payment_method."
+        tests: [unique, not_null]
+      - name: payment_method
+        description: "Raw payment method label — credit_card / debit_card / paypal / bank_transfer / cash."
+        tests: [unique, not_null]
+      - name: payment_category
+        description: "Grouped category — card / digital_wallet / bank / cash / other."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [card, digital_wallet, bank, cash, other]

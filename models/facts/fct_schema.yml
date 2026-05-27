@@ -1,0 +1,160 @@
+version: 2
+
+models:
+
+  - name: fct_orders
+    description: >
+      Order fact table. Grain: one row per order (header level).
+      Incremental model — unique_key is order_key, strategy is delete+insert.
+      New records and status updates (e.g. completed → returned) are handled
+      correctly on each incremental run without a full refresh.
+      Contains all order-level KPIs: revenue, discount, shipping, channel, promo.
+    config:
+      tags: ["fact", "orders"]
+    columns:
+      - name: order_key
+        description: "Surrogate PK — MD5 hash of order_id."
+        tests: [unique, not_null]
+      - name: order_id
+        description: "Natural key from source — format ORDxxxxxx."
+        tests: [unique, not_null]
+      - name: customer_key
+        description: "FK to dim_customer — joins on is_current = TRUE."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_key
+      - name: store_key
+        description: "FK to dim_store."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_store')
+              field: store_key
+      - name: order_date_key
+        description: "FK to dim_date — integer YYYYMMDD."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: payment_method_key
+        description: "FK to dim_payment_method."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_payment_method')
+              field: payment_method_key
+      - name: order_status
+        description: "completed / returned / cancelled / pending."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [completed, returned, cancelled, pending]
+      - name: channel
+        description: "Sales channel — web / mobile / in-store / call-centre."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [web, mobile, in-store, call-centre]
+      - name: promo_code
+        description: "Promo applied — 'NO_PROMO' where no promotion was used."
+        tests: [not_null]
+      - name: payment_status
+        description: "Outcome of the payment transaction."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [paid, refunded, failed, pending]
+      - name: currency
+        description: "ISO currency code of the payment."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [USD, GBP, CAD, AUD]
+      - name: subtotal
+        description: "Sum of line totals before discount and shipping — NUMERIC(12,2)."
+        tests: [not_null]
+      - name: discount_amount
+        description: "Discount applied to the order total — NUMERIC(12,2)."
+        tests: [not_null]
+      - name: shipping_cost
+        description: "Shipping fee charged — NUMERIC(8,2)."
+        tests: [not_null]
+      - name: total_amount
+        description: "Final order value: subtotal - discount + shipping — NUMERIC(12,2)."
+        tests: [not_null]
+      - name: item_count
+        description: "Number of distinct product lines in the order."
+        tests: [not_null]
+      - name: order_date
+        description: "Full order timestamp — used for incremental filter logic."
+        tests: [not_null]
+      - name: order_date_day
+        description: "Truncated order date — matches dim_date.full_date."
+        tests: [not_null]
+
+  - name: fct_order_items
+    description: >
+      Order items fact table. Grain: one row per product line within an order.
+      Incremental model — unique_key is order_item_key, strategy is delete+insert.
+      Inherits the incremental date filter from fct_orders to avoid scanning the
+      full order history on each run.
+      Contains product-level revenue, cost, and gross profit — the primary source
+      for margin and category performance KPIs.
+    config:
+      tags: ["fact", "orders"]
+    columns:
+      - name: order_item_key
+        description: "Surrogate PK — MD5 hash of order_item_id."
+        tests: [unique, not_null]
+      - name: order_item_id
+        description: "Natural key from source — format ITEMxxxxxxx."
+        tests: [unique, not_null]
+      - name: order_key
+        description: "FK to fct_orders — links line items back to order header."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('fct_orders')
+              field: order_key
+      - name: product_key
+        description: "FK to dim_product — joins on is_current = TRUE."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_product')
+              field: product_key
+      - name: customer_key
+        description: "Denormalised FK to dim_customer — allows customer slicing without joining fct_orders."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_key
+      - name: order_date_key
+        description: "FK to dim_date — inherited from fct_orders for time-series slicing."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
+      - name: quantity
+        description: "Units sold — must be >= 1."
+        tests: [not_null]
+      - name: unit_price
+        description: "Selling price at time of order — NUMERIC(10,2)."
+        tests: [not_null]
+      - name: unit_cost
+        description: "Landed cost at time of order — from int_order_items_enriched."
+        tests: [not_null]
+      - name: discount_rate
+        description: "Proportion discount (0.0–0.2) — NUMERIC(5,4)."
+        tests: [not_null]
+      - name: line_total
+        description: "Revenue for this line after discount — NUMERIC(12,2)."
+        tests: [not_null]
+      - name: gross_profit
+        description: "line_total minus (quantity × unit_cost) — NUMERIC(12,2)."
+        tests: [not_null]

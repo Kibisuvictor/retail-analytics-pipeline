@@ -1,0 +1,36 @@
+version: 2
+
+models:
+
+  - name: mart_revenue
+    description: >
+      Pre-aggregated daily revenue mart — one row per date × channel × store × category.
+      Thin view over fct_orders and fct_order_items for BI consumption.
+      Filters to completed orders only.
+    columns:
+      - name: full_date
+        description: "Calendar date of the orders."
+        tests: [not_null]
+      - name: order_count
+        description: "Count of distinct completed orders."
+        tests: [not_null]
+      - name: total_revenue
+        description: "Sum of line_total for all items in completed orders."
+        tests: [not_null]
+      - name: gross_margin_pct
+        description: "Derived gross margin percentage."
+
+  - name: mart_customer_performance
+    description: >
+      Customer lifetime value and order behaviour summary.
+      One row per customer — completed orders only.
+    columns:
+      - name: customer_key
+        description: "FK to dim_customer."
+        tests: [unique, not_null]
+      - name: lifetime_value
+        description: "Total spend across all completed orders."
+        tests: [not_null]
+      - name: total_orders
+        description: "Count of completed orders."
+        tests: [not_null]

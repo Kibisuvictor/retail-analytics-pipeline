@@ -1,0 +1,85 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: >
+      Raw tables loaded directly from CSV exports of the transactional systems.
+      All columns are TEXT — type casting happens in the staging layer.
+
+    tables:
+      - name: customers
+        description: "All registered customers with demographic and acquisition metadata."
+        columns:
+          - name: customer_id
+            description: "Natural key — format CUSTxxxxx"
+          - name: email
+            description: "Customer email — ~1% contain invalid format"
+          - name: phone
+            description: "Optional — ~3% NULL"
+          - name: acquisition_channel
+            description: "organic / paid_search / social / email / referral / direct"
+          - name: customer_segment
+            description: "new / returning / loyal / at_risk / churned"
+
+      - name: products
+        description: "Product catalogue with pricing, category hierarchy, and status."
+        columns:
+          - name: product_id
+            description: "Natural key — format PRODxxxx"
+          - name: unit_cost
+            description: "Landed cost — TEXT, cast to NUMERIC in staging"
+          - name: unit_price
+            description: "Selling price — TEXT, cast to NUMERIC in staging"
+          - name: is_active
+            description: "TRUE/FALSE as text — cast to BOOLEAN in staging"
+
+      - name: stores
+        description: "Physical and online store locations."
+        columns:
+          - name: store_id
+            description: "Natural key — format STORExx"
+          - name: store_type
+            description: "flagship / outlet / pop-up / online"
+
+      - name: orders
+        description: "Order header table — one row per customer order."
+        columns:
+          - name: order_id
+            description: "Natural key — format ORDxxxxxx"
+          - name: order_status
+            description: "completed / returned / cancelled / pending"
+          - name: promo_code
+            description: "NULL for ~65% of orders (no promo used)"
+          - name: channel
+            description: "web / mobile / in-store / call-centre"
+
+      - name: order_items
+        description: "Line-item detail — one row per product within an order."
+        columns:
+          - name: order_item_id
+            description: "Natural key — format ITEMxxxxxxx"
+          - name: discount_rate
+            description: "0.0 to 0.2 — proportion, not percentage"
+
+      - name: payments
+        description: "Payment transactions — 1:1 relationship with orders."
+        columns:
+          - name: payment_id
+            description: "Natural key — format PAYxxxxxx"
+          - name: payment_status
+            description: "paid / refunded / failed / pending"
+          - name: transaction_ref
+            description: "UUID from payment gateway"
+
+      - name: web_activity
+        description: "Clickstream events from web and mobile sessions."
+        columns:
+          - name: event_id
+            description: "Natural key — format EVTxxxxxxx"
+          - name: customer_id
+            description: "NULL for ~30% of events (unauthenticated/guest sessions)"
+          - name: event_type
+            description: "page_view / product_view / add_to_cart / checkout_start / purchase / search / promo_click"
+          - name: duration_seconds
+            description: "NULL for ~5% of events (session bounce or timeout)"

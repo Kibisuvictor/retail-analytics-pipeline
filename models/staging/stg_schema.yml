@@ -1,0 +1,314 @@
+version: 2
+
+models:
+
+  - name: stg_customers
+    description: >
+      Staged customer records. All columns type-cast from TEXT.
+      Derives full_name, age_at_registration, and is_invalid_email flag.
+      One row per customer — customer_id is unique and not null.
+    config:
+      tags: ["staging", "customers"]
+    columns:
+      - name: customer_id
+        description: "Natural key from source — format CUSTxxxxx."
+        tests: [unique, not_null]
+      - name: first_name
+        description: "Trimmed first name."
+        tests: [not_null]
+      - name: last_name
+        description: "Trimmed last name."
+        tests: [not_null]
+      - name: full_name
+        description: "Derived: first_name || ' ' || last_name."
+        tests: [not_null]
+      - name: email
+        description: "Lowercased email address from source."
+        tests: [not_null]
+      - name: is_invalid_email
+        description: "TRUE where email fails basic @ format check (~1% of rows)."
+        tests: [not_null]
+      - name: phone
+        description: "Optional phone number — ~3% NULL, expected."
+      - name: city
+        description: "Customer city of registration."
+      - name: country
+        description: "Uppercased ISO country code."
+      - name: acquisition_channel
+        description: "Channel through which the customer was acquired."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [organic, paid_search, social, email, referral, direct]
+      - name: customer_segment
+        description: "Lifecycle segment assigned at source system."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [new, returning, loyal, at_risk, churned]
+      - name: registration_date
+        description: "Cast from TEXT to TIMESTAMP."
+        tests: [not_null]
+      - name: date_of_birth
+        description: "Cast from TEXT to DATE."
+        tests: [not_null]
+      - name: age_at_registration
+        description: "Derived integer — years between date_of_birth and registration_date."
+        tests: [not_null]
+
+  - name: stg_products
+    description: >
+      Staged product catalogue. Numerics cast, gross_margin_pct derived.
+      One row per product — product_id is unique and not null.
+    config:
+      tags: ["staging", "products"]
+    columns:
+      - name: product_id
+        description: "Natural key from source — format PRODxxxx."
+        tests: [unique, not_null]
+      - name: product_name
+        description: "Trimmed product display name."
+        tests: [not_null]
+      - name: category
+        description: "Top-level product category."
+        tests: [not_null]
+      - name: sub_category
+        description: "Second-level category within the parent category."
+      - name: brand
+        description: "Manufacturer or own-brand label."
+        tests: [not_null]
+      - name: unit_cost
+        description: "Landed cost per unit — cast to NUMERIC(10,2)."
+        tests: [not_null]
+      - name: unit_price
+        description: "Selling price per unit — cast to NUMERIC(10,2)."
+        tests: [not_null]
+      - name: gross_margin_pct
+        description: "Derived: (unit_price - unit_cost) / unit_price × 100."
+        tests: [not_null]
+      - name: weight_kg
+        description: "Product weight in kilograms — cast to NUMERIC(6,2)."
+      - name: is_active
+        description: "Cast from TEXT to BOOLEAN — FALSE for discontinued products."
+        tests: [not_null]
+      - name: launched_date
+        description: "Product launch date — cast from TEXT to DATE."
+        tests: [not_null]
+
+  - name: stg_stores
+    description: >
+      Staged store locations. Minimal transformation required.
+      One row per store — store_id is unique and not null.
+    config:
+      tags: ["staging", "stores"]
+    columns:
+      - name: store_id
+        description: "Natural key from source — format STORExx."
+        tests: [unique, not_null]
+      - name: store_name
+        description: "Trimmed store display name."
+        tests: [not_null]
+      - name: store_type
+        description: "Lowercased store type."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [flagship, outlet, pop-up, online]
+      - name: city
+        description: "City of the store location."
+        tests: [not_null]
+      - name: country
+        description: "Uppercased ISO country code."
+        tests: [not_null]
+      - name: opened_date
+        description: "Date the store opened — cast from TEXT to DATE."
+        tests: [not_null]
+      - name: is_active
+        description: "Cast from TEXT to BOOLEAN — FALSE for closed stores."
+        tests: [not_null]
+
+  - name: stg_orders
+    description: >
+      Staged order headers. Amounts cast, NULL promo coalesced to 'NO_PROMO'.
+      One row per order — order_id is unique and not null.
+    config:
+      tags: ["staging", "orders"]
+    columns:
+      - name: order_id
+        description: "Natural key from source — format ORDxxxxxx."
+        tests: [unique, not_null]
+      - name: customer_id
+        description: "FK reference — must exist in stg_customers."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+      - name: store_id
+        description: "FK reference — must exist in stg_stores."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_stores')
+              field: store_id
+      - name: order_date
+        description: "Full order timestamp — cast from TEXT to TIMESTAMP."
+        tests: [not_null]
+      - name: order_date_day
+        description: "Truncated date portion of order_date for dim_date joins."
+        tests: [not_null]
+      - name: order_status
+        description: "Lowercased order status."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [completed, returned, cancelled, pending]
+      - name: channel
+        description: "Lowercased sales channel."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [web, mobile, in-store, call-centre]
+      - name: promo_code
+        description: "Uppercased promo code — NULL coalesced to 'NO_PROMO'."
+        tests: [not_null]
+      - name: subtotal
+        description: "Sum of line totals before shipping — cast to NUMERIC(12,2)."
+        tests: [not_null]
+      - name: discount_amount
+        description: "Discount applied to subtotal — cast to NUMERIC(12,2)."
+        tests: [not_null]
+      - name: shipping_cost
+        description: "Shipping fee — cast to NUMERIC(8,2)."
+        tests: [not_null]
+      - name: total_amount
+        description: "Final order value: subtotal - discount + shipping."
+        tests: [not_null]
+
+  - name: stg_order_items
+    description: >
+      Staged order line items. One row per product line within an order.
+      order_item_id is unique and not null.
+    config:
+      tags: ["staging", "orders"]
+    columns:
+      - name: order_item_id
+        description: "Natural key from source — format ITEMxxxxxxx."
+        tests: [unique, not_null]
+      - name: order_id
+        description: "FK reference — must exist in stg_orders."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_orders')
+              field: order_id
+      - name: product_id
+        description: "FK reference — must exist in stg_products."
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
+      - name: quantity
+        description: "Units ordered — cast to INTEGER. Must be >= 1."
+        tests: [not_null]
+      - name: unit_price
+        description: "Price at time of order — cast to NUMERIC(10,2)."
+        tests: [not_null]
+      - name: discount_rate
+        description: "Proportion discount applied (0.0 to 0.2) — cast to NUMERIC(5,4)."
+        tests: [not_null]
+      - name: line_total
+        description: "quantity × unit_price × (1 - discount_rate) — cast to NUMERIC(12,2)."
+        tests: [not_null]
+
+  - name: stg_payments
+    description: >
+      Staged payment transactions. One row per order (1:1 with orders).
+      payment_id is unique, order_id is unique (enforcing the 1:1 relationship).
+    config:
+      tags: ["staging", "payments"]
+    columns:
+      - name: payment_id
+        description: "Natural key from source — format PAYxxxxxx."
+        tests: [unique, not_null]
+      - name: order_id
+        description: "FK reference — must exist in stg_orders. Unique (1:1 with orders)."
+        tests:
+          - unique
+          - not_null
+          - relationships:
+              to: ref('stg_orders')
+              field: order_id
+      - name: payment_date
+        description: "Payment timestamp — cast from TEXT to TIMESTAMP."
+        tests: [not_null]
+      - name: payment_method
+        description: "Lowercased payment method label."
+        tests: [not_null]
+      - name: amount
+        description: "Payment amount — cast to NUMERIC(12,2). Matches order total_amount."
+        tests: [not_null]
+      - name: currency
+        description: "Uppercased ISO currency code (USD, GBP, CAD, AUD)."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [USD, GBP, CAD, AUD]
+      - name: payment_status
+        description: "Normalised payment outcome."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [paid, refunded, failed, pending]
+      - name: transaction_ref
+        description: "UUID from the payment gateway — for reconciliation."
+        tests: [not_null]
+
+  - name: stg_web_activity
+    description: >
+      Staged clickstream events. One row per event.
+      customer_id is nullable (guest sessions). product_id is nullable (non-product pages).
+    config:
+      tags: ["staging", "web"]
+    columns:
+      - name: event_id
+        description: "Natural key from source — format EVTxxxxxxx."
+        tests: [unique, not_null]
+      - name: session_id
+        description: "Browser/app session UUID — groups events within a visit."
+        tests: [not_null]
+      - name: customer_id
+        description: "FK to customers — NULL for ~30% of events (guest sessions)."
+      - name: event_type
+        description: "Lowercased event type."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [page_view, product_view, add_to_cart, checkout_start,
+                       purchase, search, promo_click]
+      - name: event_timestamp
+        description: "Full event timestamp — cast from TEXT to TIMESTAMP."
+        tests: [not_null]
+      - name: event_date
+        description: "Date portion of event_timestamp."
+        tests: [not_null]
+      - name: product_id
+        description: "FK to products — NULL for ~40% of events (non-product pages)."
+      - name: page_url
+        description: "Full URL of the page where the event fired."
+      - name: device_type
+        description: "Lowercased device type."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [desktop, mobile, tablet]
+      - name: referrer_source
+        description: "Lowercased referrer — NULL coalesced to 'direct'."
+        tests: [not_null]
+      - name: duration_seconds
+        description: "Session duration in seconds — NULL coalesced to 0."
+        tests: [not_null]
+      - name: is_guest_session
+        description: "TRUE when customer_id is NULL."
+        tests: [not_null]
